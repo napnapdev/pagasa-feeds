@@ -6,14 +6,30 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 29 Nov 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 12:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:03:20 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 20 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 20 #VISPRSD&lt;br /&gt; Issued at 09:54 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Samar(Jiabong, Motiong, CityOfCatbalogan, Zumarraga, Talalora, Daram), #Leyte(Albuera, Burauen, Inopacan, Hilongos, CityOfBaybay, Hindang, Bato, Matalom, Barugo, Tunga, Carigara, Jaro, OrmocCity, Kananga, Capoocan, Merida, Palompon, Isabel), #Bohol(Ubay, Mabini, Pres.CarlosP.Garcia) and #Cebu(Pilar) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Samar(Basey, SantaRita, Paranas, Hinabangan, Villareal, Pinabacdao, Calbiga, Marabut, SanSebastian), #Leyte(TaclobanCity, Babatngon, Mahaplag, Javier, Abuyog, Macarthur, Mayorga, LaPaz, Dulag, Julita, Alangalang, SanMiguel, Palo, SantaFe, Tolosa, Tanauan, Dagami, Pastrana, Tabontabon), #EasternSamar(CityOfBorongan, Maslog, Balangiga, Lawaan, Giporlos, GeneralMacarthur, Llorente, Salcedo, Quinapondan, Maydolong, Hernani, Balangkayan, SanJulian, Sulat, Taft, CanAvid), #Cebu(Tudela, SanFrancisco, Poro) and #SouthernLeyte which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Sun, 29 Nov 2026 15:03:32 +0000</pubDate>
+      <guid isPermaLink="false">7f5853fd005c62b9a6bc6ed6d8788a9a3270887a</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:32 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #NegrosOriental, #NegrosOccidental, #Aklan, #Iloilo, #Guimaras, #Capiz, #Antique, #SouthernLeyte, #Leyte, #EasternSamar, #Samar, #Cebu, #Bohol, #Biliran, #Siquijor, #Palawan and #OccidentalMindoro within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
+      <pubDate>Sun, 29 Nov 2026 15:03:31 +0000</pubDate>
+      <guid isPermaLink="false">12afa754f18482a2647bad608f6b112cf0f69a74</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:32 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 19 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 19 #VISPRSD&lt;br /&gt; Issued at 08:17 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Biliran(Kawayan, Biliran, Naval, Almeria), #Samar(Villareal, SantaRita and Pinabacdao) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte(Inopacan, Hindang, Hilongos, Abuyog, CityOfBaybay, Mahaplag, Javier), #SouthernLeyte(Sogod), #Biliran(Culaba, Caibiran, Cabucgayan), #EasternSamar(Maydolong, CityOfBorongan), #Samar(Marabut, Basey, Calbiga, Matuguinao, SanJoseDeBuan), #Aklan(Madalag, Balete, Banga, Libacao, Altavas, Malinao), #Capiz(Jamindan, Tapaz) and #NegrosOccidental(CadizCity) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
       <pubDate>Sun, 29 Nov 2026 12:30:54 +0000</pubDate>
       <guid isPermaLink="false">9e7a71a0a19cdf97c9406c88e035aa8a4c60ae76</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 12:30:54 +0000</ns0:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 12:30:54 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 18 #VISPRSD</title>
@@ -166,7 +182,7 @@
       <pubDate>Sat, 28 Nov 2026 21:07:40 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_CONCEPCION_ILOILO_11292026_1795899891.pdf</guid>
       <category>Special Forecast</category>
-      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns5:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns3:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 30 November, 2026</title>
@@ -175,7 +191,7 @@
       <pubDate>Sat, 28 Nov 2026 21:07:39 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Sipalay_NegOcc_11292026_1795899876.pdf</guid>
       <category>Special Forecast</category>
-      <ns6:seen xmlns:ns6="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns6:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns4:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 30 November, 2026</title>
@@ -184,7 +200,7 @@
       <pubDate>Sat, 28 Nov 2026 21:07:38 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Alegria_Cebu_11292026_1795899860.pdf</guid>
       <category>Special Forecast</category>
-      <ns7:seen xmlns:ns7="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns7:seen>
+      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns5:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 30 November, 2026</title>
@@ -193,7 +209,7 @@
       <pubDate>Sat, 28 Nov 2026 21:07:37 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_SILAY CITY_NegOcc_11292026_1795899849.pdf</guid>
       <category>Special Forecast</category>
-      <ns8:seen xmlns:ns8="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns8:seen>
+      <ns6:seen xmlns:ns6="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns6:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 30 November, 2026</title>
@@ -202,7 +218,7 @@
       <pubDate>Sat, 28 Nov 2026 21:07:36 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_11292026_1795899779.pdf</guid>
       <category>Special Forecast</category>
-      <ns9:seen xmlns:ns9="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns9:seen>
+      <ns7:seen xmlns:ns7="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 21:07:40 +0000</ns7:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
