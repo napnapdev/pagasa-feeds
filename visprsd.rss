@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 29 Nov 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 09:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:07:20 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 16 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 16 #VISPRSD&lt;br /&gt; Issued at 04:44 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Iloilo(Alimodian, Maasin, Oton, SanMiguel, Pavia, IloiloCity, Leganes, Zarraga), #Guimaras(Jordan, SanLorenzo, Buenavista), #Bohol(SanMiguel, Trinidad, Talibon, Getafe and Baclayon) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Iloilo(Cabatuan, SantaBarbara, Janiuay, Badiangan, Mina, NewLucena, Pototan), #Bohol(Ubay, BienUnido, Pilar, Loay, Alburquerque, Lila and Loboc) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -243,14 +243,6 @@
       <guid isPermaLink="false">6a77f36b67dc2a097baf2eedc7a8f07051f6acc3</guid>
       <category>Thunderstorm Advisory</category>
       <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 12:15:55 +0000</ns4:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 5 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 5 #VISPRSD&lt;br /&gt; Issued at 03:51 PM 28 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Leyte(Babatngon, SanMiguel, Kananga, OrmocCity) and #Samar(Talalora) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte(Barugo, Tunga, Jaro, Carigara), #Samar(Villareal and SantaRita) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Sat, 28 Nov 2026 09:03:40 +0000</pubDate>
-      <guid isPermaLink="false">223e522d4cc4883aa407a4a233112b94c5e3bbe6</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 09:03:40 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
