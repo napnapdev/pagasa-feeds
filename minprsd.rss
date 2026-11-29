@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 29 Nov 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 15:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:07:19 +0000</lastBuildDate>
     <item>
       <title>Rainfall Advisory No. 1 #MINPRSD</title>
       <description>Rainfall Advisory No. 1 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 11:00 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #AgusanDelSur(SantaJosefa, Veruela, Loreto, LaPaz, Esperanza, SanLuis, Talacogon), #AgusanDelNorte(LasNieves, Carmen, Nasipit, Buenavista), #DinagatIslands(Loreto), #DavaoOriental(Tarragona), #DavaoDelNorte(Kapalong, SanIsidro), #DavaoDeOro(Laak, Montevista, Monkayo, Compostela and NewBataan) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur, #SurigaoDelNorte, #AgusanDelNorte(ButuanCity, RemediosT.Romualdez, Magallanes, Santiago, Tubay, CityOfCabadbaran, Jabonga, Kitcharao), #AgusanDelSur(Trento, Bunawan, Rosario, CityOfBayugan, Sibagat, Prosperidad, SanFrancisco), #DinagatIslands(Dinagat, SanJose, Basilisa, Cagdianao, Libjo, Tubajon), #DavaoOriental(Manay, Caraga, Baganga, Cateel and Boston) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 AM Tomorrow.</description>
@@ -143,14 +143,6 @@
       <guid isPermaLink="false">a414018311569c25fffed8b279174de8b14c7cc7</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 18:03:30 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 1 #MINPRSD&lt;br /&gt; Issued at 10:30 PM 28 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate rainshowers with lightning and strong winds are expected over #LanaoDelNorte(Kauswagan, IliganCity), #DinagatIslands(Cagdianao, Basilisa, SanJose, Dinagat, Loreto), #SurigaoDelNorte(Claver, Socorro, Gigaquit, Bacuag, Tubod, Mainit), #SurigaoDelSur(Carrascal, Cantilan, Cagwait, Marihatag, SanAgustin, Bayabas, Cortes, CityOfTandag and Tago) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DinagatIslands(Libjo, Tubajon), #SurigaoDelNorte(SurigaoCity, Sison, TaganaAn, Placer), #SurigaoDelSur(Lanuza, Carmen, Madrid) and #LanaoDelNorte(Linamon) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sat, 28 Nov 2026 15:03:36 +0000</pubDate>
-      <guid isPermaLink="false">95e7309e224d6d239cc8bf69d22a0decc3e9ce85</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 28 Nov 2026 15:03:36 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
