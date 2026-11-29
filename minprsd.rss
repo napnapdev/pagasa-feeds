@@ -6,14 +6,30 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 29 Nov 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 00:30:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:33:29 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro, #DavaoCity, #MisamisOccidental, #MisamisOriental, #LanaoDelNorte, #Camiguin and #Bukidnon within 12 hours.</description>
+      <pubDate>Sun, 29 Nov 2026 02:33:49 +0000</pubDate>
+      <guid isPermaLink="false">c3e8d1bd0e574a86e3c0a012dd1694f541a2702c</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 8 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 8 FINAL #MINPRSD&lt;br /&gt; Issued at 09:45 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Sun, 29 Nov 2026 02:33:48 +0000</pubDate>
+      <guid isPermaLink="false">231aa3322f9cf43fee8902005ce75c0c0c62cb1b</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 7 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 7 #MINPRSD&lt;br /&gt; Issued at 07:45 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #ZamboangaDelNorte(LaLibertad), #AgusanDelSur(Trento, Bunawan, SantaJosefa, Rosario), #DavaoOriental(Boston, Cateel, Caraga), #DavaoDeOro(Monkayo, Compostela, NewBataan), #SurigaoDelSur(Tagbina and Barobo) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DavaoOriental(Baganga), #SurigaoDelSur(Lingig, CityOfBislig and Hinatuan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
       <pubDate>Sun, 29 Nov 2026 00:03:39 +0000</pubDate>
       <guid isPermaLink="false">2555ea983d756a89009755ea4525ae695834029c</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 00:03:39 +0000</ns0:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 00:03:39 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 6 #MINPRSD</title>
