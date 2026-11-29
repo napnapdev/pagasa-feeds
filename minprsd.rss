@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 29 Nov 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 15:15:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:30:39 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 7 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 7 #MINPRSD&lt;br /&gt; Issued at 11:20 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #LanaoDelNorte(Lala, Kolambugan, Magsaysay), #MisamisOccidental(Clarin, Aloran, Bonifacio, DonVictorianoChiongbian), #ZamboangaDelNorte(Piñan, Mutia, DapitanCity, Rizal, Sibutad, Polanco, SergioOsmeñaSr.), #ZamboangaDelSur(Josefina, Molave and Tambulig) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #MisamisOccidental(TangubCity, OzamisCity, Jimenez, Panaon, Sinacaban, Tudela), #LanaoDelNorte(Tubod, Baroy) and #ZamboangaDelNorte(LaLibertad) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Sun, 29 Nov 2026 15:30:49 +0000</pubDate>
+      <guid isPermaLink="false">81eee5c22c8ed0625793d9d7c3779d85716b91c1</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:30:49 +0000</ns1:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 1 #MINPRSD</title>
       <description>Rainfall Advisory No. 1 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 11:00 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #AgusanDelSur(SantaJosefa, Veruela, Loreto, LaPaz, Esperanza, SanLuis, Talacogon), #AgusanDelNorte(LasNieves, Carmen, Nasipit, Buenavista), #DinagatIslands(Loreto), #DavaoOriental(Tarragona), #DavaoDelNorte(Kapalong, SanIsidro), #DavaoDeOro(Laak, Montevista, Monkayo, Compostela and NewBataan) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur, #SurigaoDelNorte, #AgusanDelNorte(ButuanCity, RemediosT.Romualdez, Magallanes, Santiago, Tubay, CityOfCabadbaran, Jabonga, Kitcharao), #AgusanDelSur(Trento, Bunawan, Rosario, CityOfBayugan, Sibagat, Prosperidad, SanFrancisco), #DinagatIslands(Dinagat, SanJose, Basilisa, Cagdianao, Libjo, Tubajon), #DavaoOriental(Manay, Caraga, Baganga, Cateel and Boston) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 AM Tomorrow.</description>
@@ -21,7 +29,7 @@
       <pubDate>Sun, 29 Nov 2026 15:03:30 +0000</pubDate>
       <guid isPermaLink="false">6e21ca0779370474da1e64e0b19a087e6e1af80c</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:31 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:31 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 6 #MINPRSD</title>
@@ -29,7 +37,7 @@
       <pubDate>Sun, 29 Nov 2026 15:03:29 +0000</pubDate>
       <guid isPermaLink="false">5a89e2bab340695e37da7871966b3c7af0457e9e</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:31 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:31 +0000</ns3:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 08:00 PM, 30 November, 2026</title>
@@ -38,7 +46,7 @@
       <pubDate>Sun, 29 Nov 2026 15:03:28 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-maramag 11282026 FINAL_1795960845.pdf</guid>
       <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:31 +0000</ns3:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:31 +0000</ns4:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 5 #MINPRSD</title>
