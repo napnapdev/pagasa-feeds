@@ -6,14 +6,30 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 30 Nov 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 03:30:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:03:26 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 2 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 2 #MINPRSD&lt;br /&gt; Issued at 01:00 PM 30 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #DavaoDeOro(Laak, Pantukan), #DavaoDelNorte(Kapalong), #SurigaoDelNorte(Socorro, SiargaoIsland, Claver), #AgusanDelSur(CityOfBayugan, LaPaz, Talacogon, Prosperidad, SanFrancisco, Loreto, Bunawan, Rosario, Veruela), #Bukidnon(CityOfMalaybalay, Malitbog, ManoloFortich, Sumilao, Kalilangan, Pangantucan, Kibawe, Damulog, Kadingilan), #MisamisOriental(Claveria, GingoogCity), #AgusanDelNorte(Buenavista, LasNieves), #LanaoDelSur(Bubong, Maguing, Bumbaran, Malabang, Balabagan, Kapatagan), #MaguindanaoDelNorte(Matanog, Barira), #NorthCotabato(Arakan, Antipas, PresidentRoxas, Tulunan, Matalam, Carmen, Kabacan), #DavaoCity, #DavaoDelSur(Bansalan, Magsaysay), #DavaoOriental(Boston, Cateel, Banaybanay, Lupon), #SurigaoDelSur(Lingig, Carrascal, Cantilan), #SultanKudarat(Kalamansig, Palimbang), #Basilan(Maluso, Sumisip, Lantawan and CityOfIsabela) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bukidnon(ImpasugOng, Talakag), #AgusanDelSur(Esperanza, SanLuis), #LanaoDelSur(Butig and Marogong) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Mon, 30 Nov 2026 06:03:44 +0000</pubDate>
+      <guid isPermaLink="false">110ec29437ed528f1106c259819e388880f8cd4a</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 06:03:44 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 1 #MINPRSD&lt;br /&gt; Issued at 11:40 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #AgusanDelSur(Loreto, CityOfBayugan, Esperanza, LaPaz), #DavaoDeOro(Laak), #DavaoDelNorte(Kapalong), #SurigaoDelSur(Cortes, CityOfTandag, Tago, Bayabas, Cagwait, Marihatag, SanAgustin, Lianga, Lanuza), #DavaoOriental(Banaybanay, Lupon), #SurigaoDelNorte(Socorro, SiargaoIsland) and #Bukidnon(ImpasugOng) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DavaoDeOro(Pantukan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Mon, 30 Nov 2026 06:03:43 +0000</pubDate>
+      <guid isPermaLink="false">d9ea17a70123a90f61fd1b4610d34709911b7131</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 06:03:44 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro, #DavaoCity, #MisamisOccidental, #MisamisOriental, #Camiguin, #Bukidnon and #LanaoDelNorte within 12 hours.</description>
       <pubDate>Mon, 30 Nov 2026 03:03:40 +0000</pubDate>
       <guid isPermaLink="false">baf1fb68bc4725bceefed6be810ce6e6325f5195</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 03:03:40 +0000</ns0:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 03:03:40 +0000</ns2:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 4 #MINPRSD</title>
@@ -70,7 +86,7 @@
       <pubDate>Sun, 29 Nov 2026 15:03:31 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-maramag 11282026 FINAL_1795960845.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:31 +0000</ns1:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 15:03:31 +0000</ns3:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
@@ -119,22 +135,6 @@
       <guid isPermaLink="false">fd4d1aa0f3daa40003997bd1631ad26c9d3dac75</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 09:03:36 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 2 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 2 Amendment #MINPRSD&lt;br /&gt; Issued at 01:30 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #MisamisOriental(CagayanDeOroCity, Opol, CityOfElSalvador, Alubijid, GingoogCity), #LanaoDelSur(TagoloanII, Bubong, DitsaanRamain, PoonaBayabao, Tamparan, Kapai), #Bukidnon(CityOfValencia, CityOfMalaybalay, Sumilao, ImpasugOng, Malitbog, Maramag), #NorthCotabato(Carmen, Libungan, Pigkawayan), #MaguindanaoDelNorte(Barira, Parang), #LanaoDelNorte(Tagoloan), #ZamboangaDelSur(Lakewood, Kumalarang, Bayog), #ZamboangaDelNorte(Siayan, Katipunan), #ZamboangaSibugay(Buug, Naga, Ipil), #AgusanDelSur(CityOfBayugan, SanFrancisco, Talacogon) and #AgusanDelNorte(Buenavista) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #LanaoDelNorte(IliganCity), #Bukidnon(Talakag, Baungon, Libona, ManoloFortich, Lantapan, Kalilangan, Pangantucan, Kadingilan, DonCarlos), #NorthCotabato(Alamada, Banisilan), #MaguindanaoDelNorte(Buldon), #LanaoDelSur(Butig, LumbaBayabao, Maguing, Mulondo, BuadiposoBuntong, Taraka, Bumbaran, Wao), #ZamboangaDelNorte(JoseDalman, Manukan, Pres.ManuelA.Roxas, Sindangan) and #AgusanDelSur(Prosperidad) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 06:03:32 +0000</pubDate>
-      <guid isPermaLink="false">9f3a784d58a531b1c8b348cd869fa037170f22c1</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 06:03:32 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 2 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 2 #MINPRSD&lt;br /&gt; Issued at 01:00 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #MisamisOriental(CagayanDeOroCity, Opol, CityOfElSalvador, Alubijid), #LanaoDelSur(TagoloanII, Bubong, DitsaanRamain, PoonaBayabao, Tamparan, Kapai), #Bukidnon(CityOfValencia, CityOfMalaybalay, Sumilao, ImpasugOng, Malitbog, Maramag), #NorthCotabato(Carmen, Libungan, Pigkawayan), #MaguindanaoDelNorte(Barira, Parang), #LanaoDelNorte(Tagoloan), #ZamboangaDelSur(Lakewood, Kumalarang), #ZamboangaDelNorte(Siayan and Katipunan) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #LanaoDelNorte(IliganCity), #Bukidnon(Talakag, Baungon, Libona, ManoloFortich, Lantapan, Kalilangan, Pangantucan, Kadingilan, DonCarlos), #NorthCotabato(Alamada, Banisilan), #MaguindanaoDelNorte(Buldon), #LanaoDelSur(Butig, LumbaBayabao, Maguing, Mulondo, BuadiposoBuntong, Taraka, Bumbaran, Wao), #ZamboangaDelNorte(JoseDalman, Manukan, Pres.ManuelA.Roxas and Sindangan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 06:03:31 +0000</pubDate>
-      <guid isPermaLink="false">e544c59a2c7ff21e4660fbeecc1f5b454de5b0ac</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 06:03:32 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
