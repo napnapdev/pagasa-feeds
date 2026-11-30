@@ -6,14 +6,14 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 30 Nov 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 01:15:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:03:19 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #SLPRSD</title>
       <description>Thunderstorm Watch #SLPRSD&lt;br /&gt; Issued at 10:00 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #BicolRegion within 12 hours.&lt;br /&gt; &lt;br /&gt; The public is advised to continue monitoring for updates.</description>
       <pubDate>Mon, 30 Nov 2026 01:16:10 +0000</pubDate>
       <guid isPermaLink="false">fa3e70c00bcd1de0571a6f3969315ee489393059</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns1:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 1 December, 2026</title>
@@ -22,7 +22,7 @@
       <pubDate>Mon, 30 Nov 2026 01:16:09 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_30Nov2026_1795999913.pdf</guid>
       <category>Special Forecast</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns4:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns2:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 1 December, 2026</title>
@@ -31,7 +31,7 @@
       <pubDate>Mon, 30 Nov 2026 01:16:08 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_30Nov2026_1795999895.pdf</guid>
       <category>Special Forecast</category>
-      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns5:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns3:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 2 #SLPRSD</title>
@@ -50,30 +50,30 @@
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 00:03:41 +0000</ns1:seen>
     </item>
     <item>
-      <title>Thunderstorm Advisory #SLPRSD</title>
-      <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 09:00 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
-      <pubDate>Sun, 29 Nov 2026 21:30:55 +0000</pubDate>
-      <guid isPermaLink="false">1f723fe41de7e554f21d611c960b286bfed548bf</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 21:30:55 +0000</ns3:seen>
-    </item>
-    <item>
       <title>Special Forecast: Valid until: 09:00 PM, 30 November, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_29Nov2026_1795986893.pdf</link>
       <description>Issued at: 09:00 PM, 29 November, 2026&lt;br /&gt;Valid until: 09:00 PM, 30 November, 2026</description>
-      <pubDate>Sun, 29 Nov 2026 21:30:54 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 21:30:55 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_29Nov2026_1795986893.pdf</guid>
       <category>Special Forecast</category>
-      <ns6:seen xmlns:ns6="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 21:30:55 +0000</ns6:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 21:30:55 +0000</ns4:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 30 November, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_29Nov2026_1795986869.pdf</link>
       <description>Issued at: 09:00 PM, 29 November, 2026&lt;br /&gt;Valid until: 09:00 PM, 30 November, 2026</description>
-      <pubDate>Sun, 29 Nov 2026 21:30:53 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 21:30:54 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_29Nov2026_1795986869.pdf</guid>
       <category>Special Forecast</category>
-      <ns7:seen xmlns:ns7="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 21:30:55 +0000</ns7:seen>
+      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 21:30:55 +0000</ns5:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #SLPRSD</title>
+      <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 09:00 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
+      <pubDate>Sun, 29 Nov 2026 21:30:53 +0000</pubDate>
+      <guid isPermaLink="false">1f723fe41de7e554f21d611c960b286bfed548bf</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 21:30:55 +0000</ns3:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 1 #SLPRSD</title>
@@ -154,40 +154,6 @@
       <guid isPermaLink="false">aad1dd8e55c80ef1f508bc3950de75d1263a8c1d</guid>
       <category>Thunderstorm Advisory</category>
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 06:03:33 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 AM, 30 November, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_29Nov2026_1795915819.pdf</link>
-      <description>Issued at: 09:00 AM, 29 November, 2026&lt;br /&gt;Valid until: 09:00 AM, 30 November, 2026</description>
-      <pubDate>Sun, 29 Nov 2026 02:33:49 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_29Nov2026_1795915819.pdf</guid>
-      <category>Special Forecast</category>
-      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns5:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 AM, 30 November, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_29Nov2026_1795915772.pdf</link>
-      <description>Issued at: 09:00 AM, 29 November, 2026&lt;br /&gt;Valid until: 09:00 AM, 30 November, 2026</description>
-      <pubDate>Sun, 29 Nov 2026 02:33:48 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_29Nov2026_1795915772.pdf</guid>
-      <category>Special Forecast</category>
-      <ns6:seen xmlns:ns6="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns6:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #SLPRSD</title>
-      <description>Thunderstorm Watch #SLPRSD&lt;br /&gt; Issued at 10:00 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #BicolRegion within 12 hours.&lt;br /&gt; &lt;br /&gt; The public is advised to continue monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 02:33:47 +0000</pubDate>
-      <guid isPermaLink="false">58a4e637b81fcc3a289dd70f998144cc4eb7968d</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 1 #SLPRSD</title>
-      <description>Thunderstorm Advisory No. 1 #SLPRSD&lt;br /&gt; Issued at 09:20 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; {EXPECTED INTENSITY} rainshowers with lightning and strong winds are expected over #NorthernSamar(Bobon, SanJose, Victoria, SanIsidro, Rosario), #Albay(RapuRapu, CityOfLigao, Oas, Camalig and Guinobatan).&lt;br /&gt; &lt;br /&gt; {EXPERIENCING INTENSITY} #Albay(LegazpiCity, CityOfTabaco, Daraga, Manito, SantoDomingo, Malilipot, Bacacay), #NorthernSamar(Mondragon, Catarman and LopeDeVega) and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 02:33:46 +0000</pubDate>
-      <guid isPermaLink="false">ab164a28b820551278ef7e2d8d065e35d3ed3053</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns1:seen>
     </item>
   </channel>
 </rss>

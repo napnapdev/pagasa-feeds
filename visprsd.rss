@@ -6,14 +6,30 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 30 Nov 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 01:15:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:03:28 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 5 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 5 #VISPRSD&lt;br /&gt; Issued at 09:49 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Antique(Tibiao and Barbaza) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Aklan(Ibajay, Malinao, Madalag, Libacao, Altavas, Banga, Balete), #Antique(Sebaste, Culasi), #Capiz(Jamindan, Tapaz, Pontevedra, PresidentRoxas, Pilar), #NegrosOccidental(CadizCity, Manapla, CityOfVictorias and EnriqueB.Magalona) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Mon, 30 Nov 2026 03:03:40 +0000</pubDate>
+      <guid isPermaLink="false">ec51957ae602920e883c4e38c049cb5acbc1b64e</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 03:03:40 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #NegrosOriental, #NegrosOccidental, #Aklan, #Iloilo, #Guimaras, #Capiz, #Antique, #SouthernLeyte, #Leyte, #EasternSamar, #Samar, #Cebu, #Bohol, #Biliran, #Siquijor, #Palawan and #OccidentalMindoro within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
+      <pubDate>Mon, 30 Nov 2026 03:03:39 +0000</pubDate>
+      <guid isPermaLink="false">9d5b86cba8c849d5dd09bac84d7950e5b550685e</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 03:03:40 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 4 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 4 #VISPRSD&lt;br /&gt; Issued at 08:49 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #EasternSamar(Taft), #Leyte(SanMiguel, Alangalang, Barugo), #Samar(Basey, CityOfCatbalogan, Jiabong, Motiong, Paranas, Hinabangan, Calbiga, Pinabacdao), #Biliran(Kawayan and Almeria) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #EasternSamar(CityOfBorongan, SanJulian, Sulat), #Samar(Zumarraga, Daram, Talalora, Villareal, SantaRita, CalbayogCity, SantaMargarita, Gandara, SanJorge, Pagsanghan, Tarangnan, SantoNiño, Almagro, SanSebastian), #Leyte(TaclobanCity, Babatngon, Palo, SantaFe, Leyte), #Biliran(Maripipi, Cabucgayan, Biliran, Caibiran, Culaba and Naval) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
       <pubDate>Mon, 30 Nov 2026 01:16:11 +0000</pubDate>
       <guid isPermaLink="false">bd510d0e53e17be9b8154d122b1fae511da5c750</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:11 +0000</ns0:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:11 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
@@ -186,30 +202,6 @@
       <guid isPermaLink="false">3f951e645b64d99f8450f5fbb9ef2bae95d61cfa</guid>
       <category>Thunderstorm Advisory</category>
       <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 03:31:00 +0000</ns4:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Siquijor, #Palawan and #OccidentalMindoro within 12 hours.</description>
-      <pubDate>Sun, 29 Nov 2026 02:33:49 +0000</pubDate>
-      <guid isPermaLink="false">44ccefe41c2c5d82537b71e935a31b6dd1d88d1c</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns3:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #NegrosOriental, #NegrosOccidental, #Aklan, #Iloilo, #Guimaras, #Capiz, #Antique, #SouthernLeyte, #Leyte, #EasternSamar, #Samar, #Cebu, #Bohol and #Biliran within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 02:33:48 +0000</pubDate>
-      <guid isPermaLink="false">619998b7248a490552630911c1ebdb06200ca9f1</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns4:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 7 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 7 #VISPRSD&lt;br /&gt; Issued at 09:42 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #EasternSamar(Maslog, Salcedo, Mercedes, Hernani, GeneralMacarthur, Quinapondan), #Samar(SanJoseDeBuan, Hinabangan, Paranas, Calbiga, Pinabacdao), #NegrosOriental(Basay), #Leyte(Macarthur, Javier, Abuyog, Mahaplag), #SouthernLeyte(Sogod, Hinunangan) and #NegrosOccidental(Ilog) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Samar(CalbayogCity, Matuguinao, Basey, Marabut), #EasternSamar(Dolores, CanAvid, Taft, SanJulian, Sulat, CityOfBorongan, Guiuan), #NegrosOriental(CityOfBayawan, CityOfTanjay), #NegrosOccidental(CityOfKabankalan) and #SouthernLeyte(Silago) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 02:33:47 +0000</pubDate>
-      <guid isPermaLink="false">bf2d38b5485be43dd190071c06caa07d1a16142b</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 02:33:49 +0000</ns3:seen>
     </item>
   </channel>
 </rss>
