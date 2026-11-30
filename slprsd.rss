@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 30 Nov 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 18:07:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:15:31 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 7 #SLPRSD</title>
+      <description>Heavy Rainfall Warning No. 7 #SLPRSD&lt;br /&gt; Weather System: Shear Line &lt;br /&gt; Issued at 11:00 PM 30 November 2026&lt;br /&gt; &lt;br /&gt; Red Warning: #Catanduanes&lt;br /&gt; Associated Hazard: Severe FLOODING in flood prone areas. Higher chances of LANDSLIDES over the landslide prone areas&lt;br /&gt; &lt;br /&gt; Orange Warning: #NorthernSamar&lt;br /&gt; Associated Hazard: FLOODING is threatening in low lying areas and near river channels. LANDSLIDES are threatening in landslide prone areas.&lt;br /&gt; &lt;br /&gt; Yellow Warning: #CamarinesSur(Caramoan, Garchitorena, Goa, Presentacion, SanJose, Siruma, Tinambac, Lagonoy) and #CamarinesNorte&lt;br /&gt; Associated Hazard: FLOODING in low lying areas and near river channels.&lt;br /&gt; &lt;br /&gt; Meanwhile, Moderate to occasionally heavy rains are expected over #Masbate(Aroroy, Baleno, Balud, Cataingan, Cawayan, Dimasalang, Esperanza, Mandaon, CityOfMasbate, Milagros, Mobo, Palanas, PioV.Corpuz, Placer, Uson), #Sorsogon(Bulan, Bulusan, Casiguran, Castilla, Donsol, Irosin, Juban, Magallanes, Matnog, Pilar, SantaMagdalena), #Albay(Camalig, Daraga, Guinobatan, Jovellar, Libon, CityOfLigao, Oas, PioDuran, Polangui), #CamarinesSur(Baao, Balatan, Bato, Bombon, Bula, Cabusao, Calabanga, Camaligan, Canaman, DelGallego, Gainza, IrigaCity, Libmanan, Lupi, Magarao, Milaor, Minalabac, Nabua, NagaCity, Ocampo, Pamplona, Pasacao, Pili, Ragay, SanFernando and Sipocot) within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Masbate(Batuan, Claveria, Monreal, SanFernando, SanJacinto, SanPascual), #Sorsogon(Barcelona, Gubat, PrietoDiaz, CityOfSorsogon), #Albay(Bacacay, LegazpiCity, Malilipot, Malinao, Manito, RapuRapu, SantoDomingo, CityOfTabaco, Tiwi), #CamarinesSur(Buhi, Sagñay and Tigaon) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 AM Tomorrow.</description>
+      <pubDate>Mon, 30 Nov 2026 18:15:51 +0000</pubDate>
+      <guid isPermaLink="false">1068091913e5fa07396ec714bad865ad42c4091b</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 18:15:51 +0000</ns0:seen>
+    </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 1 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_30Nov2026_1796041944.pdf</link>
@@ -14,7 +22,7 @@
       <pubDate>Mon, 30 Nov 2026 15:03:41 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_30Nov2026_1796041944.pdf</guid>
       <category>Special Forecast</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns1:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 1 December, 2026</title>
@@ -23,7 +31,7 @@
       <pubDate>Mon, 30 Nov 2026 15:03:40 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_30Nov2026_1796041898.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns2:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 6 #SLPRSD</title>
@@ -64,7 +72,7 @@
       <pubDate>Mon, 30 Nov 2026 01:16:10 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_30Nov2026_1795999913.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns3:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 1 December, 2026</title>
@@ -73,7 +81,7 @@
       <pubDate>Mon, 30 Nov 2026 01:16:09 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_30Nov2026_1795999895.pdf</guid>
       <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns3:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:10 +0000</ns4:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #SLPRSD</title>
