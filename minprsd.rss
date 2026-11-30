@@ -6,11 +6,27 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 30 Nov 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 15:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:03:20 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 5 #MINPRSD</title>
+      <description>Rainfall Advisory No. 5 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 02:00 AM 01 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #DavaoDeOro(Monkayo, Compostela, NewBataan, Laak, Montevista, Nabunturan, Mawab, Maco, Maragusan, Mabini), #DavaoOriental(Cateel, Caraga, Boston), #SurigaoDelSur(Lingig, CityOfBislig, Hinatuan, Tagbina, Barobo, Marihatag, SanAgustin, Lianga, Cagwait, Bayabas, Carmen, Cantilan, Madrid), #AgusanDelSur(Trento, Loreto, SantaJosefa, Veruela, Bunawan, Rosario, LaPaz, Talacogon, Prosperidad, SanFrancisco, CityOfBayugan, Sibagat), #DavaoDelNorte(Asuncion, SanIsidro, NewCorella, CityOfTagum, CityOfPanabo, Carmen, BraulioE.Dujali, SantoTomas, Kapalong, Talaingod), #MisamisOriental(Balingoan, Kinoguitan, Sugbongcogon, Binuangan, Medina), #DavaoCity and #SurigaoDelNorte(SurigaoCity) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rains are being experienced in #DavaoOriental(Baganga), #SurigaoDelSur(CityOfTandag, SanMiguel, Tago, Lanuza, Cortes) and #MisamisOriental(Talisayan) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 05:00 AM Today.</description>
+      <pubDate>Mon, 30 Nov 2026 18:03:38 +0000</pubDate>
+      <guid isPermaLink="false">1f836caf36592aa6b1588c1eeca2f7b65c59f613</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 18:03:38 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 09:00 PM 30 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
+      <pubDate>Mon, 30 Nov 2026 15:03:41 +0000</pubDate>
+      <guid isPermaLink="false">a2e04d995940277aecbffc4d8b77545124d3def0</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns1:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 4 #MINPRSD</title>
       <description>Rainfall Advisory No. 4 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 11:00 PM 30 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #ZamboangaDelNorte(LaLibertad, SergioOsmeñaSr., Mutia, Piñan, DapitanCity, Polanco), #MisamisOccidental(DonVictorianoChiongbian, Sinacaban, Jimenez, Panaon, Aloran, Tudela, Clarin, OzamisCity, TangubCity, Bonifacio, Concepcion, OroquietaCity, LopezJaena), #ZamboangaDelSur(Tambulig, Josefina, Molave, Mahayag, Lapuyan, Margosatubig, VincenzoA.Sagun, Dimataling, SanMiguel, Guipos, Dinas, SanPablo, Pitogo, Tabina), #ZamboangaSibugay(Mabuhay, Olutanga, Talusan, Payao, Imelda, Alicia, Malangas), #SurigaoDelNorte(SurigaoCity, Sison, TaganaAn, SanFrancisco, Placer), #DavaoDeOro(Monkayo, Compostela, NewBataan), #DavaoOriental(Cateel, Baganga, Caraga, Manay, Boston), #SurigaoDelSur(Lingig, CityOfBislig, Hinatuan, Tagbina, Barobo) and #AgusanDelSur(Trento) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 AM Tomorrow.</description>
-      <pubDate>Mon, 30 Nov 2026 15:03:41 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 15:03:40 +0000</pubDate>
       <guid isPermaLink="false">c75499566ed87cd2d21f1972ce5f298946c391bc</guid>
       <category>Rainfall Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns0:seen>
@@ -18,18 +34,10 @@
     <item>
       <title>Rainfall Advisory No. 3 #MINPRSD</title>
       <description>Rainfall Advisory No. 3 Amendment #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 09:40 PM 30 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #CotabatoCity, #DavaoDeOro(Pantukan, Maragusan, NewBataan, Compostela, Montevista, Monkayo, Laak), #DavaoOriental(GovernorGeneroso, SanIsidro, CityOfMati, Tarragona, Banaybanay, Lupon), #SurigaoDelSur(CityOfBislig, Tagbina, Lianga, SanAgustin, Marihatag, Cagwait, Bayabas, SanMiguel, Tago, CityOfTandag, Carmen, Lanuza, Madrid, Cortes, Cantilan, Carrascal, Barobo, Hinatuan), #ZamboangaCity, #LanaoDelNorte(SultanNagaDimaporo, Nunungan, Sapad, Kapatagan, Kolambugan, Tubod, Baroy, Lala), #LanaoDelSur(Picong, Malabang, Balabagan, Kapatagan, Marogong, Calanogas, Butig, SultanDumalondong, LumbacaUnayan, Tubaran, Pagayawan, Pualas), #DinagatIslands, #MisamisOccidental(TangubCity, Bonifacio, DonVictorianoChiongbian, Panaon, Aloran), #AgusanDelSur, #SurigaoDelNorte, #AgusanDelNorte(Kitcharao, Jabonga, Santiago), #Camiguin, #ZamboangaDelSur(SanPablo, SanMiguel, Lapuyan, Guipos, Kumalarang, Dumalinao, Tigbao, Labangan, PagadianCity, Tukuran, Lakewood, Bayog, Aurora, RamonMagsaysay, Sominot, Midsalip, Tambulig, Mahayag, Dumingag, Molave, Josefina), #ZamboangaSibugay(Alicia, Payao, Tungawan, Malangas, Imelda, RosellerLim, Buug, Siay, Ipil, Diplahan, Titay, Naga, Kabasalan), #MaguindanaoDelNorte, #DavaoDelNorte(SantoTomas, NewCorella, Asuncion, SanIsidro, Talaingod and Kapalong) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rains are being experienced in #DavaoOriental(Caraga, Baganga, Cateel, Boston, Manay), #SurigaoDelSur(Lingig), #MisamisOccidental(OzamisCity, Tudela, Clarin, Jimenez, Sinacaban), #ZamboangaDelSur(Tabina, Pitogo, VincenzoA.Sagun, Dimataling, Margosatubig, Dinas), #ZamboangaSibugay(Talusan, Olutanga and Mabuhay) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 PM Today.</description>
-      <pubDate>Mon, 30 Nov 2026 15:03:40 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 15:03:39 +0000</pubDate>
       <guid isPermaLink="false">372afdcd5405aa7f2ba73997342560a9c6ad4c9b</guid>
       <category>Rainfall Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 09:00 PM 30 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
-      <pubDate>Mon, 30 Nov 2026 15:03:39 +0000</pubDate>
-      <guid isPermaLink="false">a2e04d995940277aecbffc4d8b77545124d3def0</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns2:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 3 #MINPRSD</title>
