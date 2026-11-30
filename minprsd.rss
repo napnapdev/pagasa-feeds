@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 30 Nov 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 03:07:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:15:29 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro, #DavaoCity, #MisamisOccidental, #MisamisOriental, #Camiguin, #Bukidnon and #LanaoDelNorte within 12 hours.</description>
@@ -135,14 +135,6 @@
       <guid isPermaLink="false">e544c59a2c7ff21e4660fbeecc1f5b454de5b0ac</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 06:03:32 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 1 #MINPRSD&lt;br /&gt; Issued at 11:00 AM 29 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #MisamisOriental(CagayanDeOroCity), #LanaoDelNorte(Tagoloan, Magsaysay, Tubod, Baroy), #LanaoDelSur(TagoloanII, LumbaBayabao, Bubong, BuadiposoBuntong, Mulondo) and #Bukidnon(Kalilangan) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bukidnon(Talakag, Pangantucan, Baungon, Libona, ManoloFortich, Sumilao, ImpasugOng, Malitbog), #MisamisOriental(Claveria), #LanaoDelSur(Maguing), #LanaoDelNorte(IliganCity, Kolambugan, Tangcal and Maigo) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 03:07:39 +0000</pubDate>
-      <guid isPermaLink="false">4a05fc7a284da655e1fcc1e31e7d3a20c1d8e92a</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 03:07:39 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
