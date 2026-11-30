@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 30 Nov 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 06:15:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:30:42 +0000</lastBuildDate>
     <item>
       <title>Rainfall Advisory No. 3 #SLPRSD</title>
       <description>Heavy Rainfall Warning No. 3 #SLPRSD&lt;br /&gt; Weather System: Shearline / Easterlies &lt;br /&gt; Issued at 11:00 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Red Warning: #CamarinesNorte&lt;br /&gt; Associated Hazard: Severe FLOODING in flood prone areas. Higher chances of LANDSLIDES over the landslide prone areas&lt;br /&gt; &lt;br /&gt; Orange Warning: #Albay, #CamarinesSur and #Catanduanes&lt;br /&gt; Associated Hazard: FLOODING is threatening in low lying areas and near river channels. LANDSLIDES are threatening in landslide prone areas.&lt;br /&gt; &lt;br /&gt; Meanwhile, Moderate to occasionally heavy rains are expected over #NorthernSamar and #Marinduque within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Masbate(Batuan, SanFernando, SanJacinto, Monreal, Claveria, SanPascual) and #Sorsogon which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.</description>
@@ -138,14 +138,6 @@
       <guid isPermaLink="false">fdeedb52d5986a971bcfa092d6a2ef7d1826e7e8</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 09:03:36 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 4 #SLPRSD</title>
-      <description>Thunderstorm Advisory No. 4 #SLPRSD&lt;br /&gt; Issued at 02:10 PM 29 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #Sorsogon(Magallanes, Casiguran, Barcelona, Gubat), #Masbate(Monreal, SanJacinto, SanFernando, Batuan, PioV.Corpuz, Esperanza and Cataingan) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Sorsogon(Juban, Irosin, Bulusan, Bulan, Matnog, SantaMagdalena), #NorthernSamar(Lavezares and Allen) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 06:15:48 +0000</pubDate>
-      <guid isPermaLink="false">3c323770e35213e27435d03a1269450555878d31</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 06:15:48 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
