@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 30 Nov 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 18:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:07:21 +0000</lastBuildDate>
     <item>
       <title>Rainfall Advisory No. 5 #MINPRSD</title>
       <description>Rainfall Advisory No. 5 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 02:00 AM 01 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #DavaoDeOro(Monkayo, Compostela, NewBataan, Laak, Montevista, Nabunturan, Mawab, Maco, Maragusan, Mabini), #DavaoOriental(Cateel, Caraga, Boston), #SurigaoDelSur(Lingig, CityOfBislig, Hinatuan, Tagbina, Barobo, Marihatag, SanAgustin, Lianga, Cagwait, Bayabas, Carmen, Cantilan, Madrid), #AgusanDelSur(Trento, Loreto, SantaJosefa, Veruela, Bunawan, Rosario, LaPaz, Talacogon, Prosperidad, SanFrancisco, CityOfBayugan, Sibagat), #DavaoDelNorte(Asuncion, SanIsidro, NewCorella, CityOfTagum, CityOfPanabo, Carmen, BraulioE.Dujali, SantoTomas, Kapalong, Talaingod), #MisamisOriental(Balingoan, Kinoguitan, Sugbongcogon, Binuangan, Medina), #DavaoCity and #SurigaoDelNorte(SurigaoCity) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rains are being experienced in #DavaoOriental(Baganga), #SurigaoDelSur(CityOfTandag, SanMiguel, Tago, Lanuza, Cortes) and #MisamisOriental(Talisayan) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 05:00 AM Today.</description>
@@ -118,22 +118,6 @@
       <guid isPermaLink="false">057341c4d4c7b304d1b59efee79f82fe2b1aef1a</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 19:07:09 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 2 #MINPRSD</title>
-      <description>Rainfall Advisory No. 2 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 02:00 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #AgusanDelSur(Sibagat, CityOfBayugan, Prosperidad, SanFrancisco, Rosario, Bunawan, Trento), #MisamisOriental(GingoogCity, Magsaysay, Talisayan, Medina, Balingoan), #SurigaoDelSur(Tagbina, Lianga, SanAgustin, Marihatag, Cagwait, Bayabas, SanMiguel, Tago, Barobo, Hinatuan), #DavaoOriental(Baganga, Cateel, Manay, Tarragona), #AgusanDelNorte(LasNieves, Nasipit, Buenavista, ButuanCity, Magallanes, RemediosT.Romualdez, Carmen), #DavaoDeOro(Monkayo, Compostela, NewBataan) and #Camiguin within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelNorte, #DinagatIslands, #SurigaoDelSur(Lingig, CityOfBislig, CityOfTandag, Carmen, Lanuza, Madrid, Cortes, Cantilan, Carrascal), #DavaoOriental(Caraga, Boston), #AgusanDelNorte(CityOfCabadbaran, Santiago, Tubay, Jabonga and Kitcharao) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 05:00 AM Today.</description>
-      <pubDate>Sun, 29 Nov 2026 18:07:29 +0000</pubDate>
-      <guid isPermaLink="false">a8f9df76d30d21552e964a1ad0f41055b60ac689</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 18:07:29 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 8 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 8 #MINPRSD&lt;br /&gt; Issued at 01:20 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #MisamisOccidental(TangubCity, DonVictorianoChiongbian, Sinacaban, Tudela, Clarin), #ZamboangaDelSur(Josefina, Aurora, Molave, RamonMagsaysay, Mahayag), #ZamboangaDelNorte(Mutia, DapitanCity, Piñan), #ZamboangaCity, #LanaoDelNorte(Kapatagan and Lala) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #MisamisOccidental(OzamisCity, Bonifacio, Jimenez, Panaon), #ZamboangaDelNorte(LaLibertad) and #ZamboangaDelSur(Tambulig) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sun, 29 Nov 2026 18:07:28 +0000</pubDate>
-      <guid isPermaLink="false">1d601b440410c1cdd31888bd78ccf0d3a5028813</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 29 Nov 2026 18:07:29 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
