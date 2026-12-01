@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 01 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 00:03:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:07:19 +0000</lastBuildDate>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 2 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12012026_1796071755.pdf</link>
@@ -127,14 +127,6 @@
       <guid isPermaLink="false">bd510d0e53e17be9b8154d122b1fae511da5c750</guid>
       <category>Thunderstorm Advisory</category>
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 01:16:11 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 06:20 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Aklan(Nabas), #Antique(Libertad, Culasi, Tibiao, Barbaza, LauaAn), #Capiz(SapiAn, Ivisan, RoxasCity), #NegrosOccidental(CityOfVictorias, EnriqueB.Magalona), #Samar(CalbayogCity), #Leyte(TaclobanCity, Tabango, Kananga, Alangalang, Jaro, SanIsidro) and #Biliran within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Aklan(Malay, Buruanga, Ibajay, Tangalan, Makato, Malinao, Madalag, Libacao, Numancia, Lezo, Kalibo, Banga, NewWashington, Balete, Batan, Altavas), #Antique(Pandan, Sebaste), #Capiz(Jamindan, Tapaz, Panay, Panitan, Sigma, Mambusao, Dao), #NegrosOccidental(CadizCity, Manapla), #Samar(Almagro, Basey, Calbiga, CityOfCatbalogan, Daram, Gandara, Hinabangan, Jiabong, Marabut, Matuguinao, Motiong, Pinabacdao, SanJoseDeBuan, SanSebastian, SantaMargarita, SantaRita, SantoNiño, Talalora, Tarangnan, Villareal, Paranas, Zumarraga, TagapulAn, SanJorge, Pagsanghan), #Leyte(Babatngon, SanMiguel, Barugo, Carigara, Capoocan, Leyte, Calubian), #EasternSamar(CityOfBorongan, SanJulian, Sulat and Taft) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Mon, 30 Nov 2026 00:03:41 +0000</pubDate>
-      <guid isPermaLink="false">7486b07053dd7795b89f387cd307a46b428a422a</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 00:03:41 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
