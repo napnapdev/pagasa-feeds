@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 01 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 03:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:03:21 +0000</lastBuildDate>
     <item>
       <title>Rainfall Advisory No. 11 #SLPRSD</title>
       <description>Heavy Rainfall Warning No. 11 #SLPRSD&lt;br /&gt; Weather System: Shear Line &lt;br /&gt; Issued at 11:00 AM 01 December 2026&lt;br /&gt; &lt;br /&gt; Yellow Warning: #Catanduanes&lt;br /&gt; Associated Hazard: FLOODING in low lying areas and near river channels.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.</description>
@@ -54,7 +54,7 @@
       <pubDate>Mon, 30 Nov 2026 15:03:41 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_30Nov2026_1796041944.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns1:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 1 December, 2026</title>
@@ -63,7 +63,7 @@
       <pubDate>Mon, 30 Nov 2026 15:03:40 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_30Nov2026_1796041898.pdf</guid>
       <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns3:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns2:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 6 #SLPRSD</title>

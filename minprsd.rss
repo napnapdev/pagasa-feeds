@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 01 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 03:30:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:03:22 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 2 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 2 #MINPRSD&lt;br /&gt; Issued at 01:00 PM 01 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #DavaoOriental(Cateel, Boston, Baganga), #SurigaoDelSur(Lingig, CityOfBislig, Hinatuan), #DavaoDeOro(Compostela), #SurigaoDelNorte(SanFrancisco, TaganaAn, Sison), #DinagatIslands(Dinagat), #AgusanDelSur(Veruela and Rosario) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #AgusanDelSur(Bunawan, Trento, SantaJosefa), #SurigaoDelNorte(SurigaoCity), #DinagatIslands(Cagdianao) and #DavaoDeOro(Monkayo) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Tue, 01 Dec 2026 06:03:34 +0000</pubDate>
+      <guid isPermaLink="false">18784a53bece4dcdeb84aa09da4a86970f76cff9</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 06:03:34 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 01 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro, #DavaoCity, #MisamisOccidental, #MisamisOriental, #Bukidnon, #Camiguin and #LanaoDelNorte within 12 hours.</description>
       <pubDate>Tue, 01 Dec 2026 03:30:54 +0000</pubDate>
       <guid isPermaLink="false">cae97de5363f506ef5e46f8ce269237fb3fa5355</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 03:30:54 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 03:30:54 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
