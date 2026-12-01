@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 01 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 03:15:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:30:38 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 11 #SLPRSD</title>
+      <description>Heavy Rainfall Warning No. 11 #SLPRSD&lt;br /&gt; Weather System: Shear Line &lt;br /&gt; Issued at 11:00 AM 01 December 2026&lt;br /&gt; &lt;br /&gt; Yellow Warning: #Catanduanes&lt;br /&gt; Associated Hazard: FLOODING in low lying areas and near river channels.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.</description>
+      <pubDate>Tue, 01 Dec 2026 03:30:54 +0000</pubDate>
+      <guid isPermaLink="false">3d6cc7146db943915700bea5a285f514a1e727ff</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 03:30:54 +0000</ns0:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 10 #SLPRSD</title>
       <description>Heavy Rainfall Warning No. 10 #SLPRSD&lt;br /&gt; Weather System: Shear Line &lt;br /&gt; Issued at 08:00 AM 01 December 2026&lt;br /&gt; &lt;br /&gt; Orange Warning: #Catanduanes&lt;br /&gt; Associated Hazard: FLOODING is threatening in low lying areas and near river channels. LANDSLIDES are threatening in landslide prone areas.&lt;br /&gt; &lt;br /&gt; Yellow Warning: #CamarinesSur(Caramoan, Garchitorena, Goa, Lagonoy, Presentacion, Sagñay, SanJose, Siruma, Tinambac, Tigaon, Calabanga) and #CamarinesNorte&lt;br /&gt; Associated Hazard: FLOODING in low lying areas and near river channels.&lt;br /&gt; &lt;br /&gt; Meanwhile, Moderate to occasionally heavy rains are expected over #Masbate(SanPascual, Claveria) and #Albay within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #CamarinesSur(Bombon, Buhi, Cabusao, Camaligan, Canaman, DelGallego, Gainza, Lupi, Magarao, Milaor, NagaCity, Pamplona, Pili, Ragay, Sipocot, Libmanan, Minalabac, SanFernando, Pasacao, IrigaCity, Nabua, Bato, Balatan, Bula, Baao, Ocampo) and #Marinduque which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 AM Today.</description>
       <pubDate>Tue, 01 Dec 2026 03:03:47 +0000</pubDate>
       <guid isPermaLink="false">cdf07310437ce860bbb516d956a60fe04512dc02</guid>
       <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 03:03:47 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 03:03:47 +0000</ns1:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 9 #SLPRSD</title>
@@ -46,7 +54,7 @@
       <pubDate>Mon, 30 Nov 2026 15:03:41 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_30Nov2026_1796041944.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns2:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 1 December, 2026</title>
@@ -55,7 +63,7 @@
       <pubDate>Mon, 30 Nov 2026 15:03:40 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_30Nov2026_1796041898.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns3:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 6 #SLPRSD</title>
@@ -80,14 +88,6 @@
       <guid isPermaLink="false">b7698cfa706c6f811b25dc36e4a786b8aa959aa4</guid>
       <category>Rainfall Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 09:31:04 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 3 #SLPRSD</title>
-      <description>Heavy Rainfall Warning No. 3 #SLPRSD&lt;br /&gt; Weather System: Shearline / Easterlies &lt;br /&gt; Issued at 11:00 AM 30 November 2026&lt;br /&gt; &lt;br /&gt; Red Warning: #CamarinesNorte&lt;br /&gt; Associated Hazard: Severe FLOODING in flood prone areas. Higher chances of LANDSLIDES over the landslide prone areas&lt;br /&gt; &lt;br /&gt; Orange Warning: #Albay, #CamarinesSur and #Catanduanes&lt;br /&gt; Associated Hazard: FLOODING is threatening in low lying areas and near river channels. LANDSLIDES are threatening in landslide prone areas.&lt;br /&gt; &lt;br /&gt; Meanwhile, Moderate to occasionally heavy rains are expected over #NorthernSamar and #Marinduque within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Masbate(Batuan, SanFernando, SanJacinto, Monreal, Claveria, SanPascual) and #Sorsogon which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.</description>
-      <pubDate>Mon, 30 Nov 2026 03:30:51 +0000</pubDate>
-      <guid isPermaLink="false">4c327f3768be4b365b1b9dd67b6a58c4eefaa1cc</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 03:30:51 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
