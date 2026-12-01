@@ -5,8 +5,32 @@
     <link>https://www.pagasa.dost.gov.ph/regional-forecast/slprsd</link>
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
-    <pubDate>Tue, 01 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 06:30:39 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 17:00:00 +0800</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:03:19 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 12 #SLPRSD</title>
+      <description>Heavy Rainfall Warning No. 12 FINAL #SLPRSD&lt;br /&gt; Weather System: Shear Line &lt;br /&gt; Issued at 02:00 PM 01 December 2026&lt;br /&gt; &lt;br /&gt; All RAINFALL WARNING over forecast areas are now terminated.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are still advised to MONITOR the weather condition.</description>
+      <pubDate>Tue, 01 Dec 2026 09:03:36 +0000</pubDate>
+      <guid isPermaLink="false">01f33cfb2693302f670e011cf629797d536f17fb</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 09:03:36 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 2 #SLPRSD</title>
+      <description>Thunderstorm Advisory No. 2 #SLPRSD&lt;br /&gt; Issued at 03:30 PM 01 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over #Albay(Manito, RapuRapu), #CamarinesNorte(Vinzons, Talisay, Daet), #Masbate(Aroroy), #NorthernSamar(SilvinoLobos and Mondragon) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Albay(Tiwi), #CamarinesSur(Presentacion, SanJose, Caramoan, Buhi, Sagñay, Tigaon, Lagonoy, Goa, Garchitorena) and #Masbate(Claveria) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Tue, 01 Dec 2026 09:03:35 +0000</pubDate>
+      <guid isPermaLink="false">9b3e919d5a96b667d8c1c636e2573d27cb1ab072</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 09:03:36 +0000</ns1:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 1 #SLPRSD</title>
+      <description>Thunderstorm Advisory No. 1 #SLPRSD&lt;br /&gt; Issued at 02:45 PM 01 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are being experienced in #Albay(Tiwi), #CamarinesSur(Presentacion, SanJose and Caramoan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Tue, 01 Dec 2026 09:03:34 +0000</pubDate>
+      <guid isPermaLink="false">0fd224f8ef58d59e92f989c747832211f95db5f3</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 09:03:36 +0000</ns2:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 11 #SLPRSD</title>
       <description>Heavy Rainfall Warning No. 11 #SLPRSD&lt;br /&gt; Weather System: Shear Line &lt;br /&gt; Issued at 11:00 AM 01 December 2026&lt;br /&gt; &lt;br /&gt; Yellow Warning: #Catanduanes&lt;br /&gt; Associated Hazard: FLOODING in low lying areas and near river channels.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.</description>
@@ -54,7 +78,7 @@
       <pubDate>Mon, 30 Nov 2026 15:03:41 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_30Nov2026_1796041944.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns1:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns3:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 1 December, 2026</title>
@@ -63,7 +87,7 @@
       <pubDate>Mon, 30 Nov 2026 15:03:40 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_30Nov2026_1796041898.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns2:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 15:03:41 +0000</ns4:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 6 #SLPRSD</title>
