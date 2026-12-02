@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 02 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 10:40:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:03:35 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 3 #SLPRSD</title>
+      <description>Thunderstorm Advisory No. 3 #SLPRSD&lt;br /&gt; Issued at 07:00 PM 02 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #Sorsogon(Juban, Casiguran, Irosin, Matnog), #Masbate(Monreal, SanJacinto, SanFernando and Batuan) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Sorsogon(CityOfSorsogon, Magallanes, Bulan, Castilla, Pilar), #Albay(Manito, LegazpiCity, RapuRapu, Bacacay, SantoDomingo), #Masbate(SanPascual, Claveria), #Romblon(Romblon, Cajidiocan, SanFernando and Magdiwang) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Wed, 02 Dec 2026 12:03:50 +0000</pubDate>
+      <guid isPermaLink="false">4f60d5d964d34325867d6c650d8d72f2e9ebd25b</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 12:03:50 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #SLPRSD</title>
       <description>Thunderstorm Advisory No. 2 #SLPRSD&lt;br /&gt; Issued at 05:00 PM 02 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #Romblon(SanAgustin, Calatrava, Magdiwang and SanFernando) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Albay(RapuRapu, Bacacay, SantoDomingo, LegazpiCity, Manito, Daraga, Camalig, CityOfTabaco, Malilipot, Malinao, Guinobatan, CityOfLigao, Jovellar, PioDuran), #Sorsogon(Castilla, CityOfSorsogon, Pilar, PrietoDiaz, Donsol) and #Romblon(Romblon) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
       <pubDate>Wed, 02 Dec 2026 10:40:42 +0000</pubDate>
       <guid isPermaLink="false">64b70c96408603703a335f3342fd98cc3ab8798a</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 10:40:42 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 10:40:42 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #SLPRSD</title>
@@ -30,7 +38,7 @@
       <pubDate>Wed, 02 Dec 2026 03:03:33 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_02Dec2026_1796173379.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 03:03:33 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 03:03:33 +0000</ns2:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 3 December, 2026</title>
@@ -39,7 +47,7 @@
       <pubDate>Wed, 02 Dec 2026 03:03:32 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_02Dec2026_1796173355.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 03:03:33 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 03:03:33 +0000</ns3:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 2 December, 2026</title>
@@ -48,7 +56,7 @@
       <pubDate>Tue, 01 Dec 2026 15:03:50 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_01Dec2026_1796128299.pdf</guid>
       <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 15:03:50 +0000</ns3:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 15:03:50 +0000</ns4:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 2 December, 2026</title>
@@ -57,7 +65,7 @@
       <pubDate>Tue, 01 Dec 2026 15:03:49 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_01Dec2026_1796128239.pdf</guid>
       <category>Special Forecast</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 15:03:50 +0000</ns4:seen>
+      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 15:03:50 +0000</ns5:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 5 #SLPRSD</title>
@@ -66,22 +74,6 @@
       <guid isPermaLink="false">acf08515e3b6715fba238cc9e7e75993b5cc4093</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 15:03:50 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 4 #SLPRSD</title>
-      <description>Thunderstorm Advisory No. 4 #SLPRSD&lt;br /&gt; Issued at 07:20 PM 01 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over #Marinduque(Buenavista, Gasan, Torrijos), #Albay(Oas, CityOfLigao, Tiwi, Malinao, CityOfTabaco, Malilipot, Bacacay, RapuRapu), #Masbate(SanPascual, Claveria), #CamarinesSur(Buhi), #Sorsogon(PrietoDiaz, Gubat, Barcelona, Bulusan), #NorthernSamar(Allen, Lavezares, Rosario, SanJose, Biri), #Romblon(Magdiwang, SanFernando and Cajidiocan) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #CamarinesNorte(SantaElena, Capalonga, Labo, JosePanganiban, Paracale, Vinzons), #Albay(Libon, Polangui), #CamarinesSur(IrigaCity, Nabua, Bato), #Romblon(SanAgustin, Calatrava, SanAndres and Romblon) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Tue, 01 Dec 2026 11:54:24 +0000</pubDate>
-      <guid isPermaLink="false">34f7c41198e817d5f56b8bb0ffea0624e8149811</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 11:54:24 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 3 #SLPRSD</title>
-      <description>Thunderstorm Advisory No. 3 #SLPRSD&lt;br /&gt; Issued at 05:30 PM 01 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are being experienced in #CamarinesNorte(Paracale, Labo, Vinzons, Talisay, SanVicente, Daet, Mercedes, JosePanganiban), #Masbate(Mobo, Uson, Monreal, SanJacinto, Claveria, SanPascual), #NorthernSamar(Pambujan, SanRoque, Laoang, SilvinoLobos, Catubig and LasNavas) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Tue, 01 Dec 2026 11:54:23 +0000</pubDate>
-      <guid isPermaLink="false">18d50b8e4be46bb7461344501194c91aa5a10aaf</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 11:54:24 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
