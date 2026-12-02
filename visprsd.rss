@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 03 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 21:15:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:30:43 +0000</lastBuildDate>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 4 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12032026_1796244950.pdf</link>
@@ -151,15 +151,6 @@
       <guid isPermaLink="false">829c884f16dcaff1a3d85180b0d5b0605bbbd0d5</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 00:03:38 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 05:00 AM, 3 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12022026_1796159309.pdf</link>
-      <description>Issued at: 05:00 AM, 2 December, 2026&lt;br /&gt;Valid until: 05:00 AM, 3 December, 2026</description>
-      <pubDate>Tue, 01 Dec 2026 21:15:55 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12022026_1796159309.pdf</guid>
-      <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 21:15:55 +0000</ns3:seen>
     </item>
   </channel>
 </rss>
