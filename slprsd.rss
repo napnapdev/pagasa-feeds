@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 02 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 21:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:03:22 +0000</lastBuildDate>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 2 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_01Dec2026_1796128299.pdf</link>
@@ -88,14 +88,6 @@
       <guid isPermaLink="false">cdf07310437ce860bbb516d956a60fe04512dc02</guid>
       <category>Rainfall Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 01 Dec 2026 03:03:47 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 9 #SLPRSD</title>
-      <description>Heavy Rainfall Warning No. 9 #SLPRSD&lt;br /&gt; Weather System: Shear Line &lt;br /&gt; Issued at 05:00 AM 01 December 2026&lt;br /&gt; &lt;br /&gt; Red Warning: #Catanduanes&lt;br /&gt; Associated Hazard: Severe FLOODING in flood prone areas. Higher chances of LANDSLIDES over the landslide prone areas&lt;br /&gt; &lt;br /&gt; Orange Warning: #CamarinesSur(Caramoan, Garchitorena, Goa, Lagonoy, Presentacion, SanJose, Siruma, Tinambac) and #CamarinesNorte&lt;br /&gt; Associated Hazard: FLOODING is threatening in low lying areas and near river channels. LANDSLIDES are threatening in landslide prone areas.&lt;br /&gt; &lt;br /&gt; Meanwhile, Moderate to occasionally heavy rains are expected over #Albay(Camalig, Daraga, Guinobatan, Jovellar, LegazpiCity, CityOfLigao, Manito, Oas, PioDuran, SantoDomingo), #Masbate(SanPascual, Claveria), #Sorsogon(Donsol, Pilar, Castilla and CityOfSorsogon) within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #CamarinesSur(Bombon, Buhi, Cabusao, Calabanga, Camaligan, Canaman, DelGallego, Gainza, Lupi, Magarao, Milaor, NagaCity, Ocampo, Pamplona, Pili, Ragay, Sagñay, Sipocot, Tigaon, Libmanan, Minalabac, SanFernando, Pasacao, IrigaCity, Nabua, Bato, Balatan, Bula, Baao), #Albay(Bacacay, Libon, Malilipot, Malinao, Polangui, CityOfTabaco, Tiwi and RapuRapu) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 08:00 AM Today.</description>
-      <pubDate>Mon, 30 Nov 2026 23:16:59 +0000</pubDate>
-      <guid isPermaLink="false">e2b0925fb8d253be159278fccf722503386686fd</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 30 Nov 2026 23:16:59 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
