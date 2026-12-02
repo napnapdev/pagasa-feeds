@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 02 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 12:15:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:30:40 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 12 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 12 #VISPRSD&lt;br /&gt; Issued at 08:23 PM 02 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Cebu(Daanbantayan, Medellin, Tabogon, SanRemigio, CityOfBogo, Badian, Moalboal, Ronda, Alcantara, Alegria, Alcoy, SanFernando, CityOfCarcar, Sibonga, CityOfNaga, Aloguinsan, Barili, Dumanjug, Minglanilla, Pinamungajan, Boljoon, Malabuyoc, Pilar, Poro, Tudela, SanFrancisco), #Leyte(CityOfBaybay, Hilongos, Hindang, Inopacan, Bato and Matalom) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SouthernLeyte, #Leyte(Abuyog, Mahaplag, Javier, Macarthur), #Cebu(Argao, Dalaguete), #Capiz(Cuartero, Dumarao, MaAyon, Dumalag), #Iloilo(Lemery, Bingawan), #NegrosOccidental(CadizCity and SagayCity) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Wed, 02 Dec 2026 12:31:02 +0000</pubDate>
+      <guid isPermaLink="false">729ceaae13e80e78619825bd141900777869f33d</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 12:31:02 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 11 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 11 #VISPRSD&lt;br /&gt; Issued at 07:37 PM 02 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Cebu(CebuCity, Compostela, DanaoCity, Carmen, Catmon, CityOfTalisay, Minglanilla), #Guimaras(Buenavista, SanLorenzo, Jordan), #Iloilo(Dumangas, BarotacNuevo, Zarraga, Leganes, IloiloCity), #Biliran(Kawayan and Almeria) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(MandaueCity, LapuLapuCity, Cordova, Liloan, Consolacion), #Biliran(Culaba, Caibiran, Cabucgayan, Biliran, Naval), #Leyte(Calubian, SanIsidro, Leyte, Capoocan, Tabango, Villaba, Carigara, Barugo, SanMiguel, Kananga, MatagOb, Merida, OrmocCity, Palompon, Isabel, Jaro, Alangalang, Babatngon, TaclobanCity, Tunga), #Aklan(Madalag, Libacao, Malinao, Tangalan, Ibajay, Balete, Altavas, Batan, Banga, Makato, Lezo, Nabas, Kalibo, NewWashington, Numancia), #Capiz(Jamindan), #Antique(Culasi, Sebaste and Pandan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
       <pubDate>Wed, 02 Dec 2026 12:07:38 +0000</pubDate>
       <guid isPermaLink="false">f42bb3d22f3f2cc822d65c02328bd93049eb9f72</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 12:07:38 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 12:07:38 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 10 #VISPRSD</title>
@@ -21,7 +29,7 @@
       <pubDate>Wed, 02 Dec 2026 10:40:42 +0000</pubDate>
       <guid isPermaLink="false">9a285d7e899968e044557f6db744dabbbb4f3c4e</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 10:40:42 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 10:40:42 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 9 #VISPRSD</title>
