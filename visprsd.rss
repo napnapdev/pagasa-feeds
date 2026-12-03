@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 03 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 00:30:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:03:33 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 AM 03 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #NegrosOriental, #NegrosOccidental, #Aklan, #Iloilo, #Guimaras, #Capiz, #Antique, #SouthernLeyte, #Leyte, #EasternSamar, #Samar, #Cebu, #Bohol, #Biliran, #Siquijor, #Palawan and #OccidentalMindoro within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
+      <pubDate>Thu, 03 Dec 2026 03:03:45 +0000</pubDate>
+      <guid isPermaLink="false">5d81acaf0a2307a44243e3378ee49fd6f3c85bbf</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 03 Dec 2026 03:03:45 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 08:42 AM 03 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #EasternSamar(Giporlos, GeneralMacarthur, Hernani, Balangiga), #Bohol(Antequera, Dauis, Maribojoc, Loon, Panglao, Pilar, Talibon, BienUnido, Danao, Dagohoy, Candijay and Anda) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SouthernLeyte, #Leyte(Abuyog, Mahaplag, Inopacan, Hindang, Bato, Matalom, Hilongos, CityOfBaybay, Javier), #Bohol(Baclayon, Alburquerque, Loboc, Loay, Sikatuna, Corella, Lila, Bilar, Sevilla, Balilihan, Cortes, TagbilaranCity, Trinidad, SanMiguel, Ubay, Pres.CarlosP.Garcia, Mabini, Alicia), #EasternSamar(Guiuan, Mercedes, Salcedo and Quinapondan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Thu, 03 Dec 2026 03:03:44 +0000</pubDate>
+      <guid isPermaLink="false">f9d8b27eddbf50a83d469f9cdd6a3f8c8889d70a</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 03 Dec 2026 03:03:45 +0000</ns1:seen>
+    </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 4 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12032026_1796244950.pdf</link>
@@ -14,7 +30,7 @@
       <pubDate>Wed, 02 Dec 2026 21:03:36 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12032026_1796244950.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 21:03:36 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 21:03:36 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
@@ -127,22 +143,6 @@
       <guid isPermaLink="false">761bd5c1d4789944a958dbd98ef2f85be46ac469</guid>
       <category>Thunderstorm Advisory</category>
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 AM 02 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #NegrosOriental, #NegrosOccidental, #Aklan, #Iloilo, #Guimaras, #Capiz, #Antique, #SouthernLeyte, #Leyte, #EasternSamar, #Samar, #Cebu, #Bohol, #Biliran, #Siquijor, #Palawan and #OccidentalMindoro within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
-      <pubDate>Wed, 02 Dec 2026 03:03:33 +0000</pubDate>
-      <guid isPermaLink="false">7c8e3029825e26a93072570098d29566648fec12</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 03:03:33 +0000</ns3:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 09:02 AM 02 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Palawan(Brooke'sPoint, SofronioEspanola, Narra, Bataraza and Balabac) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Wed, 02 Dec 2026 03:03:32 +0000</pubDate>
-      <guid isPermaLink="false">81237fb7fb000942df784f30849732c4314c2084</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 03:03:33 +0000</ns1:seen>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 03 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 00:30:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:03:25 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 1 #NCRPRSD</title>
       <description>Thunderstorm Advisory No. 1 #NCR_PRSD&lt;br /&gt; Issued at: 5:53 AM, 03 December 2026(Thursday)&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over Quezon (Burdeos, Panukulan, Polillo, Patnanungan, Jomalig, Tagkawayan, Calauag, Quezon, Alabat, Guinayangan, Lopez, Buenavista, Gumaca, Pitogo, Unisan, Atimonan, Padre Burgos, Agdangan, Mauban, Macalelon, Plaridel, Catanauan, General Luna, Mulanay, San Narciso, San Andres, San Francisco, Real, Infanta, General Nakar, and Pagbilao) within the next 2 hours.&lt;br /&gt; &lt;br /&gt; The above condition is affecting Quezon (Perez) which may persist within 2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -16,21 +16,13 @@
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 03 Dec 2026 00:03:45 +0000</ns0:seen>
     </item>
     <item>
-      <title>Thunderstorm Advisory #NCRPRSD</title>
-      <description>Thunderstorm Watch #NCR_PRSD&lt;br /&gt; Issued at: 10:00 AM, 02 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over Greater Metro Manila Area(Metro Manila, Bulacan, Rizal, Laguna and Cavite) within 12 hours. &lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
-      <pubDate>Wed, 02 Dec 2026 03:03:33 +0000</pubDate>
-      <guid isPermaLink="false">c4624f848f4e24ac25b9a1e54514822da640727c</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 03:03:33 +0000</ns0:seen>
-    </item>
-    <item>
       <title>Special Forecast: SPECIAL FORECAST FOR TAAL VOLCANO</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</link>
       <description>SPECIAL FORECAST FOR TAAL VOLCANO</description>
       <pubDate>Sun, 07 May 2000 02:38:27 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns1:seen>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
