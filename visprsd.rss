@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 04 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 12:15:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:30:40 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 2 #VISPRSD</title>
+      <description>Heavy Rainfall Warning No. 2 #VISPRSD&lt;br /&gt; Weather System: Low Pressure Area (LPA) &lt;br /&gt; Issued at 08:00 PM 04 December 2026&lt;br /&gt; &lt;br /&gt; Yellow Warning: #Palawan(PuertoPrincesaCity, Aborlan, Narra, Roxas, SofronioEspanola, Brooke'sPoint, Quezon and SanVicente)&lt;br /&gt; Associated Hazard: FLOODING IS POSSIBLE in low-lying areas and LANDSLIDES in mountainous areas.&lt;br /&gt; &lt;br /&gt; Meanwhile, Light to Moderate with occasionally Heavy rains are expected over #Palawan(Bataraza and Linapacan) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Palawan(Rizal, Dumaran, Taytay, Araceli, ElNido and Kalayaan) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 PM Today.</description>
+      <pubDate>Fri, 04 Dec 2026 12:30:56 +0000</pubDate>
+      <guid isPermaLink="false">0391b1f41aacd9b17cae48dcf85c30649e437ed3</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 12:30:56 +0000</ns0:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 1 #VISPRSD</title>
       <description>Heavy Rainfall Warning No. 1 #VISPRSD&lt;br /&gt; Weather System: Low Pressure Area (LPA) &lt;br /&gt; Issued at 06:20 PM 04 December 2026&lt;br /&gt; &lt;br /&gt; Yellow Warning: #Palawan(PuertoPrincesaCity, Aborlan, Narra and Roxas)&lt;br /&gt; Associated Hazard: FLOODING IS POSSIBLE in low-lying areas and LANDSLIDES in mountainous areas.&lt;br /&gt; &lt;br /&gt; Meanwhile, Light to Moderate with occasionally Heavy rains are expected over #Palawan(Bataraza, Rizal, Balabac and Taytay) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Palawan(SofronioEspanola, Brooke'sPoint, Quezon, Dumaran, SanVicente, Magsaysay, Cuyo, Agutaya and Araceli) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 08:00 PM Today.</description>
       <pubDate>Fri, 04 Dec 2026 12:03:42 +0000</pubDate>
       <guid isPermaLink="false">d217a0ee41b552db61e216cb3f7cf6722b21fc9a</guid>
       <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 12:03:42 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 12:03:42 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 13 #VISPRSD</title>
@@ -21,7 +29,7 @@
       <pubDate>Fri, 04 Dec 2026 12:03:41 +0000</pubDate>
       <guid isPermaLink="false">c7aa8f720c0d82e9802d96e77aff44019d7b9bfc</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 12:03:42 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 12:03:42 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 12 #VISPRSD</title>
@@ -224,14 +232,6 @@
       <guid isPermaLink="false">ca4ea53f8407ff683ad84c88089631aee54b1c5b</guid>
       <category>Thunderstorm Advisory</category>
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Thu, 03 Dec 2026 12:31:12 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 3 #VISPRSD</title>
-      <description>Rainfall Advisory No. 3 #VISPRSD&lt;br /&gt; Weather System: Intertropical Convergence Zone (ITCZ) &lt;br /&gt; Issued at 08:00 PM 03 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rains are expected over #Cebu(Argao, CityOfCarcar, Sibonga, Barili, Dumanjug, Alcantara, Aloguinsan, SantaFe, Bantayan, Madridejos, Ronda), #NegrosOriental(Jimalalud, CityOfGuihulngan, LaLibertad), #NegrosOccidental(Isabela, Binalbagan, CityOfHimamaylan, MoisesPadilla, Hinigaran, LaCastellana, LaCarlotaCity, Pontevedra, SanEnrique, BagoCity, Valladolid, Pulupandan), #Guimaras, #Samar(Almagro, Basey, CalbayogCity, Calbiga, CityOfCatbalogan, Daram, Gandara, Hinabangan, Jiabong, Marabut, Motiong, Pinabacdao, SanSebastian, SantaMargarita, SantaRita, SantoNiño, Talalora, Tarangnan, Villareal, Paranas, Zumarraga, TagapulAn, SanJorge, Pagsanghan), #Iloilo(Ajuy, Alimodian, Anilao, Badiangan, Balasan, Banate, BarotacNuevo, BarotacViejo, Batad, Bingawan, Cabatuan, Calinog, Carles, Concepcion, Dingle, Dueñas, Dumangas, Estancia, IloiloCity, Janiuay, Lambunao, Leganes, Lemery, Leon, Maasin, Mina, NewLucena, CityOfPassi, Pavia, Pototan, SanDionisio, SanEnrique, SanMiguel, SanRafael, SantaBarbara, Sara, Zarraga, Oton, Tigbauan, Miagao, Tubungan, Guimbal, Igbaras), #EasternSamar(Lawaan, Balangiga, Giporlos, Quinapondan, Salcedo, Maydolong, Balangkayan, Llorente, GeneralMacarthur, Mercedes, Guiuan, Hernani, CityOfBorongan), #Antique(Sibalom, SanRemigio, Patnongon, Valderrama, Bugasong, LauaAn, Barbaza and Tibiao) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte, #SouthernLeyte, #Bohol, #Cebu(Poro, Tudela, Pilar, SanFrancisco, Moalboal, Dalaguete, Badian, Alegria, Alcoy, Boljoon, Oslob, Samboan, Santander, Malabuyoc, Ginatilan, SanFernando, CityOfNaga, Pinamungajan, Daanbantayan, Medellin, CityOfBogo, Tabogon, SanRemigio, Tabuelan, Borbon, LapuLapuCity, Cordova, CebuCity, CityOfTalisay, Minglanilla, Consolacion, MandaueCity, DanaoCity, Compostela, Liloan, Balamban, ToledoCity, Asturias, Tuburan, Carmen, Catmon, Sogod), #Biliran, #NegrosOriental(Manjuyod, Mabinay, BaisCity, CityOfBayawan, Basay, CityOfTanjay, Pamplona, Amlan, SanJose, Valencia, DumagueteCity, Sibulan, Zamboanguita, Siaton, SantaCatalina, Bindoy, Ayungon, Tayasan, Dauin, Bacong, Vallehermoso, CanlaonCity), #NegrosOccidental(Ilog, HinobaAn, Cauayan, CityOfKabankalan, CityOfSipalay, Candoni, SanCarlosCity, Calatrava, SalvadorBenedicto, Murcia, Manapla, CityOfVictorias, EnriqueB.Magalona, SilayCity, BacolodCity, CityOfTalisay, CadizCity, SagayCity, CityOfEscalante, Toboso), #Capiz, #Siquijor, #Aklan, #Antique(Caluya, Culasi, Libertad, Pandan and Sebaste) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 PM Today.</description>
-      <pubDate>Thu, 03 Dec 2026 12:15:48 +0000</pubDate>
-      <guid isPermaLink="false">51a79b06da6ae25cbe3d8d79b792eb1f2899059e</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 03 Dec 2026 12:15:48 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
