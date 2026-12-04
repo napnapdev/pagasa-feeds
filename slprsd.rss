@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Sat, 05 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 21:03:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:07:20 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 18 #SLPRSD</title>
       <description>Thunderstorm Advisory No. 18 #SLPRSD&lt;br /&gt; Issued at 03:30 AM 05 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #NorthernSamar(Rosario, SanJose, Bobon, Victoria, SanIsidro), #Masbate(SanFernando, Batuan, Uson, Dimasalang, Palanas, Cataingan, PioV.Corpuz, Aroroy, Baleno, CityOfMasbate, Mobo), #CamarinesSur(Goa, Tinambac, Siruma, Tigaon, Buhi), #Albay(Polangui, Oas), #CamarinesNorte(Capalonga, SantaElena), #OrientalMindoro(PuertoGalera, SanTeodoro, Baco, CityOfCalapan, Victoria, Naujan), #Marinduque(SantaCruz, Torrijos and Buenavista) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #CamarinesSur(Sagñay, SanJose, Presentacion, Caramoan, Garchitorena, Lagonoy), #Albay(Tiwi, Malinao, CityOfTabaco, Malilipot, SantoDomingo, Daraga, LegazpiCity, Camalig, Guinobatan, CityOfLigao, PioDuran, Jovellar, Manito, RapuRapu, Bacacay), #Sorsogon, #NorthernSamar(Capul, SanAntonio, SanVicente, Allen, Lavezares, Biri), #Masbate(Monreal, SanJacinto), #CamarinesNorte(JosePanganiban, Paracale, Vinzons, Talisay, Daet and Mercedes) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -147,14 +147,6 @@
       <guid isPermaLink="false">61abffddbdff77d8508f0917e4b7d44b12fef5da</guid>
       <category>Thunderstorm Advisory</category>
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 00:03:32 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 5 #SLPRSD</title>
-      <description>Thunderstorm Advisory No. 5 #SLPRSD&lt;br /&gt; Issued at 04:00 AM 04 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #NorthernSamar(SanVicente, SanAntonio, Capul, Lavezares, Allen, Rosario, Biri, Palapag), #Masbate(PioV.Corpuz, Esperanza, Cataingan and Placer) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #NorthernSamar(Bobon, Catarman, Catubig, Gamay, Laoang, Lapinig, LasNavas, Mondragon, Pambujan, SanIsidro, SanJose, SanRoque, SilvinoLobos, LopeDeVega, Victoria and Mapanas) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Thu, 03 Dec 2026 21:03:56 +0000</pubDate>
-      <guid isPermaLink="false">7d1faac78311e7539f1fbcd2b76d589be84b06f9</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 03 Dec 2026 21:03:56 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
