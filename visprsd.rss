@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Sat, 05 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 21:07:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:15:29 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 2 #VISPRSD&lt;br /&gt; Issued at 04:27 AM 05 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Cebu(SantaFe), #Samar(Calbiga, Talalora), #EasternSamar(Maydolong), #Leyte(Babatngon and TaclobanCity) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(Daanbantayan, Medellin), #Samar(SantaRita, Villareal, Basey, Pinabacdao) and #EasternSamar(CityOfBorongan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -232,14 +232,6 @@
       <guid isPermaLink="false">07532ad4a58f94b41db1fb3cd9f27054f55eb1c6</guid>
       <category>Thunderstorm Advisory</category>
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 00:03:32 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 6 #VISPRSD</title>
-      <description>Rainfall Advisory No. 6 #VISPRSD&lt;br /&gt; Weather System: Intertropical Convergence Zone (ITCZ) / Low Pressure Area (LPA) &lt;br /&gt; Issued at 05:00 AM 04 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rains are expected over #Cebu(Alcantara, Aloguinsan, Argao, Badian, Bantayan, Barili, CityOfCarcar, Dalaguete, Dumanjug, Madridejos, Moalboal, Ronda, SantaFe, Sibonga), #EasternSamar, #Bohol(Guindulman, Clarin, Sagbayan, Batuan, Valencia, GarciaHernandez, Jagna, SierraBullones, Carmen, Buenavista, Inabanga, Danao, Dagohoy, Pilar, Duero, Tubigon, Catigbian, Balilihan, Bilar, Sevilla, Dimiao, Lila, SanIsidro, Calape, Loon, Antequera, Maribojoc, Cortes, Corella, Sikatuna, Loboc, Loay, Alburquerque, Baclayon, TagbilaranCity, Dauis, Panglao), #NegrosOccidental(CityOfTalisay, SalvadorBenedicto, SanCarlosCity, Calatrava, Toboso, CityOfEscalante, SagayCity, CadizCity, Manapla, EnriqueB.Magalona, CityOfVictorias, SilayCity, BacolodCity, Murcia), #Capiz(Cuartero, Dao, Dumalag, Dumarao, Ivisan, MaAyon, Panay, Panitan, Pilar, Pontevedra, PresidentRoxas, RoxasCity, Tapaz), #Antique(Libertad, Barbaza, Tibiao, Bugasong, LauaAn), #Aklan(Buruanga, Malay), #Iloilo(Calinog, Bingawan, Lambunao, CityOfPassi, BarotacViejo, Lemery, SanRafael, Anilao, Banate, Dueñas, Dingle, SanEnrique, Ajuy, Sara, Concepcion, SanDionisio, Batad, Balasan, Carles, Estancia, Dumangas, Zarraga, NewLucena, Janiuay, Mina, Badiangan, Pototan and BarotacNuevo) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(Asturias, Balamban, CityOfBogo, Borbon, Carmen, Catmon, CebuCity, Compostela, Consolacion, Cordova, Daanbantayan, DanaoCity, LapuLapuCity, Liloan, MandaueCity, Medellin, Minglanilla, CityOfNaga, Pilar, Pinamungajan, Poro, SanFernando, SanFrancisco, SanRemigio, Sogod, Tabuelan, CityOfTalisay, ToledoCity, Tuburan, Tudela, Tabogon), #Leyte, #SouthernLeyte, #Samar, #Biliran, #Bohol(Getafe, Talibon, BienUnido, Trinidad, Ubay, Alicia, SanMiguel, Mabini, Candijay, Anda, Pres.CarlosP.Garcia), #Capiz(Mambusao, SapiAn, Sigma, Jamindan), #Aklan(Libacao, Malinao, Madalag, Ibajay, Tangalan, Makato, Numancia, Lezo, Kalibo, NewWashington, Banga, Balete, Batan, Altavas, Nabas), #Antique(Culasi, Sebaste and Pandan) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 08:00 AM Today.</description>
-      <pubDate>Thu, 03 Dec 2026 21:07:54 +0000</pubDate>
-      <guid isPermaLink="false">4ed91e797a96a05f976f9f24261199eaaac1bb62</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 03 Dec 2026 21:07:54 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
