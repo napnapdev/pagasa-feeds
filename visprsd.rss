@@ -5,8 +5,26 @@
     <link>https://www.pagasa.dost.gov.ph/regional-forecast/visprsd</link>
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
-    <pubDate>Sat, 05 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 18:30:40 +0000</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 05:00:00 +0800</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:03:18 +0000</lastBuildDate>
+    <item>
+      <title>Special Forecast: Valid until: 05:00 AM, 7 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Candijay_Bohol_12062026_1796502856.pdf</link>
+      <description>Issued at: 05:00 AM, 6 December, 2026&lt;br /&gt;Valid until: 05:00 AM, 7 December, 2026</description>
+      <pubDate>Sat, 05 Dec 2026 21:03:34 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Candijay_Bohol_12062026_1796502856.pdf</guid>
+      <category>Special Forecast</category>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 21:03:34 +0000</ns2:seen>
+    </item>
+    <item>
+      <title>Special Forecast: Valid until: 05:00 AM, 7 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12062026_1796502835.pdf</link>
+      <description>Issued at: 05:00 AM, 6 December, 2026&lt;br /&gt;Valid until: 05:00 AM, 7 December, 2026</description>
+      <pubDate>Sat, 05 Dec 2026 21:03:33 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12062026_1796502835.pdf</guid>
+      <category>Special Forecast</category>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 21:03:34 +0000</ns3:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 17 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 17 #VISPRSD&lt;br /&gt; Issued at 11:34 PM 05 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Bohol(Danao, Sagbayan, Sevilla, Loboc, Catigbian, Balilihan), #Leyte(Dulag, Tolosa, Tabontabon, LaPaz, Mayorga, Macarthur, Julita), #Samar(Basey), #Cebu(Tabogon, Borbon, Sogod and Catmon) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bohol(Dagohoy, Carmen, Batuan, Bilar, Dimiao, SierraBullones, Pilar), #NegrosOccidental(CityOfEscalante, SanCarlosCity, CityOfHimamaylan, Binalbagan, Isabela, Hinigaran, MoisesPadilla, LaCastellana, Pontevedra), #NegrosOriental(SantaCatalina, CityOfBayawan, Pamplona), #Leyte(Inopacan, Hindang, Hilongos, Bato, Javier, CityOfBaybay, Mahaplag), #SouthernLeyte(Malitbog, CityOfMaasin, Macrohon), #Cebu(Dumanjug), #EasternSamar(Llorente and Balangkayan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -29,7 +47,7 @@
       <pubDate>Sat, 05 Dec 2026 13:50:34 +0000</pubDate>
       <guid isPermaLink="false">d2e6f78e0ca227b628d3945adbe8262cccf89a26</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns1:seen>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns0:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
@@ -37,7 +55,7 @@
       <pubDate>Sat, 05 Dec 2026 13:50:33 +0000</pubDate>
       <guid isPermaLink="false">e219bdcb0e1d621358113eb8408b49049fdb390b</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 15 #VISPRSD</title>
@@ -184,22 +202,6 @@
       <guid isPermaLink="false">3c43b02560d7735aca98cbfa45e93bf9a9ee0619</guid>
       <category>Thunderstorm Advisory</category>
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 21:03:44 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 4 #VISPRSD</title>
-      <description>Heavy Rainfall Warning No. 4 FINAL #VISPRSD&lt;br /&gt; Weather System: Low Pressure Area (LPA) &lt;br /&gt; Issued at 02:00 AM 05 December 2026&lt;br /&gt; &lt;br /&gt; All RAINFALL WARNING over forecast areas are now terminated.&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rains are being experienced in #Palawan(Kalayaan) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are still advised to MONITOR the weather condition.</description>
-      <pubDate>Fri, 04 Dec 2026 18:31:03 +0000</pubDate>
-      <guid isPermaLink="false">d082da1279db426ed10d67f48ddb54f2620d8f31</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 18:31:03 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 11 #VISPRSD</title>
-      <description>Rainfall Advisory No. 11 #VISPRSD&lt;br /&gt; Weather System: Low Pressure Area (LPA) &lt;br /&gt; Issued at 02:00 AM 05 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rains are being experienced in #Palawan(Kalayaan) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 05:00 AM Today.</description>
-      <pubDate>Fri, 04 Dec 2026 18:31:02 +0000</pubDate>
-      <guid isPermaLink="false">d8b552fc6883a0f5eddbba797b2f392eb3f8bf10</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 18:31:03 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
