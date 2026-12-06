@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 06 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 12:30:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:03:19 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 9 #MINPRSD</title>
+      <description>Rainfall Advisory No. 9 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 11:00 PM 06 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #SurigaoDelNorte(Alegria, Tubod, Mainit, Malimono, Sison, SanFrancisco), #SurigaoDelSur(SanMiguel, Tago, CityOfTandag, Bayabas, Cagwait, Marihatag), #AgusanDelNorte(ButuanCity, Magallanes, RemediosT.Romualdez, CityOfCabadbaran, Santiago, Tubay, Jabonga, Kitcharao, LasNieves), #AgusanDelSur(Sibagat, CityOfBayugan) and #Camiguin within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DinagatIslands, #SurigaoDelNorte(Claver, Gigaquit, Bacuag, Placer, TaganaAn, Socorro, SurigaoCity, SiargaoIsland), #SurigaoDelSur(Cortes, Lanuza, Cantilan, Carrascal, Madrid and Carmen) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 AM Tomorrow.</description>
+      <pubDate>Sun, 06 Dec 2026 15:03:49 +0000</pubDate>
+      <guid isPermaLink="false">85c7a81fe6dad71540c6c19ddc5f71d85eb6b1aa</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 15:03:49 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 PM 06 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
+      <pubDate>Sun, 06 Dec 2026 15:03:48 +0000</pubDate>
+      <guid isPermaLink="false">368bd253a2f1a4ab9a8845b11341ae337498d531</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 15:03:49 +0000</ns1:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 8 #MINPRSD</title>
       <description>Rainfall Advisory No. 8 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 08:00 PM 06 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate rains are expected over #DavaoDeOro, #DavaoOriental, #MisamisOriental, #Basilan, #ZamboangaSibugay(Payao, Tungawan, Malangas, Imelda, RosellerLim, Buug, Siay, Ipil, Diplahan, Titay, Naga, Kabasalan), #ZamboangaCity, #AgusanDelSur, #AgusanDelNorte, #SurigaoDelNorte(Alegria, Claver, Gigaquit, Tubod, Mainit, Bacuag, Malimono, Placer, Sison, TaganaAn, Socorro, SanFrancisco, SurigaoCity), #SurigaoDelSur, #Camiguin, #Sulu(Banguingui), #DavaoDelNorte(CityOfSamal, SanIsidro, Asuncion, NewCorella, CityOfTagum), #MaguindanaoDelSur(SouthUpi, Talayan, Guindulungan, DatuUnsay, Ampatuan, DatuSaudiAmpatuan, DatuHofferAmpatuan, ShariffAguak), #ZamboangaDelNorte(Sirawai, Sibuco, Siocon, Baliguian, Kalawit, Tampilisan, Gutalac and Labason) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rains are being experienced in #DinagatIslands, #ZamboangaSibugay(Talusan, Olutanga, Mabuhay, Alicia) and #SurigaoDelNorte(SiargaoIsland) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 PM Today.</description>
@@ -62,31 +78,6 @@
       <guid isPermaLink="false">e1e76d091bf952b2e4e26dd1e2211bf563bfa807</guid>
       <category>Rainfall Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 15:07:48 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 6 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 6 #MINPRSD&lt;br /&gt; Issued at 10:00 PM 05 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #AgusanDelSur(Loreto, LaPaz, Esperanza, SanLuis), #Camiguin, #DavaoOriental(Banaybanay, Lupon), #AgusanDelNorte, #DavaoDeOro, #DavaoDelNorte, #DavaoCity, #SurigaoDelNorte, #DinagatIslands, #MisamisOccidental(Baliangao, Plaridel, Calamba, Concepcion, SapangDalaga), #ZamboangaDelNorte(Rizal, Sibutad, DapitanCity, LaLibertad) and #Bukidnon(SanFernando) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #SurigaoDelSur, #AgusanDelSur(SantaJosefa, Veruela, Trento, Bunawan, Rosario, CityOfBayugan, Sibagat, Talacogon, Prosperidad, SanFrancisco), #DavaoOriental(GovernorGeneroso, SanIsidro, CityOfMati, Tarragona, Manay, Caraga, Baganga, Cateel and Boston) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sat, 05 Dec 2026 15:03:32 +0000</pubDate>
-      <guid isPermaLink="false">9c7b238fdae43372b37ae1b8750adbfc18cf8c3f</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 15:03:32 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 PM, 6 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-SURIGAO CITY 12052026 12132026_1796476474.pdf</link>
-      <description>Issued at: 09:00 PM, 5 December, 2026&lt;br /&gt;Valid until: 09:00 PM, 6 December, 2026</description>
-      <pubDate>Sat, 05 Dec 2026 13:50:34 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-SURIGAO CITY 12052026 12132026_1796476474.pdf</guid>
-      <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 5 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 5 #MINPRSD&lt;br /&gt; Issued at 08:30 PM 05 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #AgusanDelSur(Loreto, LaPaz, Esperanza, SanLuis), #Camiguin, #DavaoDelNorte, #MisamisOriental(Magsaysay, GingoogCity, Medina, Talisayan, Balingoan, Claveria, Initao, Libertad), #Bukidnon(ImpasugOng, CityOfMalaybalay, Cabanglasan, SanFernando, Malitbog), #AgusanDelNorte, #MaguindanaoDelSur(Pagagawan, Pagalungan), #NorthCotabato(Kabacan, Carmen), #DavaoDeOro(Pantukan, Mabini, Maragusan, Maco, Mawab, NewBataan, Nabunturan, Montevista, Laak) and #SurigaoDelNorte within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #SurigaoDelSur, #AgusanDelSur(SantaJosefa, Veruela, Trento, Bunawan, Rosario, CityOfBayugan, Sibagat, Talacogon, Prosperidad, SanFrancisco), #DavaoOriental, #DinagatIslands, #DavaoDeOro(Compostela and Monkayo) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sat, 05 Dec 2026 13:50:33 +0000</pubDate>
-      <guid isPermaLink="false">6945a84c1c20441d3e9f6bf3f257f30c688196b3</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns2:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 11:59 PM, 8 December, 2026</title>
