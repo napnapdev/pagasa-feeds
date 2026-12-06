@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 06 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 21:35:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:03:25 +0000</lastBuildDate>
     <item>
       <title>Rainfall Advisory No. 2 #MINPRSD</title>
       <description>Rainfall Advisory No. 2 Amendment #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 03:30 AM 06 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rains are expected over #DinagatIslands(Dinagat, SanJose, Basilisa, Cagdianao), #ZamboangaDelNorte(Sindangan, SergioOsmeñaSr.), #MisamisOccidental(Concepcion, Baliangao, Calamba, Plaridel, LopezJaena, DonVictorianoChiongbian, Bonifacio, TangubCity, OzamisCity, Tudela, Clarin, Sinacaban), #NorthCotabato(Matalam, Arakan, PresidentRoxas, Antipas, Magpet, CityOfKidapawan, Makilala, M'Lang, Tulunan, Kabacan, Alamada, Banisilan, Carmen), #SurigaoDelNorte(Socorro), #DavaoOccidental(Sarangani, JoseAbadSantos), #MaguindanaoDelSur(Gen.S.K.Pendatun, Pandag, Paglat, DatuPaglas, Buluan, Mangudadatu, Pagagawan, Pagalungan), #SultanKudarat(Lutayan, Columbio), #SouthCotabato(CityOfKoronadal, Tampakan, Tupi, Polomolok, GeneralSantosCity, T'Boli), #Sarangani, #LanaoDelSur(Butig, LumbaBayabao, Masiu, PoonaBayabao, Tamparan, MarawiCity, Piagapo, Marantao, Saguiaran, Malabang, Picong, Balabagan), #LanaoDelNorte(Linamon, Matungao, PantaoRagat, Baloi, Pantar, Magsaysay, Kolambugan, Baroy, Tubod, Lala, SultanNagaDimaporo, Kauswagan, PoonaPiagapo), #MaguindanaoDelNorte(Buldon), #ZamboangaDelSur(Dinas, SanPablo, Dumalinao, Dimataling, Pitogo, Tabina, Margosatubig and VincenzoA.Sagun) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur, #DavaoCity, #DavaoDeOro, #DavaoOriental, #ZamboangaDelNorte(Manukan, Pres.ManuelA.Roxas, JoseDalman, Katipunan, Polanco, Piñan, DipologCity, DapitanCity, LaLibertad, Sibutad, Rizal, Mutia), #MisamisOccidental(SapangDalaga), #Camiguin, #AgusanDelSur, #DavaoDelNorte, #MisamisOriental, #Bukidnon, #AgusanDelNorte, #SurigaoDelNorte(Alegria, Claver, Gigaquit, Tubod, Mainit, Bacuag, Malimono, Placer, Sison, TaganaAn, SanFrancisco, SurigaoCity), #DavaoDelSur, #DavaoOccidental(DonMarcelino, Malita, SantaMaria), #LanaoDelNorte(IliganCity, Tagoloan), #LanaoDelSur(TagoloanII, Maguing, Bubong, Bumbaran, Wao, Taraka, Mulondo, BuadiposoBuntong, DitsaanRamain and Kapai) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 05:00 AM Today.</description>
@@ -38,7 +38,7 @@
       <pubDate>Sat, 05 Dec 2026 13:50:34 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-SURIGAO CITY 12052026 12132026_1796476474.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns1:seen>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns0:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 5 #MINPRSD</title>
@@ -103,7 +103,7 @@
       <pubDate>Fri, 04 Dec 2026 03:03:35 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-Dipolog City 120426_1796350486.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 03:03:35 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 03:03:35 +0000</ns1:seen>
     </item>
   </channel>
 </rss>

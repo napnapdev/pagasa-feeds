@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 06 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 21:35:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:03:19 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 07:50 AM 06 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Bohol(Valencia, SierraBullones, Carmen, Danao, Dagohoy) and #Cebu(Pinamungajan) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bohol(GarciaHernandez, Jagna, Duero, Pilar, Candijay, Guindulman, Alicia) and #Cebu(ToledoCity) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Sun, 06 Dec 2026 00:03:49 +0000</pubDate>
+      <guid isPermaLink="false">150a440a23934115cf19cfe7d174e95493c833b6</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 00:03:49 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 2 #VISPRSD&lt;br /&gt; Issued at 06:55 AM 06 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #NegrosOriental(CityOfBayawan, Sibulan, SanJose, Amlan), #Cebu(Cordova, Argao), #NegrosOccidental(CityOfSipalay, Candoni, EnriqueB.Magalona), #Guimaras(Sibunag), #Iloilo(Concepcion, Ajuy, SanDionisio, BarotacViejo, NewLucena, Zarraga, Mina, Badiangan, Lambunao) and #Antique(Culasi) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(Samboan, Ginatilan, LapuLapuCity), #NegrosOriental(CityOfTanjay, Pamplona, Siaton, Zamboanguita, Dauin, Bacong, Valencia, SantaCatalina, DumagueteCity, Ayungon, Tayasan, Basay), #NegrosOccidental(Cauayan, Ilog, CityOfKabankalan, CityOfHimamaylan, HinobaAn, CityOfVictorias, CadizCity, Manapla), #Guimaras(NuevaValencia), #Iloilo(Dueñas, Dingle, Anilao, BarotacNuevo, Dumangas, Pototan, Guimbal, Tigbauan), #Aklan(Libacao and Madalag) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Sun, 06 Dec 2026 00:03:48 +0000</pubDate>
+      <guid isPermaLink="false">22cbf6490aaffa89c4fdf525d383ad916b9cf593</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 00:03:49 +0000</ns1:seen>
+    </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 7 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Candijay_Bohol_12062026_1796502856.pdf</link>
@@ -14,7 +30,7 @@
       <pubDate>Sat, 05 Dec 2026 21:03:34 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Candijay_Bohol_12062026_1796502856.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 21:03:34 +0000</ns2:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 21:03:34 +0000</ns4:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 7 December, 2026</title>
@@ -23,7 +39,7 @@
       <pubDate>Sat, 05 Dec 2026 21:03:33 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12062026_1796502835.pdf</guid>
       <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 21:03:34 +0000</ns3:seen>
+      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 21:03:34 +0000</ns5:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 17 #VISPRSD</title>
@@ -47,7 +63,7 @@
       <pubDate>Sat, 05 Dec 2026 13:50:34 +0000</pubDate>
       <guid isPermaLink="false">d2e6f78e0ca227b628d3945adbe8262cccf89a26</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns0:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
@@ -55,7 +71,7 @@
       <pubDate>Sat, 05 Dec 2026 13:50:33 +0000</pubDate>
       <guid isPermaLink="false">e219bdcb0e1d621358113eb8408b49049fdb390b</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns1:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 13:50:34 +0000</ns3:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 15 #VISPRSD</title>
@@ -152,22 +168,6 @@
       <guid isPermaLink="false">a4d4a6bcc137155cb3ec97ce2172993333c9a82d</guid>
       <category>Thunderstorm Advisory</category>
       <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 05 Dec 2026 00:07:45 +0000</ns4:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 4 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 4 #VISPRSD&lt;br /&gt; Issued at 06:45 AM 05 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Leyte(Inopacan, Hilongos, Hindang, Bato, Merida, Isabel, Albuera, Carigara, Tunga, Leyte, Capoocan, Kananga, Palo, SantaFe, Alangalang, Jaro, Pastrana, Dagami), #SouthernLeyte(Bontoc, TomasOppus, SanFrancisco), #Cebu(Pilar, Poro, Tudela, SanFrancisco, Madridejos, Bantayan, SantaFe), #Samar(Motiong, Jiabong, Daram, Zumarraga, Hinabangan, SanSebastian), #Biliran(Culaba and Kawayan) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SouthernLeyte(Sogod, Hinundayan, Anahawan, SanJuan, Hinunangan, Silago, Libagon, Liloan, SaintBernard, SanRicardo, Pintuyan), #Leyte(CityOfBaybay, Mahaplag, Abuyog, Javier, Macarthur, Dulag, Julita, Burauen, LaPaz, Mayorga, SanMiguel, Babatngon, TaclobanCity, Barugo, Villaba, MatagOb, Palompon, OrmocCity, SanIsidro, Calubian, Tabango, Tolosa, Tanauan, Tabontabon), #Samar(Paranas, CityOfCatbalogan, Pagsanghan, SanJorge, Tarangnan), #Cebu(Medellin, Daanbantayan, CityOfBogo, SanRemigio, Tabogon), #Biliran(Almeria, Naval, Biliran, Caibiran and Cabucgayan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Fri, 04 Dec 2026 23:48:11 +0000</pubDate>
-      <guid isPermaLink="false">d70d690f7d7008be2ba1e78d8ccdf69afb4813bf</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 23:48:11 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 05:42 AM 05 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Palawan(Aborlan, Narra and Bataraza) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Palawan(PuertoPrincesaCity, Rizal, Quezon, SofronioEspanola, Brooke'sPoint and Kalayaan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Fri, 04 Dec 2026 23:48:10 +0000</pubDate>
-      <guid isPermaLink="false">b00f27e0f2f9ddcd1e6a08ffcb082a8884591049</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 23:48:11 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
