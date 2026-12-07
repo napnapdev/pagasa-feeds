@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 07 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 07 Dec 2026 15:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:07:18 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 09:30 PM 07 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
@@ -55,22 +55,6 @@
       <guid isPermaLink="false">9a82b02e8e02f7980e777911d4ce3a4936f88a40</guid>
       <category>Rainfall Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 18:03:38 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 PM 06 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
-      <pubDate>Sun, 06 Dec 2026 15:03:49 +0000</pubDate>
-      <guid isPermaLink="false">368bd253a2f1a4ab9a8845b11341ae337498d531</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 15:03:49 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 9 #MINPRSD</title>
-      <description>Rainfall Advisory No. 9 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 11:00 PM 06 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rains are expected over #SurigaoDelNorte(Alegria, Tubod, Mainit, Malimono, Sison, SanFrancisco), #SurigaoDelSur(SanMiguel, Tago, CityOfTandag, Bayabas, Cagwait, Marihatag), #AgusanDelNorte(ButuanCity, Magallanes, RemediosT.Romualdez, CityOfCabadbaran, Santiago, Tubay, Jabonga, Kitcharao, LasNieves), #AgusanDelSur(Sibagat, CityOfBayugan) and #Camiguin within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DinagatIslands, #SurigaoDelNorte(Claver, Gigaquit, Bacuag, Placer, TaganaAn, Socorro, SurigaoCity, SiargaoIsland), #SurigaoDelSur(Cortes, Lanuza, Cantilan, Carrascal, Madrid and Carmen) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 AM Tomorrow.</description>
-      <pubDate>Sun, 06 Dec 2026 15:03:48 +0000</pubDate>
-      <guid isPermaLink="false">85c7a81fe6dad71540c6c19ddc5f71d85eb6b1aa</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 15:03:49 +0000</ns0:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 11:59 PM, 8 December, 2026</title>
