@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 07 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 07 Dec 2026 09:53:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:03:19 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 1 #MINPRSD&lt;br /&gt; Issued at 06:50 PM 07 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #MaguindanaoDelNorte(DatuOdinSinsuat, DatuBlahT.Sinsuat), #ZamboangaSibugay(Payao, Siay, Naga, Kabasalan), #ZamboangaDelSur(Margosatubig, VincenzoA.Sagun), #NorthCotabato(CityOfKidapawan, Makilala, PresidentRoxas, Antipas), #DavaoDelSur(Bansalan, CityOfDigos and SantaCruz) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #DavaoCity, #NorthCotabato(Arakan and Magpet) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Mon, 07 Dec 2026 12:03:45 +0000</pubDate>
+      <guid isPermaLink="false">33e87b767e65323f9583184366a6abb7d22fb16a</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 07 Dec 2026 12:03:45 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 07 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro, #DavaoCity, #MisamisOccidental, #MisamisOriental, #Camiguin, #Bukidnon and #LanaoDelNorte within 12 hours.</description>
       <pubDate>Mon, 07 Dec 2026 03:03:40 +0000</pubDate>
       <guid isPermaLink="false">847a46a1f0ff4b191f53e5ba3ab5e7a337939ad4</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 07 Dec 2026 03:03:40 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 07 Dec 2026 03:03:40 +0000</ns1:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 10 #MINPRSD</title>
@@ -40,21 +48,13 @@
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 15:03:49 +0000</ns0:seen>
     </item>
     <item>
-      <title>Rainfall Advisory No. 8 #MINPRSD</title>
-      <description>Rainfall Advisory No. 8 #MINPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 08:00 PM 06 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate rains are expected over #DavaoDeOro, #DavaoOriental, #MisamisOriental, #Basilan, #ZamboangaSibugay(Payao, Tungawan, Malangas, Imelda, RosellerLim, Buug, Siay, Ipil, Diplahan, Titay, Naga, Kabasalan), #ZamboangaCity, #AgusanDelSur, #AgusanDelNorte, #SurigaoDelNorte(Alegria, Claver, Gigaquit, Tubod, Mainit, Bacuag, Malimono, Placer, Sison, TaganaAn, Socorro, SanFrancisco, SurigaoCity), #SurigaoDelSur, #Camiguin, #Sulu(Banguingui), #DavaoDelNorte(CityOfSamal, SanIsidro, Asuncion, NewCorella, CityOfTagum), #MaguindanaoDelSur(SouthUpi, Talayan, Guindulungan, DatuUnsay, Ampatuan, DatuSaudiAmpatuan, DatuHofferAmpatuan, ShariffAguak), #ZamboangaDelNorte(Sirawai, Sibuco, Siocon, Baliguian, Kalawit, Tampilisan, Gutalac and Labason) within the next 2-3 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rains are being experienced in #DinagatIslands, #ZamboangaSibugay(Talusan, Olutanga, Mabuhay, Alicia) and #SurigaoDelNorte(SiargaoIsland) which may persist within 2-3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 PM Today.</description>
-      <pubDate>Sun, 06 Dec 2026 12:03:37 +0000</pubDate>
-      <guid isPermaLink="false">788aab780c2a1c238da69c3be5c754cabfbb07fd</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 06 Dec 2026 12:03:37 +0000</ns0:seen>
-    </item>
-    <item>
       <title>Special Forecast: Valid until: 11:59 PM, 8 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-Dipolog City 120426_1796350486.pdf</link>
       <description>Issued at: 10:14 AM, 4 December, 2026&lt;br /&gt;Valid until: 11:59 PM, 8 December, 2026</description>
       <pubDate>Fri, 04 Dec 2026 03:03:35 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-Dipolog City 120426_1796350486.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 03:03:35 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 04 Dec 2026 03:03:35 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
