@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 09 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 21:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:07:22 +0000</lastBuildDate>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 10 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Bacolod City_Batang Pinoy__NegOcc_12092026_1796763640.pdf</link>
@@ -98,24 +98,6 @@
       <guid isPermaLink="false">080c3419a372b42de9672d0f1bbe90b3c874ba64</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 08 Dec 2026 03:04:32 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 05:00 AM, 9 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Candijay_Bohol_12082026_1796676325.pdf</link>
-      <description>Issued at: 05:00 AM, 8 December, 2026&lt;br /&gt;Valid until: 05:00 AM, 9 December, 2026</description>
-      <pubDate>Mon, 07 Dec 2026 21:03:38 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Candijay_Bohol_12082026_1796676325.pdf</guid>
-      <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 07 Dec 2026 21:03:38 +0000</ns3:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 05:00 AM, 9 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12082026_1796676298.pdf</link>
-      <description>Issued at: 05:00 AM, 8 December, 2026&lt;br /&gt;Valid until: 05:00 AM, 9 December, 2026</description>
-      <pubDate>Mon, 07 Dec 2026 21:03:37 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12082026_1796676298.pdf</guid>
-      <category>Special Forecast</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Mon, 07 Dec 2026 21:03:38 +0000</ns4:seen>
     </item>
   </channel>
 </rss>
