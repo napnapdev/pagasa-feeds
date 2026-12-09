@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 09 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 09 Dec 2026 03:03:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:07:21 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 2 #SLPRSD</title>
       <description>Thunderstorm Advisory No. 2 #SLPRSD&lt;br /&gt; Issued at 10:00 AM 09 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #NorthernSamar(Catarman, LopeDeVega, SilvinoLobos, Mondragon), #Masbate(Batuan, SanFernando, SanJacinto, Mobo, CityOfMasbate, Monreal), #Sorsogon(Matnog and SantaMagdalena) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #NorthernSamar(SanIsidro, Victoria, Allen, Lavezares, Rosario, Bobon, SanJose, Biri, Capul, SanVicente, SanAntonio), #Masbate(Palanas, Cataingan, Uson and Dimasalang) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -66,32 +66,6 @@
       <guid isPermaLink="false">948812c70f03f14e18d6840ed7ace9876ce8660e</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 08 Dec 2026 15:03:37 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 AM, 9 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_08Dec2026_1796691898.pdf</link>
-      <description>Issued at: 09:00 AM, 8 December, 2026&lt;br /&gt;Valid until: 09:00 AM, 9 December, 2026</description>
-      <pubDate>Tue, 08 Dec 2026 03:04:32 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_08Dec2026_1796691898.pdf</guid>
-      <category>Special Forecast</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Tue, 08 Dec 2026 03:04:32 +0000</ns4:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 AM, 9 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_08Dec2026_1796691876.pdf</link>
-      <description>Issued at: 09:00 AM, 8 December, 2026&lt;br /&gt;Valid until: 09:00 AM, 9 December, 2026</description>
-      <pubDate>Tue, 08 Dec 2026 03:04:31 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_08Dec2026_1796691876.pdf</guid>
-      <category>Special Forecast</category>
-      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Tue, 08 Dec 2026 03:04:32 +0000</ns5:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #SLPRSD</title>
-      <description>Thunderstorm Watch #SLPRSD&lt;br /&gt; Issued at 10:00 AM 08 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #BicolRegion within 12 hours.&lt;br /&gt; &lt;br /&gt; The public is advised to continue monitoring for updates.</description>
-      <pubDate>Tue, 08 Dec 2026 03:04:30 +0000</pubDate>
-      <guid isPermaLink="false">fde9cd381b883e1f1e6b58560ffebb61a35a0aa1</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 08 Dec 2026 03:04:32 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
