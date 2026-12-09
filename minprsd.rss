@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 10 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 09 Dec 2026 21:15:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:30:52 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 3 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 3 #MINPRSD&lt;br /&gt; Issued at 03:30 AM 10 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #SurigaoDelNorte(Socorro, Sison, Tubod, Mainit, Alegria, SanFrancisco, Malimono), #DinagatIslands(SanJose, Dinagat, Basilisa), #SurigaoDelSur(Barobo, Tagbina, Lanuza, Carmen, Madrid, Tago, Bayabas, Cagwait, SanMiguel, Lingig), #MisamisOriental(GingoogCity, Claveria), #AgusanDelSur(LaPaz, Rosario, Veruela, SantaJosefa, Trento, Talacogon and SanFrancisco) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelNorte(SiargaoIsland, SurigaoCity, Claver, Gigaquit, Placer, TaganaAn, Bacuag), #DinagatIslands(Cagdianao), #SurigaoDelSur(Hinatuan, Cortes, CityOfTandag, Cantilan, Carrascal, CityOfBislig), #AgusanDelSur(Loreto and Bunawan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -78,14 +78,6 @@
       <guid isPermaLink="false">6c6900d917dd783088eab089f3f628b4a60cf8c7</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 00:03:40 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 12 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 12 #MINPRSD&lt;br /&gt; Issued at 05:30 AM 09 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #DinagatIslands, #SurigaoDelNorte(SurigaoCity, Mainit, Malimono, SanFrancisco, Sison, TaganaAn, Placer, Tubod, Bacuag, Alegria, Gigaquit, Claver), #ZamboangaCity, #ZamboangaDelNorte(DipologCity, Katipunan, Pres.ManuelA.Roxas, Manukan, JoseDalman, Sindangan, Siayan, SergioOsmeñaSr.), #AgusanDelNorte(Jabonga and Kitcharao) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
-      <guid isPermaLink="false">3ce8595d0c1a1963e67ffabcec1e513e0f6c7397</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 08 Dec 2026 21:31:00 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
