@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 10 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 15:03:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:07:22 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 PM 10 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan and #OccidentalMindoro within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
@@ -129,30 +129,6 @@
       <guid isPermaLink="false">7da02b428ca8f5757115cdb534f7b572bd4b3548</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 21:03:43 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 PM 09 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #OccidentalMindoro within 12 hours.</description>
-      <pubDate>Wed, 09 Dec 2026 15:03:51 +0000</pubDate>
-      <guid isPermaLink="false">290ee61a8c163b889803fa56dbc7176a2eee255e</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 15:03:51 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 PM 09 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar and #Palawan within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
-      <pubDate>Wed, 09 Dec 2026 15:03:50 +0000</pubDate>
-      <guid isPermaLink="false">8c83ad850c6d28803bcbd0915eda56b4bf0e5282</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 15:03:51 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 8 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 8 #VISPRSD&lt;br /&gt; Issued at 10:12 PM 09 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Aklan(Banga, Balete, Altavas, Makato, Tangalan, Numancia, Lezo), #Capiz(SapiAn, Ivisan, RoxasCity, Panay, Pilar, Cuartero, Dumalag, Tapaz, Dumarao), #Iloilo(SanDionisio, Lemery, Balasan, Batad, Bingawan, Concepcion, Ajuy), #Antique(Barbaza, Tibiao, Culasi), #NegrosOccidental(EnriqueB.Magalona, SilayCity, SagayCity and Calatrava) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Capiz(Pontevedra, PresidentRoxas, MaAyon, Dao, Panitan, Sigma, Mambusao, Jamindan), #Iloilo(Sara), #Aklan(Madalag, Libacao, Ibajay, Malinao), #Antique(Pandan, Sebaste), #NegrosOccidental(Manapla, CityOfVictorias, Toboso, CityOfEscalante and CadizCity) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Wed, 09 Dec 2026 15:03:49 +0000</pubDate>
-      <guid isPermaLink="false">fbc10c730e6eea33fddad227630b7308a18b5b1d</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 15:03:51 +0000</ns0:seen>
     </item>
   </channel>
 </rss>

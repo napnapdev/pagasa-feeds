@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 10 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 15:03:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:07:24 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 12 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 12 #MINPRSD&lt;br /&gt; Issued at 07:30 PM 10 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate rainshowers with lightning and strong winds are expected over #SurigaoDelSur(Lingig, CityOfBislig), #MisamisOriental(Laguindingan, Tagoloan), #Bukidnon(Baungon), #MisamisOccidental(TangubCity, Clarin), #LanaoDelNorte(Tubod and Maigo) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #MisamisOriental(CagayanDeOroCity, Opol, CityOfElSalvador, Alubijid), #Bukidnon(Libona, ManoloFortich), #MisamisOccidental(OzamisCity) and #LanaoDelNorte(Kolambugan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -119,14 +119,6 @@
       <guid isPermaLink="false">81b2d080ce8aaa5ecf9a781d25c278aea682661c</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 18:03:41 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 PM 09 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
-      <pubDate>Wed, 09 Dec 2026 15:03:51 +0000</pubDate>
-      <guid isPermaLink="false">5045f3582563c9de2c35c90e43f27c63826a1d6d</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 15:03:51 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
