@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 10 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 18:03:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:07:20 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 12 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 12 #MINPRSD&lt;br /&gt; Issued at 07:30 PM 10 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate rainshowers with lightning and strong winds are expected over #SurigaoDelSur(Lingig, CityOfBislig), #MisamisOriental(Laguindingan, Tagoloan), #Bukidnon(Baungon), #MisamisOccidental(TangubCity, Clarin), #LanaoDelNorte(Tubod and Maigo) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #MisamisOriental(CagayanDeOroCity, Opol, CityOfElSalvador, Alubijid), #Bukidnon(Libona, ManoloFortich), #MisamisOccidental(OzamisCity) and #LanaoDelNorte(Kolambugan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -111,14 +111,6 @@
       <guid isPermaLink="false">ff5b167a2b9da00dba5a4fb5123c88aeb41d3894</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 19:19:17 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 1 #MINPRSD&lt;br /&gt; Issued at 01:00 AM 10 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #AgusanDelSur(Loreto, Bunawan, Trento, Veruela, SantaJosefa), #DinagatIslands(Tubajon) and #SurigaoDelNorte(SiargaoIsland) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DinagatIslands(Loreto) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Wed, 09 Dec 2026 18:03:41 +0000</pubDate>
-      <guid isPermaLink="false">81b2d080ce8aaa5ecf9a781d25c278aea682661c</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 18:03:41 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
