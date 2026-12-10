@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 10 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 00:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:07:27 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 5 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 5 #MINPRSD&lt;br /&gt; Issued at 07:30 AM 10 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #MisamisOccidental(OroquietaCity, LopezJaena, Plaridel, Calamba, Baliangao, SapangDalaga), #ZamboangaDelNorte(Sibutad, DapitanCity, LaLibertad, Rizal), #AgusanDelNorte, #Camiguin, #Bukidnon(CityOfMalaybalay, Cabanglasan, ImpasugOng), #MisamisOriental(Medina, Claveria, Magsaysay), #SurigaoDelSur(Lianga, Tagbina, SanAgustin, Cagwait, Marihatag, Hinatuan), #AgusanDelSur(Prosperidad, SanLuis, Bunawan, Rosario, CityOfBayugan, Sibagat, Esperanza, Veruela, SantaJosefa, Trento), #DavaoOriental(Baganga, Cateel), #SurigaoDelNorte(SiargaoIsland, SurigaoCity, SanFrancisco, TaganaAn, Placer, Bacuag, Gigaquit, Alegria, Tubod, Sison, Mainit, Malimono) and #DinagatIslands within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #AgusanDelSur(Loreto, LaPaz, SanFrancisco, Talacogon), #SurigaoDelSur(Lanuza, CityOfTandag, Barobo, SanMiguel, Tago, Carrascal, Cantilan, Madrid, Carmen, Cortes, Bayabas), #MisamisOriental(GingoogCity), #SurigaoDelNorte(Socorro and Claver) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -86,14 +86,6 @@
       <guid isPermaLink="false">3ad00582606816ec5adfcb0b543596e8f7e40ea3</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 03:03:38 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 13 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 13 FINAL #MINPRSD&lt;br /&gt; Issued at 08:00 AM 09 December 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Wed, 09 Dec 2026 00:03:40 +0000</pubDate>
-      <guid isPermaLink="false">6c6900d917dd783088eab089f3f628b4a60cf8c7</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 09 Dec 2026 00:03:40 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
