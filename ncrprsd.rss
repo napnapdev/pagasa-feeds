@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 11 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 09:15:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:30:40 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 4 #NCRPRSD</title>
       <description>Thunderstorm Advisory No. 4 #NCR_PRSD&lt;br /&gt; Issued at: 4:55 PM, 11 December 2026(Friday)&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over Bataan (Bagac, Abucay, Samal, and Orani), Batangas (Nasugbu), Bulacan (Dona Remedios Trinidad), Cavite (Magallanes, Tanza, Trece Martires, Indang, General Emilio Aguinaldo, and Alfonso), Nueva Ecija (Cuyapo, Nampicuan, Guimba, General Tinio, Gabaldon, Bongabon, and Laur), Quezon (General Nakar), Tarlac (Ramos, Pura, Gerona, Paniqui, Anao, Moncada, and San Manuel), and Zambales (Candelaria, Masinloc, Palauig, Iba, Santa Cruz, San Felipe, San Narciso, San Marcelino, and Cabangan) within the next 2 hours.&lt;br /&gt; &lt;br /&gt; The above condition is affecting Bataan (Dinalupihan, Hermosa, and Morong), Cavite (Ternate, Naic, and Maragondon), Tarlac (Santa Ignacia, San Jose, San Clemente, Camiling, and Mayantoc), and Zambales (San Antonio, Castillejos, Subic, and Olongapo) which may persist within 2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -37,7 +37,7 @@
       <pubDate>Fri, 11 Dec 2026 03:03:34 +0000</pubDate>
       <guid isPermaLink="false">037fba43a852aad8e099e895c6d68bbf1c58b836</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 11 Dec 2026 03:03:34 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 11 Dec 2026 03:03:34 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #NCRPRSD</title>
@@ -62,7 +62,7 @@
       <pubDate>Sun, 07 May 2000 02:38:27 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</guid>
       <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns3:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
