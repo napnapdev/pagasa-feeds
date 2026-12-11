@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 11 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 12:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:03:20 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 PM 11 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #OccidentalMindoro within 12 hours.</description>
+      <pubDate>Fri, 11 Dec 2026 15:03:35 +0000</pubDate>
+      <guid isPermaLink="false">eae3f45e4113adb99fffa59158106482104aa155</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 11 Dec 2026 15:03:35 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 PM 11 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar and #Palawan within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
+      <pubDate>Fri, 11 Dec 2026 15:03:34 +0000</pubDate>
+      <guid isPermaLink="false">0f79d7835b87e612ddeeeac56db603998e073748</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 11 Dec 2026 15:03:35 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 8 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 8 #VISPRSD&lt;br /&gt; Issued at 04:38 PM 11 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #NegrosOccidental(Ilog, Cauayan, HinobaAn), #Leyte(Leyte, Villaba, Tabango, Palompon, Isabel, Merida, Burauen, Albuera, Abuyog, Mahaplag), #SouthernLeyte(Sogod, Hinunangan), #Palawan(Rizal, Brooke'sPoint, Quezon, Narra, SofronioEspanola), #Antique(Hamtic and TobiasFornier) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Antique(Sibalom), #Iloilo(Miagao, SanJoaquin), #NegrosOccidental(CityOfSipalay, Candoni, CityOfKabankalan), #Leyte(Dagami, Pastrana, Alangalang, Jaro, OrmocCity, Carigara, Capoocan, MatagOb, Kananga), #SouthernLeyte(Silago), #Palawan(Bataraza and Balabac) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
