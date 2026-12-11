@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 11 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 15:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:07:18 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 4 #NCRPRSD</title>
       <description>Thunderstorm Advisory No. 4 #NCR_PRSD&lt;br /&gt; Issued at: 4:55 PM, 11 December 2026(Friday)&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over Bataan (Bagac, Abucay, Samal, and Orani), Batangas (Nasugbu), Bulacan (Dona Remedios Trinidad), Cavite (Magallanes, Tanza, Trece Martires, Indang, General Emilio Aguinaldo, and Alfonso), Nueva Ecija (Cuyapo, Nampicuan, Guimba, General Tinio, Gabaldon, Bongabon, and Laur), Quezon (General Nakar), Tarlac (Ramos, Pura, Gerona, Paniqui, Anao, Moncada, and San Manuel), and Zambales (Candelaria, Masinloc, Palauig, Iba, Santa Cruz, San Felipe, San Narciso, San Marcelino, and Cabangan) within the next 2 hours.&lt;br /&gt; &lt;br /&gt; The above condition is affecting Bataan (Dinalupihan, Hermosa, and Morong), Cavite (Ternate, Naic, and Maragondon), Tarlac (Santa Ignacia, San Jose, San Clemente, Camiling, and Mayantoc), and Zambales (San Antonio, Castillejos, Subic, and Olongapo) which may persist within 2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -46,14 +46,6 @@
       <guid isPermaLink="false">fa61faacf6e8f3d00e081afff558466e72d3645a</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 11 Dec 2026 00:03:45 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #NCRPRSD</title>
-      <description>Thunderstorm Information #NCR_PRSD&lt;br /&gt; Issued at: 10:00 PM, 10 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over Greater Metro Manila Area(Metro Manila, Bulacan, Rizal, Laguna and Cavite) within 12 hours. &lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
-      <pubDate>Thu, 10 Dec 2026 15:03:48 +0000</pubDate>
-      <guid isPermaLink="false">4bfd0b9932ef5b16459764dcf683ebe22e7d1b0d</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 15:03:48 +0000</ns1:seen>
     </item>
     <item>
       <title>Special Forecast: SPECIAL FORECAST FOR TAAL VOLCANO</title>
