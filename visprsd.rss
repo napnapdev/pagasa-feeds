@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 11 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 09:03:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:07:25 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 8 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 8 #VISPRSD&lt;br /&gt; Issued at 04:38 PM 11 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #NegrosOccidental(Ilog, Cauayan, HinobaAn), #Leyte(Leyte, Villaba, Tabango, Palompon, Isabel, Merida, Burauen, Albuera, Abuyog, Mahaplag), #SouthernLeyte(Sogod, Hinunangan), #Palawan(Rizal, Brooke'sPoint, Quezon, Narra, SofronioEspanola), #Antique(Hamtic and TobiasFornier) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Antique(Sibalom), #Iloilo(Miagao, SanJoaquin), #NegrosOccidental(CityOfSipalay, Candoni, CityOfKabankalan), #Leyte(Dagami, Pastrana, Alangalang, Jaro, OrmocCity, Carigara, Capoocan, MatagOb, Kananga), #SouthernLeyte(Silago), #Palawan(Bataraza and Balabac) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -146,14 +146,6 @@
       <guid isPermaLink="false">1e0a0573d6c95bd2063b63a6a4e9e2307fe8c5d7</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 12:03:35 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 8 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 8 #VISPRSD&lt;br /&gt; Issued at 04:28 PM 10 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Samar(Gandara, SantaMargarita, SanJorge, Motiong, Jiabong, CityOfCatbalogan, Tarangnan, Pagsanghan, Matuguinao, Marabut), #EasternSamar(Jipapad, Oras, SanPolicarpo, Arteche, Maydolong, Balangkayan, Llorente, GeneralMacarthur, Hernani, Giporlos, Quinapondan, Salcedo, Mercedes, Guiuan), #Biliran, #Leyte(Calubian, SanIsidro, Albuera, Burauen, Tolosa, Dulag, Julita, Mayorga, Macarthur, LaPaz), #Cebu(Borbon, Tabogon, CityOfBogo, SanRemigio, Tabuelan, Pilar, SanFrancisco, Poro, Tudela, ToledoCity), #Iloilo(Tubungan, Maasin, Cabatuan, Lambunao, Calinog), #Bohol(TagbilaranCity and Baclayon) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte(TaclobanCity, Babatngon, SanMiguel, Alangalang, Barugo, Carigara, Jaro, Tunga, Capoocan, Leyte, Kananga, OrmocCity, Merida, Isabel, Palompon, SantaFe, Palo, Tanauan, Dagami, Pastrana, Tabontabon, MatagOb, Villaba, Tabango, Mahaplag, Abuyog, Hilongos, Inopacan, Hindang, CityOfBaybay, Javier), #Samar(SantaRita, Calbiga, Villareal, Pinabacdao, Hinabangan, Paranas, Basey, SanSebastian, Talalora, Daram, Zumarraga, CalbayogCity, SanJoseDeBuan), #EasternSamar(CanAvid, Taft, Sulat, SanJulian, CityOfBorongan, Maslog, Dolores, Lawaan, Balangiga), #SouthernLeyte(Sogod, Silago, Bontoc), #Bohol(Dauis, Panglao, Ubay, Mabini), #NegrosOriental(Manjuyod, Bindoy), #NegrosOccidental(CityOfKabankalan, Ilog), #Iloilo(Leon, Alimodian, Janiuay, Badiangan, Mina, Dueñas), #Capiz(Tapaz) and #Cebu(Balamban) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Thu, 10 Dec 2026 09:03:39 +0000</pubDate>
-      <guid isPermaLink="false">8a500219885ec3d916b0a31b60dc551979463380</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 09:03:39 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
