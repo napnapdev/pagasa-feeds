@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 11 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 09:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:03:22 +0000</lastBuildDate>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 12 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_11Dec2026_1796950326.pdf</link>
@@ -42,14 +42,6 @@
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_10Dec2026_1796909441.pdf</guid>
       <category>Special Forecast</category>
       <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 15:03:48 +0000</ns3:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 1 #SLPRSD</title>
-      <description>Thunderstorm Advisory No. 1 #SLPRSD&lt;br /&gt; Issued at 07:30 PM 10 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #Sorsogon(Donsol), #Albay(Jovellar, Camalig, Malilipot, CityOfTabaco, Polangui, Malinao, Libon, Oas, CityOfLigao, Guinobatan, PioDuran), #NorthernSamar(SanRoque, Palapag), #Masbate(Balud, Placer, Esperanza, PioV.Corpuz, Cataingan, Palanas, Dimasalang, Uson, Mobo, CityOfMasbate, Baleno, Batuan, SanFernando, SanJacinto), #Marinduque(Mogpog, SantaCruz), #Catanduanes(Pandan, Caramoran), #CamarinesSur(Caramoan, Garchitorena, Lagonoy, Tinambac, Bato, Balatan, Nabua and Bula) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Albay(SantoDomingo, RapuRapu, Bacacay, LegazpiCity, Daraga, Manito), #Sorsogon(Pilar, Castilla, CityOfSorsogon, PrietoDiaz, Gubat, Casiguran, Juban, Magallanes), #NorthernSamar(Laoang and Pambujan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Thu, 10 Dec 2026 12:03:35 +0000</pubDate>
-      <guid isPermaLink="false">bc59d2d02b5e7564b72c2d3c0fd043f893419b30</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 12:03:35 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
