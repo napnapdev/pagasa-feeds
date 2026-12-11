@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 11 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 03:07:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:15:28 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 11 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #OccidentalMindoro within 12 hours.</description>
@@ -138,14 +138,6 @@
       <guid isPermaLink="false">bca9dd4265bc111f4c8d241bd5576ab455684731</guid>
       <category>Thunderstorm Advisory</category>
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 06:03:34 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 4 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 4 #VISPRSD&lt;br /&gt; Issued at 11:03 AM 10 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Bohol(Inabanga and Buenavista) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(Barili, Aloguinsan, Sibonga), #Bohol(Tubigon, Calape, Danao, Catigbian, Sagbayan, Clarin, SanIsidro, Loon), #Samar(Villareal, SantaRita, Daram, Zumarraga, Talalora, Calbiga, Pinabacdao), #Leyte(SanIsidro, Tabango, Calubian and Leyte) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Thu, 10 Dec 2026 03:07:36 +0000</pubDate>
-      <guid isPermaLink="false">f13c921e8eeb50e6ddd32d4a40918677bb2b0ca9</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 03:07:36 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
