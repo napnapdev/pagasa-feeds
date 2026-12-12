@@ -6,7 +6,16 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sat, 12 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 12:07:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:15:27 +0000</lastBuildDate>
+    <item>
+      <title>Special Forecast: Valid until: 08:06 PM, 13 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-SURIGAO CITY 12122026 12132026_1797077241.pdf</link>
+      <description>Issued at: 08:06 PM, 12 December, 2026&lt;br /&gt;Valid until: 08:06 PM, 13 December, 2026</description>
+      <pubDate>Sat, 12 Dec 2026 12:15:40 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-SURIGAO CITY 12122026 12132026_1797077241.pdf</guid>
+      <category>Special Forecast</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 12 Dec 2026 12:15:40 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 23 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 23 #MINPRSD&lt;br /&gt; Issued at 07:00 PM 12 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #SurigaoDelNorte(TaganaAn, Sison, SanFrancisco, SurigaoCity, SiargaoIsland, Malimono, Socorro), #DinagatIslands, #MisamisOriental(GingoogCity, Magsaysay, Medina, Talisayan, Balingoan, Manticao, Lugait, Naawan, Salay, Claveria, Binuangan), #ZamboangaDelNorte(Siayan, Sindangan, LeonB.Postigo, Gutalac, Labason, Baliguian, Siocon), #DavaoOriental(Baganga, Caraga), #AgusanDelSur(LaPaz, Trento, Talacogon, SantaJosefa, Veruela, Loreto), #ZamboangaSibugay(Buug, RosellerLim, Tungawan), #DavaoCity, #Bukidnon(ImpasugOng, ManoloFortich, Malitbog, Sumilao, Baungon, Cabanglasan), #LanaoDelNorte(IliganCity, Bacolod, Kauswagan, Linamon, Maigo), #LanaoDelSur(TagoloanII, Bubong, Maguing), #ZamboangaDelSur(Bayog, Kumalarang, Lakewood), #DavaoDeOro(Montevista, Mawab, Nabunturan, Maragusan, Laak), #SurigaoDelSur(Lingig), #NorthCotabato(Arakan, Magpet), #DavaoDelNorte(Asuncion and NewCorella) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #Bukidnon(Talakag), #DavaoOriental(Cateel, Boston), #MisamisOriental(Kinoguitan, Sugbongcogon), #ZamboangaDelNorte(Salug, Godod, Tampilisan, Kalawit, Liloy), #ZamboangaSibugay(Titay, Ipil, Naga, Kabasalan, Diplahan, Siay, Payao, Imelda, Alicia, Malangas), #DavaoDeOro(Compostela, NewBataan and Monkayo) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -126,7 +135,7 @@
       <pubDate>Thu, 10 Dec 2026 06:03:34 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12102026_1796874906.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 06:03:34 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Thu, 10 Dec 2026 06:03:34 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
