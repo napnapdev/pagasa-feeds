@@ -5,8 +5,8 @@
     <link>https://www.pagasa.dost.gov.ph/regional-forecast/nlprsd</link>
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NLPRSD</description>
     <language>en-ph</language>
-    <pubDate>Sun, 13 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 13 Dec 2026 06:30:46 +0000</lastBuildDate>
+    <pubDate>Sun, 13 Dec 2026 17:00:00 +0800</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:03:25 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #NLPRSD</title>
       <description>Thunderstorm Information #NLPRSD&lt;br /&gt; Issued at 10:00 AM 13 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #IlocosNorte, #Cagayan and #Aurora within 12 hours.</description>
@@ -14,14 +14,6 @@
       <guid isPermaLink="false">6de83da0d1322031d08130498510d22fbec7b85f</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 12 #NLPRSD</title>
-      <description>Rainfall Advisory No. 12 FINAL #NLPRSD&lt;br /&gt; Weather System: NE Monsoon (Amihan) &lt;br /&gt; Issued at 05:00 PM 12 December 2026&lt;br /&gt; &lt;br /&gt; All Rainfall Advisories over forecast areas are now terminated.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are still advised to MONITOR the weather condition.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sat, 12 Dec 2026 09:03:30 +0000</pubDate>
-      <guid isPermaLink="false">632bec797eadc999e0317bbb9b6bc4f45edcc05e</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 12 Dec 2026 09:03:30 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
