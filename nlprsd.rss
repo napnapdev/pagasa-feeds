@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NLPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 13 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 13 Dec 2026 03:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:03:16 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #NLPRSD</title>
       <description>Thunderstorm Information #NLPRSD&lt;br /&gt; Issued at 10:00 AM 13 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #IlocosNorte, #Cagayan and #Aurora within 12 hours.</description>
@@ -22,14 +22,6 @@
       <guid isPermaLink="false">632bec797eadc999e0317bbb9b6bc4f45edcc05e</guid>
       <category>Rainfall Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 12 Dec 2026 09:03:30 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 11 #NLPRSD</title>
-      <description>Rainfall Advisory No. 11 #NLPRSD&lt;br /&gt; Weather System: NE Monsoon (Amihan) &lt;br /&gt; Issued at 11:00 AM 12 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate rains are expected over #Batanes(Basco, Ivana, Mahatao and Uyugan) within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Batanes(Itbayat and Sabtang) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sat, 12 Dec 2026 03:30:54 +0000</pubDate>
-      <guid isPermaLink="false">e887982b6d55ad6b5eea57a2f9385967239f0354</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 12 Dec 2026 03:30:54 +0000</ns0:seen>
     </item>
   </channel>
 </rss>

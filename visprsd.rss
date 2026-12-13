@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 13 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 13 Dec 2026 03:30:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:03:17 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 12:55 PM 13 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Bohol(Talibon, Buenavista, Inabanga, Trinidad, Ubay, BienUnido and Getafe) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bohol(Clarin and Danao) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Sun, 13 Dec 2026 06:03:33 +0000</pubDate>
+      <guid isPermaLink="false">cb05f2b00688e976d0c2e05577e526c6f800bdfb</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 06:03:33 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 13 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #OccidentalMindoro within 12 hours.</description>
       <pubDate>Sun, 13 Dec 2026 03:03:49 +0000</pubDate>
       <guid isPermaLink="false">32930e9190ecdd326fe0ef82c1c029becedfb0e6</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
@@ -21,7 +29,7 @@
       <pubDate>Sun, 13 Dec 2026 03:03:48 +0000</pubDate>
       <guid isPermaLink="false">68a6585d727777f911fab65fa23c743c44bfcf4e</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
