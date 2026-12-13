@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 13 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 13 Dec 2026 09:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:03:18 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 7 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 7 #VISPRSD&lt;br /&gt; Issued at 06:21 PM 13 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Leyte(Javier) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte(Abuyog, Mahaplag), #SouthernLeyte(SaintBernard, Libagon, Hinundayan, Anahawan, SanJuan, Liloan, SanFrancisco, SanRicardo and Pintuyan) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Sun, 13 Dec 2026 12:03:44 +0000</pubDate>
+      <guid isPermaLink="false">0eba8f1a2e910a47ee1ef58b550d64bef8782941</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 12:03:44 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 6 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 6 #VISPRSD&lt;br /&gt; Issued at 04:31 PM 13 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Cebu(Samboan and Santander) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #EasternSamar(Taft, CanAvid, Guiuan), #SouthernLeyte(Silago, Hinunangan) and #Cebu(Oslob) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -45,7 +53,7 @@
       <pubDate>Sun, 13 Dec 2026 03:03:49 +0000</pubDate>
       <guid isPermaLink="false">32930e9190ecdd326fe0ef82c1c029becedfb0e6</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
@@ -53,7 +61,7 @@
       <pubDate>Sun, 13 Dec 2026 03:03:48 +0000</pubDate>
       <guid isPermaLink="false">68a6585d727777f911fab65fa23c743c44bfcf4e</guid>
       <category>Thunderstorm Advisory</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns3:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 03:03:49 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
