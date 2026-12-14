@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 14 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 06:03:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:07:19 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 14 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan and #OccidentalMindoro within 12 hours.</description>
@@ -82,14 +82,6 @@
       <guid isPermaLink="false">c003d91cbc1d05e212c6ba644a9cdbc3b9cedca6</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 09:03:36 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 4 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 4 #VISPRSD&lt;br /&gt; Issued at 01:59 PM 13 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Bohol(Catigbian, Balilihan, Bilar, Sevilla), #Leyte(Capoocan, Kananga), #Samar(CalbayogCity, SantaMargarita, Gandara, SanJoseDeBuan, SanJorge, Pagsanghan and Matuguinao) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte(CityOfBaybay, Inopacan, Hindang, Hilongos, Alangalang, Jaro, Carigara), #Bohol(Panglao, Dauis, Batuan and Carmen) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Sun, 13 Dec 2026 06:07:32 +0000</pubDate>
-      <guid isPermaLink="false">9e7683b167bb39203d26638caa066bdd6d2960aa</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 06:07:32 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
