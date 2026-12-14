@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 15 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 21:03:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:07:22 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 09:30 PM 14 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
@@ -112,14 +112,6 @@
       <guid isPermaLink="false">96b6a2037b48922d370aae85785d50fc8efeaf93</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 14 Dec 2026 00:03:44 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 42 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 42 #MINPRSD&lt;br /&gt; Issued at 03:45 AM 14 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #SurigaoDelSur(Carmen, Madrid, Lanuza, Cortes, CityOfTandag, Cantilan, Bayabas, Tago, Hinatuan, CityOfBislig), #SurigaoDelNorte(SurigaoCity, SanFrancisco, Socorro, Gigaquit), #Basilan(Maluso, Lantawan and HadjiMuhtamad) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #SurigaoDelSur(Carrascal), #SurigaoDelNorte(Claver), #ZamboangaCity, #Basilan(TabuanLasa, AlBarka, TipoTipo, Sumisip, UngkayaPukan, Tuburan, HadjiMohammadAjul, Akbar, CityOfIsabela and CityOfLamitan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sun, 13 Dec 2026 21:03:40 +0000</pubDate>
-      <guid isPermaLink="false">2468c9faafc457a92d89c0ff57225ac1b09646ec</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 13 Dec 2026 21:03:40 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
