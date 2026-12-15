@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 15 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 00:30:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:03:20 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 10:00 AM 15 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
+      <pubDate>Tue, 15 Dec 2026 03:03:35 +0000</pubDate>
+      <guid isPermaLink="false">a83c1e527a8d3b31d5d5f627c0985e6181831372</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 15 Dec 2026 03:03:35 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 15 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #MisamisOriental, #MisamisOccidental, #Camiguin, #LanaoDelNorte and #Bukidnon within 12 hours.</description>
+      <pubDate>Tue, 15 Dec 2026 03:03:34 +0000</pubDate>
+      <guid isPermaLink="false">de59331cc273a3e6b8f95b7e72d21f45449d7957</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 15 Dec 2026 03:03:35 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 09:30 PM 14 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
@@ -30,7 +46,7 @@
       <pubDate>Mon, 14 Dec 2026 12:03:32 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-SAMAL 12142026_1797240912.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 14 Dec 2026 12:03:32 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 14 Dec 2026 12:03:32 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
@@ -71,31 +87,6 @@
       <guid isPermaLink="false">6b05464eaf9bbd7a8ae2cef3c9cf7b9878af3168</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 14 Dec 2026 04:39:15 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 10:00 AM, 15 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12142026_1797216840.pdf</link>
-      <description>Issued at: 10:00 AM, 14 December, 2026&lt;br /&gt;Valid until: 10:00 AM, 15 December, 2026</description>
-      <pubDate>Mon, 14 Dec 2026 03:03:33 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12142026_1797216840.pdf</guid>
-      <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 14 Dec 2026 03:03:33 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 14 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro, #DavaoCity, #MisamisOriental, #MisamisOccidental, #Camiguin, #LanaoDelNorte and #Bukidnon within 12 hours.</description>
-      <pubDate>Mon, 14 Dec 2026 03:03:32 +0000</pubDate>
-      <guid isPermaLink="false">5d3847fa5aa977081d8bf17c1e6ef42b54156242</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 14 Dec 2026 03:03:33 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 45 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 45 #MINPRSD&lt;br /&gt; Issued at 09:30 AM 14 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #TawiTawi(Mapun, TurtleIslands), #Basilan(TabuanLasa, AlBarka, TipoTipo, UngkayaPukan, Sumisip), #Sulu(Pata, Tapul and KalingalanCaluang) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Mon, 14 Dec 2026 03:03:31 +0000</pubDate>
-      <guid isPermaLink="false">3008adc38e39901f06e2490f1b12397b8dab8255</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 14 Dec 2026 03:03:33 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
