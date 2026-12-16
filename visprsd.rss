@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 16 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 18:03:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:07:48 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 PM 16 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan and #OccidentalMindoro within 12 hours.</description>
@@ -66,14 +66,6 @@
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12162026_1797368549.pdf</guid>
       <category>Special Forecast</category>
       <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Tue, 15 Dec 2026 21:07:52 +0000</ns4:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 9 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 9 #VISPRSD&lt;br /&gt; Issued at 11:52 PM 15 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Iloilo(BarotacNuevo, Pototan, Zarraga, Leganes, IloiloCity, Pavia, SantaBarbara, NewLucena), #NegrosOccidental(SilayCity), #SouthernLeyte(Silago, Sogod, Bontoc), #Leyte(Bato, Matalom and Hilongos) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #NegrosOccidental(Manapla, CadizCity, EnriqueB.Magalona, CityOfVictorias), #Iloilo(Dumangas), #SouthernLeyte(Libagon, SaintBernard, Malitbog, Macrohon, PadreBurgos, SanJuan, Hinundayan, Hinunangan, Anahawan, Liloan, CityOfMaasin, TomasOppus, Pintuyan, SanRicardo, SanFrancisco and Limasawa) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Tue, 15 Dec 2026 18:03:53 +0000</pubDate>
-      <guid isPermaLink="false">2137fe247429986e6dac0ebfd859175967bed061</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 15 Dec 2026 18:03:53 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
