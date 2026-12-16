@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 16 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 03:30:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:03:18 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 16 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan and #OccidentalMindoro within 12 hours.</description>
@@ -90,14 +90,6 @@
       <guid isPermaLink="false">b2c8009979c009958bd774b82068c6f7f1049fe0</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 15 Dec 2026 12:03:53 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 5 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 5 #VISPRSD&lt;br /&gt; Issued at 01:50 PM 15 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Leyte(TaclobanCity, Palo, Tanauan, Tolosa, OrmocCity, Albuera, CityOfBaybay, Kananga, MatagOb, Palompon, Isabel, Merida, Tabontabon, Dulag, Alangalang, SantaFe), #Antique(Sebaste and Culasi) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte(Jaro, Pastrana, Dagami, Burauen, Julita, LaPaz, Carigara), #Bohol(Ubay), #Aklan(Libacao, Madalag, Malinao, Balete, Banga, Batan and NewWashington) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Tue, 15 Dec 2026 06:03:33 +0000</pubDate>
-      <guid isPermaLink="false">faf3cec71f8e9a8e9dfa47411320f9970d49c0e9</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 15 Dec 2026 06:03:33 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
