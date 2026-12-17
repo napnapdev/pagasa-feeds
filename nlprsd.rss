@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NLPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 17 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 03:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:59:40 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 10 #NLPRSD</title>
+      <description>Rainfall Advisory No. 10 FINAL #NLPRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan) &lt;br /&gt; Issued at 02:00 PM 17 December 2026&lt;br /&gt; &lt;br /&gt; All Rainfall Advisories over forecast areas are now terminated.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are still advised to MONITOR the weather condition.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Thu, 17 Dec 2026 06:00:08 +0000</pubDate>
+      <guid isPermaLink="false">9235722fed6e7c35ef35c95300d9eef7981a58c3</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 06:00:08 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #NLPRSD</title>
       <description>Thunderstorm Information #NLPRSD&lt;br /&gt; Issued at 10:00 AM 17 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #IlocosNorte and #Cagayan within 12 hours.</description>
       <pubDate>Thu, 17 Dec 2026 03:03:32 +0000</pubDate>
       <guid isPermaLink="false">87bf94053d4b76252b071b83424c78327074c27d</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #NLPRSD</title>
@@ -21,7 +29,7 @@
       <pubDate>Thu, 17 Dec 2026 03:03:31 +0000</pubDate>
       <guid isPermaLink="false">cb41ad41e8fc4b8fc9d0eb4a335b82028cc62670</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns2:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 9 #NLPRSD</title>
