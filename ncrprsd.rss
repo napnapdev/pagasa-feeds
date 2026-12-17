@@ -5,8 +5,8 @@
     <link>https://www.pagasa.dost.gov.ph/regional-forecast/ncrprsd</link>
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
-    <pubDate>Thu, 17 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 06:30:39 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 17:00:00 +0800</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:03:17 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 1 #NCRPRSD</title>
       <description>Thunderstorm Advisory No. 1 #NCR_PRSD&lt;br /&gt; Issued at: 12:20 PM, 17 December 2026(Thursday)&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over Laguna (Majayjay, Nagcarlan, Liliw, Luisiana, Cavinti, Kalayaan, Magdalena, Pagsanjan, Lumban, Paete, Rizal, Pakil, Pangil, Siniloan, Famy, Mabitac, and Santa Maria) and Quezon (Panukulan, Polillo, General Nakar, Tayabas, Infanta, Lucban, Lucena, Mauban, Real, Sampaloc, Alabat, Buenavista, Burdeos, Calauag, Catanauan, General Luna, Guinayangan, Gumaca, Jomalig, Lopez, Macalelon, Patnanungan, Perez, Pitogo, Quezon, Tagkawayan, Sariaya, Unisan, Agdangan, Atimonan, Plaridel, Padre Burgos, and Pagbilao) within the next 2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -21,7 +21,7 @@
       <pubDate>Thu, 17 Dec 2026 03:03:32 +0000</pubDate>
       <guid isPermaLink="false">6a88857bdc2e7410fc37e03ba72dc27e023b9a35</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns1:seen>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns0:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #NCRPRSD</title>
@@ -38,7 +38,7 @@
       <pubDate>Sun, 07 May 2000 02:38:27 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
