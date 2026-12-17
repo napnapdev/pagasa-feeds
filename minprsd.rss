@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 17 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 12:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:07:27 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 3 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 3 #MINPRSD&lt;br /&gt; Issued at 06:30 PM 17 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #SurigaoDelNorte(SurigaoCity), #TawiTawi(Sibutu, Sitangkai), #Bukidnon(Cabanglasan), #DavaoOriental(Boston, Cateel), #DavaoDelNorte(CityOfSamal) and #DavaoCity within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #TawiTawi(TurtleIslands) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -62,22 +62,6 @@
       <guid isPermaLink="false">c675ff32bd771965606bd4544781a1d11b2757ab</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 16 Dec 2026 15:03:46 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 3 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 3 #MINPRSD&lt;br /&gt; Issued at 07:30 PM 16 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #DinagatIslands(Cagdianao, Libjo, Basilisa, SanJose, Dinagat), #Bukidnon(Talakag), #LanaoDelSur(TagoloanII, Bubong), #DavaoDelSur(CityOfDigos) and #SurigaoDelNorte(Malimono) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DavaoDelSur(SantaCruz) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Wed, 16 Dec 2026 12:03:39 +0000</pubDate>
-      <guid isPermaLink="false">c38a0179e69c5361182c36dd52a92a731e762e56</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 16 Dec 2026 12:03:39 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 2 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 2 #MINPRSD&lt;br /&gt; Issued at 05:30 PM 16 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #MisamisOriental(CagayanDeOroCity, Talisayan, Balingoan, Kinoguitan), #Bukidnon(Libona, Talakag), #LanaoDelSur(Maguing, Bubong, TagoloanII, BuadiposoBuntong, Mulondo, Taraka, Kapai, DitsaanRamain), #SurigaoDelSur(Lianga, SanAgustin, Marihatag, Hinatuan, Barobo, Carrascal, Cantilan, CityOfBislig, Lingig), #SurigaoDelNorte(SanFrancisco, Placer, Claver, Sison), #ZamboangaSibugay(Kabasalan, Siay, Diplahan), #DavaoOriental(Baganga and Caraga) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bukidnon(Baungon), #SurigaoDelSur(Lanuza, Cortes, CityOfTandag, Madrid, Carmen), #SurigaoDelNorte(SurigaoCity and TaganaAn) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Wed, 16 Dec 2026 12:03:38 +0000</pubDate>
-      <guid isPermaLink="false">4eb488778a0fe7d3b2733404ee544acd25688c71</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 16 Dec 2026 12:03:39 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
