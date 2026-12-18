@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 18 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 21:57:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:03:23 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 2 #VISPRSD&lt;br /&gt; Issued at 04:54 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #NegrosOriental(LaLibertad, Tayasan, Jimalalud), #NegrosOccidental(CityOfEscalante, Manapla), #Aklan(Madalag), #SouthernLeyte(CityOfMaasin and Macrohon) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(Dumanjug, Ronda, Alcantara, Moalboal, Badian), #NegrosOriental(CityOfGuihulngan), #NegrosOccidental(SanCarlosCity, Calatrava, CadizCity, SagayCity, Toboso, EnriqueB.Magalona, CityOfVictorias), #Aklan(Banga, Altavas, Balete), #Capiz(Sigma, Dao, Panitan), #Bohol(Getafe, Buenavista, Inabanga) and #SouthernLeyte(Malitbog) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -29,7 +29,7 @@
       <pubDate>Thu, 17 Dec 2026 15:03:37 +0000</pubDate>
       <guid isPermaLink="false">1ee758c270a3df6887c1af096d29b6a0317c8d3e</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 15:03:37 +0000</ns1:seen>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 15:03:37 +0000</ns0:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
@@ -46,14 +46,6 @@
       <guid isPermaLink="false">c1508f26351fd0c0a9684e8943f35ee6a5b643be</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 2 #VISPRSD&lt;br /&gt; Issued at 05:52 AM 17 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Bohol(Pilar, Duero) and #Leyte(CityOfBaybay) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bohol(Candijay, Guindulman, Anda), #Leyte(Javier), #SouthernLeyte(Libagon) and #EasternSamar(Balangiga) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Thu, 17 Dec 2026 00:03:48 +0000</pubDate>
-      <guid isPermaLink="false">16bb6024592c06fdb840d3cfb26d1a26d7b3ab1f</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 00:03:48 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
