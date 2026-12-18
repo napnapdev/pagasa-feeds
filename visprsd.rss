@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 18 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 18:31:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:03:21 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 03:23 AM 19 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #NegrosOccidental(CadizCity, SilayCity, CityOfTalisay), #Iloilo(Dumangas, BarotacNuevo, Anilao, Banate, Ajuy, BarotacViejo, Concepcion, Sara, SanDionisio, Estancia, Carles, Balasan, Batad, Lemery, SanRafael), #Capiz(Pilar, PresidentRoxas), #Cebu(Argao, Dalaguete and Badian) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #NegrosOccidental(EnriqueB.Magalona, CityOfVictorias, Manapla), #Cebu(ToledoCity, Pinamungajan and CityOfNaga) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Fri, 18 Dec 2026 21:03:40 +0000</pubDate>
+      <guid isPermaLink="false">849f2558a55d84a9b47baeb58b01d6bb55d8fbd4</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 21:03:40 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 2 #VISPRSD&lt;br /&gt; Issued at 02:32 AM 19 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Cebu(CebuCity) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(LapuLapuCity, Cordova, MandaueCity, Consolacion, Liloan, Bantayan, SantaFe and Madridejos) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Fri, 18 Dec 2026 21:03:39 +0000</pubDate>
+      <guid isPermaLink="false">81557aa6928d2aeb736522fc4ab53080172800b5</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 21:03:40 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 1 #VISPRSD&lt;br /&gt; Issued at 01:55 AM 19 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Bohol(Batuan, Sagbayan, Danao), #Cebu(LapuLapuCity, MandaueCity, Liloan, Consolacion, Compostela and DanaoCity) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte(CityOfBaybay, Javier), #Bohol(Carmen, Dagohoy, SierraBullones and Pilar) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -21,7 +37,7 @@
       <pubDate>Fri, 18 Dec 2026 15:03:47 +0000</pubDate>
       <guid isPermaLink="false">fd818d0f1cbe3cbc771b3c038b40a284fd48324f</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 15:03:47 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 15:03:47 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
@@ -29,7 +45,7 @@
       <pubDate>Fri, 18 Dec 2026 15:03:46 +0000</pubDate>
       <guid isPermaLink="false">b12a5f5f7496445fb7a9471bb022bac39f9bd473</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 15:03:47 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 15:03:47 +0000</ns3:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
