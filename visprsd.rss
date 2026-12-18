@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 18 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 01:21:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:03:22 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan and #OccidentalMindoro within 12 hours.</description>
+      <pubDate>Fri, 18 Dec 2026 03:04:00 +0000</pubDate>
+      <guid isPermaLink="false">4cae429df76fd43e3946083d9b4b252d0c538d96</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 2 #VISPRSD&lt;br /&gt; Issued at 04:54 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #NegrosOriental(LaLibertad, Tayasan, Jimalalud), #NegrosOccidental(CityOfEscalante, Manapla), #Aklan(Madalag), #SouthernLeyte(CityOfMaasin and Macrohon) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(Dumanjug, Ronda, Alcantara, Moalboal, Badian), #NegrosOriental(CityOfGuihulngan), #NegrosOccidental(SanCarlosCity, Calatrava, CadizCity, SagayCity, Toboso, EnriqueB.Magalona, CityOfVictorias), #Aklan(Banga, Altavas, Balete), #Capiz(Sigma, Dao, Panitan), #Bohol(Getafe, Buenavista, Inabanga) and #SouthernLeyte(Malitbog) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -38,14 +46,6 @@
       <guid isPermaLink="false">1ab8e29caff2998e8756d8623e58407ddd877e41</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 15:03:37 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:57 AM 17 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan and #OccidentalMindoro within 12 hours.</description>
-      <pubDate>Thu, 17 Dec 2026 03:03:32 +0000</pubDate>
-      <guid isPermaLink="false">c1508f26351fd0c0a9684e8943f35ee6a5b643be</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns0:seen>
     </item>
   </channel>
 </rss>

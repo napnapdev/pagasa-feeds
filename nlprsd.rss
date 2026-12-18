@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NLPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 18 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 01:21:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:03:21 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 6 #NLPRSD</title>
+      <description>Rainfall Advisory No. 6 #NLPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 11:00 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to at times Heavy rains are expected over #Aurora(Dingalan, SanLuis, Casiguran, Baler), #Isabela(Divilacan, Dinapigue, Palanan) and #Quirino(Maddela) within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Aurora(Dilasag) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Fri, 18 Dec 2026 03:04:00 +0000</pubDate>
+      <guid isPermaLink="false">6801a1a7686c226156b93caee68e27e7c3cc241b</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #NLPRSD</title>
+      <description>Thunderstorm Watch #NLPRSD&lt;br /&gt; Issued at 10:00 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Aurora, #Cagayan and #IlocosNorte within 12 hours.</description>
+      <pubDate>Fri, 18 Dec 2026 03:03:59 +0000</pubDate>
+      <guid isPermaLink="false">e9bc6abb8fd4e4edad51bf9fae4f26213238b6d9</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns1:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 5 #NLPRSD</title>
       <description>Rainfall Advisory No. 5 #NLPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 08:00 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to at times Heavy rains are expected over #NuevaVizcaya(DupaxDelSur, DupaxDelNorte, Kasibu), #Quirino(Maddela, Aglipay), #Aurora(Dinalungan, Casiguran and Dingalan) within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Aurora(MariaAurora, SanLuis, Baler, Dipaculao), #NuevaVizcaya(AlfonsoCastaneda) and #Quirino(Nagtipunan) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 AM Today.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -46,22 +62,6 @@
       <guid isPermaLink="false">9235722fed6e7c35ef35c95300d9eef7981a58c3</guid>
       <category>Rainfall Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 06:00:08 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #NLPRSD</title>
-      <description>Thunderstorm Information #NLPRSD&lt;br /&gt; Issued at 10:00 AM 17 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #IlocosNorte and #Cagayan within 12 hours.</description>
-      <pubDate>Thu, 17 Dec 2026 03:03:32 +0000</pubDate>
-      <guid isPermaLink="false">87bf94053d4b76252b071b83424c78327074c27d</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #NLPRSD</title>
-      <description>Thunderstorm Watch #NLPRSD&lt;br /&gt; Issued at 10:00 AM 17 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Aurora within 12 hours.</description>
-      <pubDate>Thu, 17 Dec 2026 03:03:31 +0000</pubDate>
-      <guid isPermaLink="false">cb41ad41e8fc4b8fc9d0eb4a335b82028cc62670</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns2:seen>
     </item>
   </channel>
 </rss>

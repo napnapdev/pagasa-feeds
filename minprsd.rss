@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 18 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 01:21:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:03:23 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoOriental, #DavaoOccidental and #DavaoDeOro within 12 hours.</description>
+      <pubDate>Fri, 18 Dec 2026 03:04:00 +0000</pubDate>
+      <guid isPermaLink="false">f293178ee6465f39fc6f787bd38982a54b1a5329</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 4 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 4 #MINPRSD&lt;br /&gt; Issued at 08:30 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #DavaoCity, #SurigaoDelSur(Tagbina, Cortes, Lanuza, Hinatuan, Barobo), #ZamboangaCity, #DavaoOriental(Manay, Caraga, Tarragona, GovernorGeneroso, Baganga), #DavaoDelSur(CityOfDigos), #AgusanDelSur(Rosario, Bunawan, SanFrancisco), #DavaoDeOro(Nabunturan, Mawab) and #Camiguin within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DavaoDelSur(SantaCruz), #DavaoOriental(CityOfMati and SanIsidro) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
       <pubDate>Fri, 18 Dec 2026 01:22:02 +0000</pubDate>
       <guid isPermaLink="false">88f3c9e99bd1e0962d8d61d61c9727da0f6bc654</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 01:22:02 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 01:22:02 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 3 #MINPRSD</title>
@@ -70,22 +78,6 @@
       <guid isPermaLink="false">8dfa912aa4d69eea6068a4cd93fe5c45f7108acc</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 09:03:32 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 09:40 AM 17 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Bukidnon, #Camiguin, #LanaoDelNorte, #MisamisOccidental and #MisamisOriental within 12 hours.</description>
-      <pubDate>Thu, 17 Dec 2026 03:03:32 +0000</pubDate>
-      <guid isPermaLink="false">a42f3609591e2e3b6cff9599f4ae0ad5d9360b3c</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 09:40 AM 17 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
-      <pubDate>Thu, 17 Dec 2026 03:03:31 +0000</pubDate>
-      <guid isPermaLink="false">2b21612a35bb5dd2a2fd482faadf238b56d04a8b</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 03:03:32 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
