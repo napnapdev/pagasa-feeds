@@ -6,22 +6,30 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NLPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 18 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 03:30:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:03:25 +0000</lastBuildDate>
     <item>
-      <title>Rainfall Advisory No. 6 #NLPRSD</title>
-      <description>Rainfall Advisory No. 6 #NLPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 11:00 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to at times Heavy rains are expected over #Aurora(Dingalan, SanLuis, Casiguran, Baler), #Isabela(Divilacan, Dinapigue, Palanan) and #Quirino(Maddela) within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Aurora(Dilasag) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Fri, 18 Dec 2026 03:04:00 +0000</pubDate>
-      <guid isPermaLink="false">6801a1a7686c226156b93caee68e27e7c3cc241b</guid>
+      <title>Rainfall Advisory No. 7 #NLPRSD</title>
+      <description>Rainfall Advisory No. 7 #NLPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 02:00 PM 18 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to at times Heavy rains are expected over #Isabela(Divilacan and SanMariano) within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Isabela(Dinapigue, Palanan), #Aurora(Dilasag and Casiguran) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 05:00 PM Today.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Fri, 18 Dec 2026 06:04:02 +0000</pubDate>
+      <guid isPermaLink="false">05c96bf9e36678c19cdbef450172d3b743e9296b</guid>
       <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns0:seen>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 06:04:02 +0000</ns0:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #NLPRSD</title>
       <description>Thunderstorm Watch #NLPRSD&lt;br /&gt; Issued at 10:00 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Aurora, #Cagayan and #IlocosNorte within 12 hours.</description>
-      <pubDate>Fri, 18 Dec 2026 03:03:59 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 03:04:00 +0000</pubDate>
       <guid isPermaLink="false">e9bc6abb8fd4e4edad51bf9fae4f26213238b6d9</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns1:seen>
+    </item>
+    <item>
+      <title>Rainfall Advisory No. 6 #NLPRSD</title>
+      <description>Rainfall Advisory No. 6 #NLPRSD&lt;br /&gt; Weather System: Easterlies &lt;br /&gt; Issued at 11:00 AM 18 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to at times Heavy rains are expected over #Aurora(Dingalan, SanLuis, Casiguran, Baler), #Isabela(Divilacan, Dinapigue, Palanan) and #Quirino(Maddela) within the next 2 to 3 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Aurora(Dilasag) which may persist within 2 to 3 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 02:00 PM Today.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Fri, 18 Dec 2026 03:03:59 +0000</pubDate>
+      <guid isPermaLink="false">6801a1a7686c226156b93caee68e27e7c3cc241b</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns0:seen>
     </item>
     <item>
       <title>Rainfall Advisory No. 5 #NLPRSD</title>
@@ -54,14 +62,6 @@
       <guid isPermaLink="false">30933431fad6e5df4489be0f7448129583770ec0</guid>
       <category>Rainfall Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 12:03:37 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 10 #NLPRSD</title>
-      <description>Rainfall Advisory No. 10 FINAL #NLPRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan) &lt;br /&gt; Issued at 02:00 PM 17 December 2026&lt;br /&gt; &lt;br /&gt; All Rainfall Advisories over forecast areas are now terminated.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are still advised to MONITOR the weather condition.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Thu, 17 Dec 2026 06:00:08 +0000</pubDate>
-      <guid isPermaLink="false">9235722fed6e7c35ef35c95300d9eef7981a58c3</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 06:00:08 +0000</ns0:seen>
     </item>
   </channel>
 </rss>

@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 18 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 03:30:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:03:34 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 3 #NCRPRSD</title>
+      <description>Thunderstorm Advisory No. 3 #NCR_PRSD&lt;br /&gt; Issued at: 12:15 PM, 18 December 2026(Friday)&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over Batangas (Calatagan, Mabini, Batangas City, Tingloy, San Pascual, Bauan, San Luis, Lian, Balayan, Calaca, Tuy, Lobo, San Juan, Lemery, and Taal), Bulacan (Angat, Baliuag, Bocaue, Bustos, Meycauayan, San Jose del Monte, Marilao, Obando, Pandi, San Ildefonso, San Rafael, Santa Maria, Balagtas, Bulakan, Dona Remedios Trinidad, Guiguinto, San Miguel, and Norzagaray), Cavite (Maragondon, Ternate, Trece Martires, Dasmarinas, Gen. Mariano Alvarez, Naic, and Carmona), Laguna (Pangil, Siniloan, Mabitac, Pakil, Famy, Santa Maria, San Pedro, Santa Rosa, Binan, and Cabuyao), Metro Manila (Caloocan, Malabon, Navotas, Valenzuela, Las Pinas, Muntinlupa, Paranaque, Taguig, Pasig, Pateros, and Marikina), Pampanga (Floridablanca, Lubao, Sasmuan, Arayat, Candaba, Magalang, Angeles, Mabalacat, Guagua, Porac, and Santa Rita), Quezon (San Andres, San Francisco, San Narciso, Buenavista, Mulanay, Guinayangan, Tagkawayan, Calauag, Lopez, Catanauan, Real, Infanta, General Nakar, Sariaya, Lucena, Candelaria, Tayabas, Lucban, Sampaloc, Mauban, and Pagbilao), Zambales (Olongapo, Subic, Botolan, San Marcelino, Cabangan, Iba, Masinloc, Palauig, Castillejos, San Antonio, San Felipe, and San Narciso), Bataan, and Rizal within the next 2 hours.&lt;br /&gt; &lt;br /&gt; The above condition is affecting Bulacan (Calumpit, Pulilan, Malolos, Hagonoy, Paombong, and Plaridel), Cavite (Cavite City, Kawit, Imus, Bacoor, Noveleta, Rosario, Tanza, and General Trias), Metro Manila (Manila, Quezon City, San Juan, Mandaluyong, Makati, and Pasay), and Pampanga (Apalit, San Simon, San Luis, Macabebe, Masantol, Minalin, Santo Tomas, Bacolor, San Fernando, Mexico, and Santa Ana) which may persist within 2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Fri, 18 Dec 2026 06:04:02 +0000</pubDate>
+      <guid isPermaLink="false">2df5326bd9486122da6bd87b30acb9600d4072ab</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 06:04:02 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #NCRPRSD</title>
       <description>Thunderstorm Advisory No. 2 #NCR_PRSD&lt;br /&gt; Issued at: 11:15 AM, 18 December 2026(Friday)&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over Laguna (Santa Maria, Mabitac, Pangil, Pakil, Famy, and Siniloan), Metro Manila (Marikina, Quezon City, Caloocan, Valenzuela, Navotas, Malabon, Pasig, Taguig, Makati, Mandaluyong, Manila, San Juan, Pateros, and Pasay), Pampanga (Porac, Angeles, Floridablanca, and Mabalacat), Quezon (Tagkawayan, Guinayangan, Buenavista, San Narciso, San Andres, Mulanay, San Francisco, Real, Infanta, and General Nakar), Tarlac (Bamban, Capas, San Jose, Mayantoc, and San Clemente), Zambales (San Marcelino, Botolan, Subic, Castillejos, Olongapo, Cabangan, San Felipe, San Narciso, San Antonio, Candelaria, Masinloc, Palauig, and Iba), Bulacan, and Rizal within the next 3 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
       <pubDate>Fri, 18 Dec 2026 03:31:21 +0000</pubDate>
       <guid isPermaLink="false">7ab050e0dcfe3b18cd13a018bd3733bb0e3dba17</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:31:21 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:31:21 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #NCRPRSD</title>
@@ -21,7 +29,7 @@
       <pubDate>Fri, 18 Dec 2026 03:04:00 +0000</pubDate>
       <guid isPermaLink="false">f5b3945f486d87b5e7b1d2ce31d300e08b18ae5c</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Fri, 18 Dec 2026 03:04:00 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #NCRPRSD</title>
@@ -32,21 +40,13 @@
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 15:03:36 +0000</ns0:seen>
     </item>
     <item>
-      <title>Thunderstorm Advisory No. 1 #NCRPRSD</title>
-      <description>Thunderstorm Advisory No. 1 #NCR_PRSD&lt;br /&gt; Issued at: 12:20 PM, 17 December 2026(Thursday)&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over Laguna (Majayjay, Nagcarlan, Liliw, Luisiana, Cavinti, Kalayaan, Magdalena, Pagsanjan, Lumban, Paete, Rizal, Pakil, Pangil, Siniloan, Famy, Mabitac, and Santa Maria) and Quezon (Panukulan, Polillo, General Nakar, Tayabas, Infanta, Lucban, Lucena, Mauban, Real, Sampaloc, Alabat, Buenavista, Burdeos, Calauag, Catanauan, General Luna, Guinayangan, Gumaca, Jomalig, Lopez, Macalelon, Patnanungan, Perez, Pitogo, Quezon, Tagkawayan, Sariaya, Unisan, Agdangan, Atimonan, Plaridel, Padre Burgos, and Pagbilao) within the next 2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Thu, 17 Dec 2026 06:00:08 +0000</pubDate>
-      <guid isPermaLink="false">d09541f97bcf72e7345bc5f0e60e51cc18ff88bf</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 17 Dec 2026 06:00:08 +0000</ns0:seen>
-    </item>
-    <item>
       <title>Special Forecast: SPECIAL FORECAST FOR TAAL VOLCANO</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</link>
       <description>SPECIAL FORECAST FOR TAAL VOLCANO</description>
       <pubDate>Sun, 07 May 2000 02:38:27 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns3:seen>
     </item>
   </channel>
 </rss>
