@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 20 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 20 Dec 2026 09:03:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:07:35 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 20 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoOriental, #DavaoOccidental and #DavaoDeOro within 12 hours.</description>
@@ -70,14 +70,6 @@
       <guid isPermaLink="false">b360be0015161ed3768a147d141437d1ee9c3d64</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 12:03:55 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 1 #MINPRSD&lt;br /&gt; Issued at 03:00 PM 19 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #LanaoDelSur(Butig, Maguing), #Bukidnon(Libona, Kalilangan, Pangantucan, CityOfMalaybalay), #SurigaoDelSur(CityOfTandag, Lanuza and Cortes) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bukidnon(ImpasugOng, Talakag, Baungon), #LanaoDelSur(TagoloanII and Bubong) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sat, 19 Dec 2026 09:07:41 +0000</pubDate>
-      <guid isPermaLink="false">ce20aaedaf7c7ac69e1b95f536c2aab40dd3b0d9</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 09:07:41 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
