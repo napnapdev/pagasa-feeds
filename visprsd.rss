@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 20 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 20 Dec 2026 03:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:07:23 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 20 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #OccidentalMindoro within 12 hours.</description>
@@ -178,22 +178,6 @@
       <guid isPermaLink="false">68e5351bc0cae7093818a924d03b47145e573667</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 06:03:54 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 19 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Palawan and #OccidentalMindoro within 12 hours.</description>
-      <pubDate>Sat, 19 Dec 2026 03:03:57 +0000</pubDate>
-      <guid isPermaLink="false">a9d721f88f7de0711ef3583d6597e12563975e26</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 03:03:57 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 AM 19 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Leyte, #SouthernLeyte, #EasternSamar, #Samar and #Biliran within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
-      <pubDate>Sat, 19 Dec 2026 03:03:56 +0000</pubDate>
-      <guid isPermaLink="false">10551ac41c6ec6f463aa3b3bcfd4dea4ed566abf</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 03:03:57 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
