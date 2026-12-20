@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 20 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 20 Dec 2026 01:58:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:03:22 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 3 #SLPRSD</title>
+      <description>Thunderstorm Advisory No. 3 #SLPRSD&lt;br /&gt; Issued at 10:00 AM 20 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #NorthernSamar(Bobon, SanJose, Victoria, SanIsidro, Rosario, Lavezares, Allen, Biri, SanAntonio, Capul and SanVicente) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #NorthernSamar(Lapinig, Gamay, Catubig, Mapanas, Palapag, Laoang, LasNavas, Pambujan, SilvinoLobos, SanRoque, Mondragon, Catarman and LopeDeVega) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Sun, 20 Dec 2026 03:03:54 +0000</pubDate>
+      <guid isPermaLink="false">bfb6b82ab365ab94063e4d93008e410838aeedb1</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 03:03:54 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #SLPRSD</title>
       <description>Thunderstorm Advisory No. 2 #SLPRSD&lt;br /&gt; Issued at 08:40 AM 20 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #NorthernSamar(Pambujan, SilvinoLobos, SanRoque, Mondragon, Catarman and LopeDeVega) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #NorthernSamar(Lapinig, Gamay, Catubig, Mapanas, Palapag, Laoang and LasNavas) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
       <pubDate>Sun, 20 Dec 2026 01:58:44 +0000</pubDate>
       <guid isPermaLink="false">acec226fae20b65909f37067c73af2641794e045</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 01:58:44 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 01:58:44 +0000</ns1:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 21 December, 2026</title>
@@ -22,7 +30,7 @@
       <pubDate>Sun, 20 Dec 2026 01:58:43 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_20Dec2026_1797729454.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 01:58:44 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 01:58:44 +0000</ns2:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 21 December, 2026</title>
@@ -31,7 +39,7 @@
       <pubDate>Sun, 20 Dec 2026 01:58:42 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_20Dec2026_1797729409.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 01:58:44 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 01:58:44 +0000</ns3:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #SLPRSD</title>
@@ -48,7 +56,7 @@
       <pubDate>Sat, 19 Dec 2026 15:03:42 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_19Dec2026_1797686603.pdf</guid>
       <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 15:03:42 +0000</ns3:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 15:03:42 +0000</ns4:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 20 December, 2026</title>
@@ -57,7 +65,7 @@
       <pubDate>Sat, 19 Dec 2026 15:03:41 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_19Dec2026_1797686587.pdf</guid>
       <category>Special Forecast</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 15:03:42 +0000</ns4:seen>
+      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 15:03:42 +0000</ns5:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #SLPRSD</title>
