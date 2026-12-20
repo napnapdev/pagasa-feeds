@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 20 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 23:11:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:03:22 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 4 #VISPRSD</title>
+      <description>Thunderstorm Advisory No. 4 #VISPRSD&lt;br /&gt; Issued at 07:18 AM 20 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Cebu(Minglanilla, CityOfNaga, ToledoCity), #Samar(Daram, Zumarraga, Villareal, Pinabacdao, Talalora, SantaRita, Basey, CalbayogCity), #EasternSamar(CityOfBorongan), #Biliran(Kawayan, Culaba, Caibiran, Cabucgayan), #Leyte(Babatngon, SanMiguel), #Guimaras(Buenavista) and #Iloilo(Zarraga) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(CebuCity, LapuLapuCity, Cordova, CityOfTalisay, MandaueCity), #Samar(Calbiga, SanSebastian, Hinabangan, Paranas, Motiong, Jiabong, CityOfCatbalogan, SanJorge, Gandara, Tarangnan, Pagsanghan, SantaMargarita, SanJoseDeBuan, Matuguinao), #EasternSamar(Dolores, Maslog, Jipapad, Arteche, SanPolicarpo, Oras, CanAvid, Taft, SanJulian, Sulat) and #Iloilo(Dumangas) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
+      <pubDate>Sun, 20 Dec 2026 00:03:41 +0000</pubDate>
+      <guid isPermaLink="false">b7131227b5842982acb53e402c290f57396333a5</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 00:03:41 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 05:29 AM 20 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #EasternSamar(Sulat, SanJulian, CityOfBorongan, Jipapad, Maslog), #Samar(Hinabangan, Paranas, SanJoseDeBuan), #NegrosOccidental(SanCarlosCity, EnriqueB.Magalona and SilayCity) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #EasternSamar(Arteche, Oras, SanPolicarpo, Dolores, CanAvid, Taft), #NegrosOccidental(Manapla and CityOfVictorias) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
       <pubDate>Sat, 19 Dec 2026 23:11:33 +0000</pubDate>
       <guid isPermaLink="false">415a0fb3a548d2a47250e5178ff698270f424a71</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 23:11:33 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 23:11:33 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
@@ -21,7 +29,7 @@
       <pubDate>Sat, 19 Dec 2026 21:31:27 +0000</pubDate>
       <guid isPermaLink="false">f243cea971b7aff95d3a71c92eb82863e8fe91e5</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:31:27 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:31:27 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #VISPRSD</title>
@@ -38,7 +46,7 @@
       <pubDate>Sat, 19 Dec 2026 21:03:50 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Palawan_12120026_1797714079.pdf</guid>
       <category>Special Forecast</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:03:50 +0000</ns4:seen>
+      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:03:50 +0000</ns5:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 21 December, 2026</title>
@@ -47,7 +55,7 @@
       <pubDate>Sat, 19 Dec 2026 21:03:49 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Bacolod City_NegOcc_ WV Regional Scout Jamboree_12202026_1797714062.pdf</guid>
       <category>Special Forecast</category>
-      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:03:50 +0000</ns5:seen>
+      <ns6:seen xmlns:ns6="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:03:50 +0000</ns6:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 21 December, 2026</title>
@@ -56,7 +64,7 @@
       <pubDate>Sat, 19 Dec 2026 21:03:48 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Sipalay_NegOcc_12202026_1797714051.pdf</guid>
       <category>Special Forecast</category>
-      <ns6:seen xmlns:ns6="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:03:50 +0000</ns6:seen>
+      <ns7:seen xmlns:ns7="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:03:50 +0000</ns7:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 21 December, 2026</title>
@@ -65,7 +73,7 @@
       <pubDate>Sat, 19 Dec 2026 21:03:47 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12202026_1797714035.pdf</guid>
       <category>Special Forecast</category>
-      <ns7:seen xmlns:ns7="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:03:50 +0000</ns7:seen>
+      <ns8:seen xmlns:ns8="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 21:03:50 +0000</ns8:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 12 #VISPRSD</title>
@@ -81,7 +89,7 @@
       <pubDate>Sat, 19 Dec 2026 15:03:42 +0000</pubDate>
       <guid isPermaLink="false">a6ed27f7c69bd3a527db744363959db7eba603fb</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 15:03:42 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 15:03:42 +0000</ns3:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
@@ -89,7 +97,7 @@
       <pubDate>Sat, 19 Dec 2026 15:03:41 +0000</pubDate>
       <guid isPermaLink="false">11bc78cddda983582fc2056508bd7fdbb6e4e53c</guid>
       <category>Thunderstorm Advisory</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 15:03:42 +0000</ns3:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 19 Dec 2026 15:03:42 +0000</ns4:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 11 #VISPRSD</title>
