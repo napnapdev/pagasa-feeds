@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 22 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 21:30:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:16:36 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 09:30 PM 21 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
@@ -55,14 +55,6 @@
       <guid isPermaLink="false">09bc5c4394bfbbf7e358d6222bd7b8b6cc9d6c68</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 00:03:45 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 3 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 3 #MINPRSD&lt;br /&gt; Issued at 05:45 AM 21 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #SurigaoDelSur(Lanuza, Cantilan, Carmen, Madrid, Carrascal, Barobo, Tagbina, CityOfTandag), #SurigaoDelNorte(SurigaoCity, TaganaAn, Tubod, Bacuag, Sison, Placer, Alegria, Malimono, SanFrancisco, Mainit, Socorro), #DavaoOriental(Baganga, Boston, Cateel), #AgusanDelSur(SanFrancisco, Rosario), #DinagatIslands(Dinagat, Cagdianao and Libjo) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur(Cortes, Hinatuan, Lingig, CityOfBislig), #SurigaoDelNorte(SiargaoIsland, Claver, Gigaquit), #AgusanDelSur(Prosperidad), #DinagatIslands(SanJose, Basilisa, Tubajon and Loreto) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sun, 20 Dec 2026 21:53:53 +0000</pubDate>
-      <guid isPermaLink="false">24b68c98fcfa6a3965a34b7d6bbe486ee5e941a6</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 21:53:53 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
