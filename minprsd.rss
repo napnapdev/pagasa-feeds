@@ -6,7 +6,31 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 21 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 01:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:03:37 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 5 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 5 FINAL #MINPRSD&lt;br /&gt; Issued at 09:45 AM 21 December 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Mon, 21 Dec 2026 03:03:51 +0000</pubDate>
+      <guid isPermaLink="false">76d1d7b867fcb8a3b80da572cddc6896e8fceb2a</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 03:03:51 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 10:00 AM 21 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #MisamisOriental, #MisamisOccidental, #Bukidnon, #LanaoDelNorte and #Camiguin within 12 hours.</description>
+      <pubDate>Mon, 21 Dec 2026 03:03:50 +0000</pubDate>
+      <guid isPermaLink="false">da24febf21eecfc60cc154b8aac1d8f3e7aff34f</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 03:03:51 +0000</ns1:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 21 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoOriental, #DavaoOccidental and #DavaoDeOro within 12 hours.</description>
+      <pubDate>Mon, 21 Dec 2026 03:03:49 +0000</pubDate>
+      <guid isPermaLink="false">63a42be53da92267e2d724f4fa34e88a82fac8e3</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 03:03:51 +0000</ns2:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 4 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 4 #MINPRSD&lt;br /&gt; Issued at 07:45 AM 21 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #SurigaoDelSur(Carrascal, Cantilan, Madrid, Carmen, Tago), #SurigaoDelNorte, #DinagatIslands(Cagdianao, SanJose, Dinagat), #Basilan and #Sulu(Banguingui) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur(CityOfTandag, Cortes and Lanuza) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -46,14 +70,6 @@
       <guid isPermaLink="false">624958a354c1ae6b87e6400b1698bfea654fbf48</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 14:20:24 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 20 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoOriental, #DavaoOccidental and #DavaoDeOro within 12 hours.</description>
-      <pubDate>Sun, 20 Dec 2026 01:58:44 +0000</pubDate>
-      <guid isPermaLink="false">5b4e48ed74eca704d0ec4d0c0320d8ec25c4d5d5</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 20 Dec 2026 01:58:44 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
