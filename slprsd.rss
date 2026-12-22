@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 22 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 00:30:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:03:27 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #SLPRSD</title>
+      <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 10:00 AM 22 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
+      <pubDate>Tue, 22 Dec 2026 03:03:55 +0000</pubDate>
+      <guid isPermaLink="false">0f47aa0bf4a1b5d3cdbaec3a99b368f1540c7cdd</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 03:03:55 +0000</ns0:seen>
+    </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 23 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_22Dec2026_1797899078.pdf</link>
@@ -26,18 +34,10 @@
       <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 00:31:19 +0000</ns2:seen>
     </item>
     <item>
-      <title>Thunderstorm Advisory #SLPRSD</title>
-      <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 09:05 PM 21 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
-      <pubDate>Mon, 21 Dec 2026 15:04:01 +0000</pubDate>
-      <guid isPermaLink="false">2704207b8fedd4673d448fd8bafe783cb9b0b370</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 15:04:01 +0000</ns0:seen>
-    </item>
-    <item>
       <title>Special Forecast: Valid until: 09:00 PM, 22 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_21Dec2026_1797856545.pdf</link>
       <description>Issued at: 09:00 PM, 21 December, 2026&lt;br /&gt;Valid until: 09:00 PM, 22 December, 2026</description>
-      <pubDate>Mon, 21 Dec 2026 15:04:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 15:04:01 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_21Dec2026_1797856545.pdf</guid>
       <category>Special Forecast</category>
       <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 15:04:01 +0000</ns3:seen>
@@ -46,10 +46,18 @@
       <title>Special Forecast: Valid until: 09:00 PM, 22 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_21Dec2026_1797856496.pdf</link>
       <description>Issued at: 09:00 PM, 21 December, 2026&lt;br /&gt;Valid until: 09:00 PM, 22 December, 2026</description>
-      <pubDate>Mon, 21 Dec 2026 15:03:59 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 15:04:00 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_21Dec2026_1797856496.pdf</guid>
       <category>Special Forecast</category>
       <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 15:04:01 +0000</ns4:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #SLPRSD</title>
+      <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 09:05 PM 21 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
+      <pubDate>Mon, 21 Dec 2026 15:03:59 +0000</pubDate>
+      <guid isPermaLink="false">2704207b8fedd4673d448fd8bafe783cb9b0b370</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 15:04:01 +0000</ns0:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 5 #SLPRSD</title>
@@ -82,32 +90,6 @@
       <guid isPermaLink="false">ed679a3c34e7c149d0db71ac28a83b9c49d9943f</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 06:03:38 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 AM, 22 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_21Dec2026_1797813575.pdf</link>
-      <description>Issued at: 09:00 AM, 21 December, 2026&lt;br /&gt;Valid until: 09:00 AM, 22 December, 2026</description>
-      <pubDate>Mon, 21 Dec 2026 01:03:46 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_21Dec2026_1797813575.pdf</guid>
-      <category>Special Forecast</category>
-      <ns5:seen xmlns:ns5="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 01:03:46 +0000</ns5:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 AM, 22 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_21Dec2026_1797813558.pdf</link>
-      <description>Issued at: 09:00 AM, 21 December, 2026&lt;br /&gt;Valid until: 09:00 AM, 22 December, 2026</description>
-      <pubDate>Mon, 21 Dec 2026 01:03:45 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_21Dec2026_1797813558.pdf</guid>
-      <category>Special Forecast</category>
-      <ns6:seen xmlns:ns6="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 01:03:46 +0000</ns6:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 2 #SLPRSD</title>
-      <description>Thunderstorm Advisory No. 2 #SLPRSD&lt;br /&gt; Issued at 08:40 AM 21 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #CamarinesNorte(Daet, Vinzons, SanVicente, Talisay, Paracale, Labo), #Albay(Camalig, Jovellar, Daraga, Guinobatan, CityOfLigao, Polangui, Oas, PioDuran, Libon), #CamarinesSur(Buhi, IrigaCity, Baao, Ocampo, Pili, NagaCity, Calabanga, Bombon, Magarao, Cabusao, Sipocot, Lupi, Canaman, Camaligan, Gainza, Milaor), #Sorsogon(PrietoDiaz, Gubat, Casiguran, Magallanes, Juban, Bulan, Irosin), #Masbate(Uson, Cawayan, Baleno), #Romblon(SantaMaria, Odiongan, SanAndres, SanAgustin, Calatrava, SanFernando, Cajidiocan and Magdiwang) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Catanduanes, #CamarinesSur(Caramoan, Presentacion, Lagonoy, Garchitorena, Tinambac, Goa, SanJose, Siruma, Tigaon, Sagñay), #CamarinesNorte(Mercedes, SanLorenzoRuiz, Basud), #Sorsogon(Castilla, CityOfSorsogon, Pilar, Donsol), #Albay(Manito, LegazpiCity, Bacacay, RapuRapu, SantoDomingo, Malilipot, CityOfTabaco, Malinao, Tiwi), #Romblon(Romblon, Looc, Alcantara, Ferrol, SantaFe), #Masbate(CityOfMasbate, Mobo, Milagros, Batuan and SanFernando) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Mon, 21 Dec 2026 01:03:44 +0000</pubDate>
-      <guid isPermaLink="false">6bef529a769e74a05c859953339b4b3d336ea34d</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 01:03:46 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
