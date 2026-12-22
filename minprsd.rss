@@ -6,7 +6,25 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 23 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 21:31:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:55:37 +0000</lastBuildDate>
+    <item>
+      <title>Special Forecast: Valid until: 06:01 AM, 24 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12232026_1797976932.pdf</link>
+      <description>Issued at: 06:01 AM, 23 December, 2026&lt;br /&gt;Valid until: 06:01 AM, 24 December, 2026</description>
+      <pubDate>Tue, 22 Dec 2026 22:55:54 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12232026_1797976932.pdf</guid>
+      <category>Special Forecast</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 22:55:54 +0000</ns1:seen>
+    </item>
+    <item>
+      <title>Special Forecast: Valid until: 06:00 AM, 24 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12232026_1797976662.pdf</link>
+      <description>Issued at: 06:00 AM, 23 December, 2026&lt;br /&gt;Valid until: 06:00 AM, 24 December, 2026</description>
+      <pubDate>Tue, 22 Dec 2026 22:55:53 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12232026_1797976662.pdf</guid>
+      <category>Special Forecast</category>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 22:55:54 +0000</ns2:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 PM 22 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoOriental, #DavaoOccidental and #DavaoDeOro within 12 hours.</description>
@@ -30,7 +48,7 @@
       <pubDate>Mon, 21 Dec 2026 06:03:38 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12212026_1797831872.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 06:03:38 +0000</ns1:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 06:03:38 +0000</ns3:seen>
     </item>
   </channel>
 </rss>
