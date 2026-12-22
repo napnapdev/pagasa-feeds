@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 22 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 23:16:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:03:23 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 09:30 PM 21 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
@@ -47,14 +47,6 @@
       <guid isPermaLink="false">76d1d7b867fcb8a3b80da572cddc6896e8fceb2a</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 03:03:51 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 4 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 4 #MINPRSD&lt;br /&gt; Issued at 07:45 AM 21 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #SurigaoDelSur(Carrascal, Cantilan, Madrid, Carmen, Tago), #SurigaoDelNorte, #DinagatIslands(Cagdianao, SanJose, Dinagat), #Basilan and #Sulu(Banguingui) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur(CityOfTandag, Cortes and Lanuza) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Mon, 21 Dec 2026 00:03:45 +0000</pubDate>
-      <guid isPermaLink="false">09bc5c4394bfbbf7e358d6222bd7b8b6cc9d6c68</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 00:03:45 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
