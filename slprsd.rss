@@ -6,7 +6,33 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 23 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 12:30:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:03:22 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #SLPRSD</title>
+      <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 10:00 PM 23 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
+      <pubDate>Wed, 23 Dec 2026 15:04:05 +0000</pubDate>
+      <guid isPermaLink="false">cc6a2b2d8993b880762bed312025e65daf1934a7</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 15:04:05 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Special Forecast: Valid until: 09:00 PM, 24 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_23Dec2026_1798029419.pdf</link>
+      <description>Issued at: 09:00 PM, 23 December, 2026&lt;br /&gt;Valid until: 09:00 PM, 24 December, 2026</description>
+      <pubDate>Wed, 23 Dec 2026 15:04:04 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_23Dec2026_1798029419.pdf</guid>
+      <category>Special Forecast</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 15:04:05 +0000</ns1:seen>
+    </item>
+    <item>
+      <title>Special Forecast: Valid until: 09:00 PM, 24 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_23Dec2026_1798029397.pdf</link>
+      <description>Issued at: 09:00 PM, 23 December, 2026&lt;br /&gt;Valid until: 09:00 PM, 24 December, 2026</description>
+      <pubDate>Wed, 23 Dec 2026 15:04:03 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_23Dec2026_1798029397.pdf</guid>
+      <category>Special Forecast</category>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 15:04:05 +0000</ns2:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #SLPRSD</title>
       <description>Thunderstorm Watch #SLPRSD&lt;br /&gt; Issued at 10:00 AM 23 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #BicolRegion within 12 hours.&lt;br /&gt; &lt;br /&gt; The public is advised to continue monitoring for updates.</description>
@@ -46,24 +72,6 @@
       <guid isPermaLink="false">e5d75a269f083c01550076cbfeb6981fb07d7e84</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 15:04:09 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 PM, 23 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_22Dec2026_1797942365.pdf</link>
-      <description>Issued at: 09:00 PM, 22 December, 2026&lt;br /&gt;Valid until: 09:00 PM, 23 December, 2026</description>
-      <pubDate>Tue, 22 Dec 2026 12:31:03 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09PM_22Dec2026_1797942365.pdf</guid>
-      <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 12:31:03 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 PM, 23 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_22Dec2026_1797942314.pdf</link>
-      <description>Issued at: 09:00 PM, 22 December, 2026&lt;br /&gt;Valid until: 09:00 PM, 23 December, 2026</description>
-      <pubDate>Tue, 22 Dec 2026 12:31:02 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09PM_22Dec2026_1797942314.pdf</guid>
-      <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 12:31:03 +0000</ns2:seen>
     </item>
   </channel>
 </rss>

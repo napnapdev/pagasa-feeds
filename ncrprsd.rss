@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 23 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 12:30:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:03:25 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #NCRPRSD</title>
+      <description>Thunderstorm Information #NCR_PRSD&lt;br /&gt; Issued at: 10:00 PM, 23 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over Greater Metro Manila Area(Metro Manila, Bulacan, Rizal, Laguna and Cavite) within 12 hours. &lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
+      <pubDate>Wed, 23 Dec 2026 15:04:05 +0000</pubDate>
+      <guid isPermaLink="false">68b4221ac9429792b0aa77429906dc3f87e89c83</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 15:04:05 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #NCRPRSD</title>
       <description>Thunderstorm Advisory No. 1 #NCR_PRSD&lt;br /&gt; Issued at: 5:26 AM, 23 December 2026(Wednesday)&lt;br /&gt; &lt;br /&gt; Moderate to heavy rainshowers with lightning and strong winds are expected over Laguna (Cavinti, Lumban, Kalayaan, Paete, Luisiana, Majayjay, Magdalena, and Pagsanjan) and Quezon (Calauag, Guinayangan, Quezon, Alabat, Perez, Lopez, Buenavista, Atimonan, Gumaca, Plaridel, San Narciso, San Andres, Patnanungan, Jomalig, Polillo, Sampaloc, Lucban, Tayabas, Pagbilao, Infanta, and General Nakar) within the next 2 hours.&lt;br /&gt; &lt;br /&gt; The above condition is affecting Quezon (Tagkawayan, Mauban, Real, Panukulan, and Burdeos) which may persist within 2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -30,7 +38,7 @@
       <pubDate>Sun, 07 May 2000 02:38:27 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</guid>
       <category>Special Forecast</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
