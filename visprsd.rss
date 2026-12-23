@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 23 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 22:55:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:03:23 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 5 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 5 #VISPRSD&lt;br /&gt; Issued at 06:17 AM 23 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Aklan(Makato, Numancia, Lezo, Kalibo), #Capiz(Jamindan, Mambusao, Sigma, RoxasCity, Panay, Pontevedra, PresidentRoxas, Pilar), #Iloilo(Carles, Balasan, Estancia, Batad, SanDionisio, Concepcion, Ajuy, Sara, Lemery, BarotacViejo, Janiuay, Badiangan, Cabatuan, SantaBarbara, NewLucena, Mina, Zarraga, Dingle, Anilao, Banate), #NegrosOccidental(SilayCity, CityOfTalisay, CityOfKabankalan and CityOfHimamaylan) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Antique(Sebaste, Culasi), #Aklan(Malinao, Madalag, Banga, Balete, Libacao, NewWashington, Batan, Altavas), #Capiz(SapiAn, Ivisan, Panitan), #Iloilo(Pototan, BarotacNuevo, Dumangas), #NegrosOccidental(CadizCity, SagayCity, CityOfEscalante, EnriqueB.Magalona, CityOfVictorias and Manapla) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -61,7 +61,7 @@
       <pubDate>Tue, 22 Dec 2026 15:04:10 +0000</pubDate>
       <guid isPermaLink="false">1aa69a4aaed3c0e32dc750d387985b56ba0596ed</guid>
       <category>Thunderstorm Advisory</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 15:04:10 +0000</ns4:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 15:04:10 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 9 #VISPRSD</title>
@@ -94,14 +94,6 @@
       <guid isPermaLink="false">234f89edc60bde11aa5e87cf45cd9c00829af8ce</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 22 Dec 2026 00:31:19 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 3 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 3 #VISPRSD&lt;br /&gt; Issued at 06:53 AM 22 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #NegrosOccidental(CityOfVictorias), #Iloilo(Batad, Estancia, Balasan, Sara, BarotacViejo, Lemery), #Capiz(Pilar and PresidentRoxas) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Iloilo(Carles, SanDionisio, Concepcion, Ajuy), #NegrosOccidental(CadizCity, SagayCity, Calatrava, SilayCity, EnriqueB.Magalona and Manapla) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Mon, 21 Dec 2026 23:16:56 +0000</pubDate>
-      <guid isPermaLink="false">2d539fd5774f23c0f2b9cea6c5d0ea87b540ec59</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 23:16:56 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
