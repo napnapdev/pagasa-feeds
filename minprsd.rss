@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 23 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 15:30:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:23:49 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 8 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 8 FINAL #MINPRSD&lt;br /&gt; Issued at 11:30 PM 23 December 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Wed, 23 Dec 2026 17:24:25 +0000</pubDate>
+      <guid isPermaLink="false">48834ff19d9b239152f03d4bedf121d9b73c2ea3</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 17:24:25 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 09:30 PM 23 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoOriental, #DavaoOccidental and #DavaoDeOro within 12 hours.</description>
       <pubDate>Wed, 23 Dec 2026 15:04:04 +0000</pubDate>
       <guid isPermaLink="false">a47bc5a99d3151b2fc49a87d6e213790fcd3b72a</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 15:04:04 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 15:04:04 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 7 #MINPRSD</title>
