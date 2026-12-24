@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 24 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 24 Dec 2026 15:03:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:07:27 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 24 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan, #OccidentalMindoro, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz and #Aklan within 12 hours.</description>
@@ -31,22 +31,6 @@
       <guid isPermaLink="false">5edcab654d4601cac3f0fb3f5448ec0da791d1ff</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 21:03:44 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 PM 23 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz and #Aklan within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
-      <pubDate>Wed, 23 Dec 2026 15:04:05 +0000</pubDate>
-      <guid isPermaLink="false">2eb9b078061eaadefb05d528b057eda285f31746</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 15:04:05 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 PM 23 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan and #OccidentalMindoro within 12 hours.</description>
-      <pubDate>Wed, 23 Dec 2026 15:04:04 +0000</pubDate>
-      <guid isPermaLink="false">302832f489879beda387f36aa32979452bd0b910</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 15:04:05 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
