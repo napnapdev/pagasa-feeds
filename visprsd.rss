@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 24 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 24 Dec 2026 00:15:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:30:42 +0000</lastBuildDate>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 25 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12242026_1798059405.pdf</link>
@@ -63,14 +63,6 @@
       <guid isPermaLink="false">8bf09eb5ee3bce8b4f291b0fe6f6c07b3702608c</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 03:03:52 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 6 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 6 #VISPRSD&lt;br /&gt; Issued at 08:05 AM 23 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to Heavy rainshowers with lightning and strong winds are expected over #Aklan(Tangalan, Makato, Numancia, Lezo, Kalibo, NewWashington, Madalag, Libacao, Altavas), #Antique(Culasi), #Capiz(Jamindan, Mambusao, Tapaz, Sigma, Dao, Dumalag), #Iloilo(Bingawan, Lambunao, Calinog, Leon, Carles, Estancia, Balasan, Batad, IloiloCity, Leganes, SantaBarbara, Pavia, Tubungan, Igbaras and Guimbal) within the next 1 to 2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Antique(Sebaste), #Aklan(Malinao, Banga, Balete, Batan), #Iloilo(Alimodian, Maasin, Tigbauan, Janiuay, Cabatuan, Dumangas, BarotacNuevo, Pototan, Badiangan, Dueñas, CityOfPassi, Sara, Lemery, SanRafael, SanEnrique, Dingle, Anilao, Banate, BarotacViejo, Ajuy, Concepcion, SanDionisio, Mina, NewLucena, Zarraga, SanMiguel, Oton), #Capiz(SapiAn, Ivisan, RoxasCity, Panay, Pilar, PresidentRoxas, Pontevedra, Panitan, MaAyon, Dumarao and Cuartero) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Wed, 23 Dec 2026 00:31:14 +0000</pubDate>
-      <guid isPermaLink="false">07f95d0a7c3bd1e9b7ec8f7c273ad0272a824090</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 00:31:14 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
