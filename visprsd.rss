@@ -5,8 +5,8 @@
     <link>https://www.pagasa.dost.gov.ph/regional-forecast/visprsd</link>
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
-    <pubDate>Thu, 24 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 25 Dec 2026 00:30:39 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 05:00:00 +0800</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:40:47 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 AM 24 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar, #Palawan, #OccidentalMindoro, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz and #Aklan within 12 hours.</description>
@@ -14,15 +14,6 @@
       <guid isPermaLink="false">1cfbe58898ed9c0f2c6216579206c7c6192e552e</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 24 Dec 2026 02:27:40 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 05:00 AM, 25 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12242026_1798059405.pdf</link>
-      <description>Issued at: 05:00 AM, 24 December, 2026&lt;br /&gt;Valid until: 05:00 AM, 25 December, 2026</description>
-      <pubDate>Wed, 23 Dec 2026 21:03:44 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12242026_1798059405.pdf</guid>
-      <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 23 Dec 2026 21:03:44 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
