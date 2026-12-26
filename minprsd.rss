@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 25 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 26 Dec 2026 09:30:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:03:32 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 12 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 12 #MINPRSD&lt;br /&gt; Issued at 08:00 PM 26 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #LanaoDelSur(Picong, Malabang, Balabagan, Kapatagan), #MaguindanaoDelNorte(Matanog, Parang), #DavaoDelSur(SantaCruz and CityOfDigos) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DavaoCity and #DavaoDelNorte(CityOfSamal) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Sat, 26 Dec 2026 12:03:50 +0000</pubDate>
+      <guid isPermaLink="false">4e1e3a64636f4ec8e306362c38f25d1f2f318226</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 12:03:50 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 11 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 11 #MINPRSD&lt;br /&gt; Issued at 06:00 PM 26 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #MisamisOriental(GingoogCity, Claveria), #AgusanDelSur(SanLuis), #Bukidnon(Malitbog, Baungon, Kalilangan, Pangantucan), #LanaoDelNorte(IliganCity, PantaoRagat), #LanaoDelSur(TagoloanII, Bumbaran, LumbaBayabao, Saguiaran, Piagapo), #NorthCotabato(Libungan, Midsayap, Pigkawayan) and #MaguindanaoDelNorte(NorthernKabuntalan) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bukidnon(Talakag), #LanaoDelSur(Maguing and Bubong) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Sat, 26 Dec 2026 12:03:49 +0000</pubDate>
+      <guid isPermaLink="false">6d667d731bde2adf7992ce4806b1961a748d96eb</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 12:03:50 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 10 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 10 #MINPRSD&lt;br /&gt; Issued at 04:00 PM 26 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #LanaoDelNorte(IliganCity, Pantar, Baloi), #MisamisOriental(CagayanDeOroCity, Claveria, GingoogCity), #LanaoDelSur(Bumbaran, Masiu, PoonaBayabao, Tamparan, Taraka, Mulondo, BuadiposoBuntong, Kapai, DitsaanRamain, Lumbayanague, Lumbatan, LumbacaUnayan, Tubaran, MarawiCity), #Bukidnon(Kalilangan, Pangantucan, ImpasugOng, Malitbog), #DavaoCity, #DavaoDelNorte(CityOfSamal), #DavaoOriental(Cateel, Caraga), #AgusanDelSur(Trento and Talacogon) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DavaoOriental(Baganga), #Bukidnon(Talakag, Libona, Baungon, ManoloFortich, Sumilao), #LanaoDelSur(Bubong, TagoloanII, Maguing, LumbaBayabao, Butig, Marogong, SultanDumalondong) and #LanaoDelNorte(Tagoloan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -37,7 +53,7 @@
       <pubDate>Sat, 26 Dec 2026 03:03:44 +0000</pubDate>
       <guid isPermaLink="false">0c04202eabb04d5f4761fc5969e2ac3a90fbdb66</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 03:03:44 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 03:03:44 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 7 #MINPRSD</title>
@@ -104,21 +120,13 @@
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 25 Dec 2026 15:03:42 +0000</ns1:seen>
     </item>
     <item>
-      <title>Thunderstorm Advisory No. 5 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 5 FINAL #MINPRSD&lt;br /&gt; Issued at 07:00 PM 25 December 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Fri, 25 Dec 2026 12:03:42 +0000</pubDate>
-      <guid isPermaLink="false">592aa85b35095eb1c0d194b7eb082e2e405f10fa</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 25 Dec 2026 12:03:42 +0000</ns0:seen>
-    </item>
-    <item>
       <title>Special Forecast: Valid until: 11:59 PM, 26 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12212026_1797831872.pdf</link>
       <description>Issued at: 01:43 PM, 21 December, 2026&lt;br /&gt;Valid until: 11:59 PM, 26 December, 2026</description>
       <pubDate>Mon, 21 Dec 2026 06:03:38 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12212026_1797831872.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 06:03:38 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 21 Dec 2026 06:03:38 +0000</ns3:seen>
     </item>
   </channel>
 </rss>
