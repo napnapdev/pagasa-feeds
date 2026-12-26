@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 25 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 26 Dec 2026 18:54:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:03:24 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 PM 26 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
@@ -94,14 +94,6 @@
       <guid isPermaLink="false">dd2f433233c2e2af12825514db282f3dd7886f6c</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 00:03:46 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 4 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 4 #MINPRSD&lt;br /&gt; Issued at 04:10 AM 26 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #AgusanDelSur(SanFrancisco, Rosario, SanLuis, Loreto, Veruela, SantaJosefa), #DavaoDeOro(Laak, Compostela), #SurigaoDelSur(CityOfTandag, Cortes, Lanuza), #DavaoOriental(Baganga, Cateel and Boston) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #AgusanDelSur(Talacogon, Prosperidad, LaPaz) and #DavaoDeOro(Monkayo) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Fri, 25 Dec 2026 20:55:15 +0000</pubDate>
-      <guid isPermaLink="false">70a4f938d09dd641cb502a93ed117f209c0f0e76</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 25 Dec 2026 20:55:15 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
