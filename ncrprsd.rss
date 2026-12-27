@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 27 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 27 Dec 2026 03:15:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:30:37 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 2 #NCRPRSD</title>
+      <description>Rainfall Advisory No. 2 #NCR_PRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan)&lt;br /&gt; Issued at: 11:00 AM, 27 December 2026(Sunday)&lt;br /&gt; &lt;br /&gt; Light to moderate rains are expected over Bulacan(Dona Remedios Trinidad, Norzagaray, San Jose del Monte).&lt;br /&gt; &lt;br /&gt; Light to moderate rains affecting Laguna, Quezon(Panukulan, Burdeos, Polillo, General Nakar, Infanta, Real, Mauban, Sampaloc, Lucban, Tayabas, Pagbilao, Atimonan, Lucena, Gumaca, Plaridel, Quezon, Lopez, Calauag), Rizal(Tanay, Pililla, Jala-Jala, Cardona, Binangonan, Morong, Teresa, Baras), Cavite(Indang, Mendez, Silang, Amadeo, Carmona, Dasmarinas, Gen. Mariano Alvarez, Alfonso, General Emilio Aguinaldo, Magallanes, Tagaytay), Batangas(Tanauan, Malvar, Santo Tomas, Talisay, Balete) and Metro Manila(Muntinlupa) and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 2:00 PM today.&lt;br /&gt; For more information and queries, please call telephone numbers 8927-1335 and 8927-2877 or log on to www.pagasa.dost.gov.ph.</description>
+      <pubDate>Sun, 27 Dec 2026 03:30:52 +0000</pubDate>
+      <guid isPermaLink="false">73226f8c9fae61c5dca6157b4bf34bbfba257c46</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 27 Dec 2026 03:30:52 +0000</ns0:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 1 #NCRPRSD</title>
       <description>Rainfall Advisory No. 1 #NCR_PRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan)&lt;br /&gt; Issued at: 9:50 AM, 27 December 2026(Sunday)&lt;br /&gt; &lt;br /&gt; Light to moderate with occasional heavy rains are expected over Laguna, Rizal, Metro Manila, Cavite(Amadeo, General Trias, Indang, Mendez, Silang, Tagaytay, Trece Martires, Bacoor, Carmona, Cavite City, Dasmarinas, Gen. Mariano Alvarez, Imus, Kawit, Noveleta, Rosario, Tanza, Naic), Batangas(Agoncillo, Alitagtag, Balete, Tanauan, Cuenca, Ibaan, Laurel, Lipa, Lobo, Malvar, Mataasnakahoy, Padre Garcia, Rosario, San Jose, San Juan, San Nicolas, San Pascual, Santa Teresita, Santo Tomas, Talisay, Taysan, Lemery, Taal, San Luis, Bauan, Batangas City) and Bulacan(Dona Remedios Trinidad, San Jose del Monte, Norzagaray).&lt;br /&gt; &lt;br /&gt; Light to moderate rains affecting Quezon(Tayabas, Pagbilao, Mauban, Polillo, Burdeos, Panukulan, Atimonan, Perez, Alabat, Quezon, Patnanungan, Jomalig, Agdangan, Padre Burgos, Gumaca, Plaridel, Unisan, Lucena, Pitogo, Guinayangan, Tagkawayan, Calauag, Lopez) and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 AM today.&lt;br /&gt; For more information and queries, please call telephone numbers 8927-1335 and 8927-2877 or log on to www.pagasa.dost.gov.ph.</description>
       <pubDate>Sun, 27 Dec 2026 03:03:41 +0000</pubDate>
       <guid isPermaLink="false">beac30ad1e102c1c86fe389553b8c1318697c47b</guid>
       <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 27 Dec 2026 03:03:41 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 27 Dec 2026 03:03:41 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #NCRPRSD</title>
@@ -30,7 +38,7 @@
       <pubDate>Sun, 07 May 2000 02:38:27 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
