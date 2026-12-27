@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 27 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 27 Dec 2026 15:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:07:22 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 9 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 9 #MINPRSD&lt;br /&gt; Issued at 10:00 PM 27 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #DavaoDelSur(SantaCruz, CityOfDigos, Bansalan), #NorthCotabato(M'Lang), #SurigaoDelSur(CityOfTandag, Cortes, Carmen, Madrid, Cantilan), #DavaoDelNorte(CityOfSamal), #MaguindanaoDelSur(Pagalungan, Pagagawan, DatuAnggalMidtimbang, Guindulungan, DatuSaudiAmpatuan, ShariffSaydonaMustapha, ShariffAguak, Mamasapano, RajahBuayan, SultanSaBarongis), #MaguindanaoDelNorte(DatuOdinSinsuat, DatuBlahT.Sinsuat, Talitay), #SultanKudarat(Isulan, Esperanza), #Sulu(Banguingui), #Basilan and #ZamboangaCity within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur(Lanuza), #MaguindanaoDelNorte(Upi), #MaguindanaoDelSur(SouthUpi and Talayan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -86,22 +86,6 @@
       <guid isPermaLink="false">21600fd80c9c3dd9b0e340091fdf302c434e9faa</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 22:41:25 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 PM 26 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro and #DavaoCity within 12 hours.</description>
-      <pubDate>Sat, 26 Dec 2026 15:03:53 +0000</pubDate>
-      <guid isPermaLink="false">d4b85967469518410c6861d29a05c787d208e020</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 15:03:53 +0000</ns2:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 13 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 13 FINAL #MINPRSD&lt;br /&gt; Issued at 10:00 PM 26 December 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Sat, 26 Dec 2026 15:03:52 +0000</pubDate>
-      <guid isPermaLink="false">3d449fb904e67cdac7e0f11cd0e5df420952876f</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 15:03:53 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
