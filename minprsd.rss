@@ -6,7 +6,23 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Sun, 27 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Sun, 27 Dec 2026 00:30:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:57:23 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 27 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #DavaoOccidental, #DavaoDelSur, #DavaoOriental, #DavaoDelNorte, #DavaoDeOro, #DavaoCity, #MisamisOccidental, #MisamisOriental, #Camiguin, #LanaoDelNorte and #Bukidnon within 12 hours.</description>
+      <pubDate>Sun, 27 Dec 2026 01:57:55 +0000</pubDate>
+      <guid isPermaLink="false">7656a6a18aeef1915da1bf52d640759f0093e791</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sun, 27 Dec 2026 01:57:55 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 2 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 2 #MINPRSD&lt;br /&gt; Issued at 08:20 AM 27 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #SurigaoDelSur(Barobo), #AgusanDelSur(SanFrancisco, Rosario), #DavaoDeOro(NewBataan, Compostela, Montevista, Maco, Maragusan), #DavaoOriental(Cateel, Caraga), #ZamboangaDelNorte(Piñan, Mutia, DapitanCity, Rizal and Sibutad) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur(Hinatuan, Tagbina), #DavaoOriental(Baganga), #DavaoDeOro(Nabunturan), #ZamboangaDelNorte(LaLibertad) and #AgusanDelSur(Prosperidad) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Sun, 27 Dec 2026 01:57:54 +0000</pubDate>
+      <guid isPermaLink="false">ddae31407f177e2d5ddc3ab9b94293778cc92beb</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sun, 27 Dec 2026 01:57:55 +0000</ns1:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 1 #MINPRSD&lt;br /&gt; Issued at 05:50 AM 27 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #DavaoOriental(CityOfMati, Tarragona, Manay, Caraga, Baganga, Cateel, Boston), #DavaoCity, #DavaoDelNorte(CityOfSamal), #NorthCotabato(Magpet, PresidentRoxas, Antipas, Matalam, Arakan, CityOfKidapawan, Kabacan, M'Lang, Makilala, Pikit), #MaguindanaoDelSur(Pagagawan, Pagalungan), #Sulu(Omar, KalingalanCaluang, OldPanamao, Luuk, PanglimaEstino, Pata, Tapul, Patikul, Maimbung, Indanan, Parang, Talipao, Jolo), #ZamboangaDelNorte(LaLibertad), #SurigaoDelNorte(Sison, SurigaoCity, TaganaAn), #SurigaoDelSur(CityOfTandag, Cortes, Tago, Hinatuan, CityOfBislig, Lingig), #AgusanDelSur(Loreto) and #DavaoDeOro(Nabunturan) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Sulu(Banguingui) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -21,7 +37,7 @@
       <pubDate>Sat, 26 Dec 2026 15:03:53 +0000</pubDate>
       <guid isPermaLink="false">d4b85967469518410c6861d29a05c787d208e020</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 15:03:53 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 26 Dec 2026 15:03:53 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 13 #MINPRSD</title>
