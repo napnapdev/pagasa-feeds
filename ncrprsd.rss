@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 28 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 03:03:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:07:22 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 10 #NCRPRSD</title>
+      <description>Rainfall Advisory No. 10 #NCR_PRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan)&lt;br /&gt; Issued at: 11:00 AM, 28 December 2026(Monday)&lt;br /&gt; &lt;br /&gt; Light to moderate rains are expected over Metro Manila, Bataan, Bulacan(Dona Remedios Trinidad, Norzagaray, San Jose del Monte, Santa Maria, Meycauayan, Marilao, Bocaue, Hagonoy, Calumpit, Paombong, Malolos, Bulakan, Guiguinto, Obando, Balagtas, Pandi, Angat, Bustos, Plaridel, Pulilan, Baliuag), Pampanga(Lubao, Macabebe, Masantol, Sasmuan, Floridablanca, Apalit, Minalin, Guagua), Zambales(Subic, Olongapo) and Nueva Ecija(General Tinio, Gabaldon).&lt;br /&gt; &lt;br /&gt; Light to moderate rains affecting Cavite(Indang, Naic, Maragondon, Ternate, General Emilio Aguinaldo, Alfonso, Magallanes, Mendez), Quezon(General Nakar, Infanta, Real, Panukulan, Polillo, Jomalig, Burdeos, Patnanungan), Rizal(Tanay, Jala-Jala, Pililla), Laguna(Famy, Kalayaan, Mabitac, Paete, Pakil, Pangil, Santa Maria, Siniloan) and Batangas(Nasugbu) and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 2:00 PM today.&lt;br /&gt; For more information and queries, please call telephone numbers 8927-1335 and 8927-2877 or log on to www.pagasa.dost.gov.ph.</description>
+      <pubDate>Mon, 28 Dec 2026 03:07:58 +0000</pubDate>
+      <guid isPermaLink="false">fbdf10ea8916200ca3422cb5e9aad1696f326abc</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 03:07:58 +0000</ns0:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 9 #NCRPRSD</title>
       <description>Rainfall Advisory No. 9 #NCR_PRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan)&lt;br /&gt; Issued at: 8:00 AM, 28 December 2026(Monday)&lt;br /&gt; &lt;br /&gt; Light to moderate rains are expected over Rizal, Bulacan(Norzagaray, Dona Remedios Trinidad, San Jose del Monte), Metro Manila(Marikina, Las Pinas, Muntinlupa, Paranaque, Taguig, Makati, Mandaluyong, Pasig, San Juan, Pateros, Quezon City, Pasay, Manila), Cavite(Carmona, Gen. Mariano Alvarez, Imus, Bacoor, Dasmarinas, Silang, General Trias, Trece Martires, Kawit, Tagaytay, Amadeo, Indang, Mendez, Alfonso) and Nueva Ecija(General Tinio).&lt;br /&gt; &lt;br /&gt; Light to moderate rains affecting Quezon(Panukulan, Polillo, Burdeos, Patnanungan, Jomalig, Tayabas, Atimonan, Padre Burgos, Pagbilao, Lucena, Unisan, Agdangan, Alabat, Perez, Candelaria, Dolores, San Antonio, Sariaya, Tiaong, Plaridel), Batangas(Santa Teresita, Lipa, Cuenca, San Jose, Mataasnakahoy, Alitagtag, Padre Garcia, Bauan, San Luis, Mabini, San Pascual, Tingloy, Rosario, San Juan, Ibaan, Taysan, Batangas City, Lobo) and Laguna(San Pablo) and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 AM today.&lt;br /&gt; For more information and queries, please call telephone numbers 8927-1335 and 8927-2877 or log on to www.pagasa.dost.gov.ph.</description>
@@ -78,7 +86,7 @@
       <pubDate>Sun, 07 May 2000 02:38:27 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</guid>
       <category>Special Forecast</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
