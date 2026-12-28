@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 29 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 21:30:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:34:58 +0000</lastBuildDate>
     <item>
       <title>Special Forecast: Valid until: 05:00 AM, 30 December, 2026</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12292026_1798492047.pdf</link>
@@ -14,7 +14,7 @@
       <pubDate>Mon, 28 Dec 2026 21:16:11 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12292026_1798492047.pdf</guid>
       <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 21:16:11 +0000</ns3:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 21:16:11 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #VISPRSD</title>
@@ -30,7 +30,7 @@
       <pubDate>Mon, 28 Dec 2026 15:03:49 +0000</pubDate>
       <guid isPermaLink="false">c391def2bcaf9c7459e0902ef8696ee3c8b98b73</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 15:03:49 +0000</ns1:seen>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 15:03:49 +0000</ns0:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
@@ -38,7 +38,7 @@
       <pubDate>Mon, 28 Dec 2026 15:03:48 +0000</pubDate>
       <guid isPermaLink="false">e21f468157a415aa7d079e6e23361877eabe2ffa</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 15:03:49 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 15:03:49 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
