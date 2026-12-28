@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NCRPRSD</description>
     <language>en-ph</language>
     <pubDate>Mon, 28 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 12:15:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:16:51 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory No. 13 #NCRPRSD</title>
+      <description>Rainfall Advisory No. 13 #NCR_PRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan)&lt;br /&gt; Issued at: 8:00 PM, 28 December 2026(Monday)&lt;br /&gt; &lt;br /&gt; Light to moderate rains are expected over Rizal(Rodriguez, Tanay) and Laguna(Santa Maria, Famy, Siniloan, Pangil, Pakil, Paete, Kalayaan, Lumban).&lt;br /&gt; &lt;br /&gt; Light to moderate rains affecting Bulacan(Dona Remedios Trinidad, Norzagaray) and Quezon(General Nakar) and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 11:00 PM today.&lt;br /&gt; For more information and queries, please call telephone numbers 8927-1335 and 8927-2877 or log on to www.pagasa.dost.gov.ph.</description>
+      <pubDate>Mon, 28 Dec 2026 12:17:22 +0000</pubDate>
+      <guid isPermaLink="false">f760358e88d22590a9aa839da0bed0c9821cfdec</guid>
+      <category>Rainfall Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 12:17:22 +0000</ns0:seen>
+    </item>
     <item>
       <title>Rainfall Advisory No. 12 #NCRPRSD</title>
       <description>Rainfall Advisory No. 12 #NCR_PRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan)&lt;br /&gt; Issued at: 5:00 PM, 28 December 2026(Monday)&lt;br /&gt; &lt;br /&gt; Light to moderate rains are expected over Bataan, Pampanga, Rizal, Zambales(Olongapo, Subic, San Marcelino, Castillejos, San Antonio), Laguna(Santa Maria, Mabitac, Famy, Siniloan, Pangil, Pakil, Paete, Kalayaan, Lumban), Quezon(Infanta, Real, Panukulan, Polillo, Burdeos, Mauban, General Nakar) and Nueva Ecija(General Tinio, Gabaldon, Bongabon, Pantabangan, Laur, Palayan, Penaranda, Gapan, San Leonardo, San Isidro, Cabiao, Rizal, General Mamerto Natividad, Cabanatuan, Santa Rosa, Jaen, San Antonio).&lt;br /&gt; &lt;br /&gt; Light to moderate rains affecting Metro Manila(Manila, Caloocan, Malabon, Navotas, Valenzuela, Quezon City, San Juan) and Bulacan(Bulakan, Meycauayan, Obando) and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are advised to MONITOR the weather condition and watch for the next warning to be issued at 8:00 PM today.&lt;br /&gt; For more information and queries, please call telephone numbers 8927-1335 and 8927-2877 or log on to www.pagasa.dost.gov.ph.</description>
@@ -70,7 +78,7 @@
       <pubDate>Sun, 07 May 2000 02:38:27 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/national-capital-region/special_forecast.pdf</guid>
       <category>Special Forecast</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 02 Dec 2026 06:03:43 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
