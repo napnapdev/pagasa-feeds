@@ -6,14 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Tue, 29 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 18:03:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:07:23 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 3 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 3 #MINPRSD&lt;br /&gt; Issued at 02:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #SurigaoDelSur(Hinatuan, CityOfBislig, Tagbina), #DavaoOccidental(DonMarcelino, Malita, SantaMaria), #Sarangani(Malapatan, Alabel, Malungon, Glan), #DavaoDelSur, #DavaoCity, #DavaoDelNorte, #Bukidnon(SanFernando, Cabanglasan, Quezon, CityOfValencia, CityOfMalaybalay), #DavaoDeOro(Laak), #AgusanDelSur(Veruela, Loreto, Bunawan, Trento, SantaJosefa, Rosario, LaPaz), #DavaoOriental(Manay, Tarragona, CityOfMati and Caraga) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #DavaoOccidental(JoseAbadSantos) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Tue, 29 Dec 2026 18:07:41 +0000</pubDate>
+      <guid isPermaLink="false">dba223588c1f7a71d24d31cb74fc5f203ecfbc59</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 18:07:41 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory No. 2 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 2 #MINPRSD&lt;br /&gt; Issued at 12:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #Bukidnon(Talakag, CityOfMalaybalay, ManoloFortich, ImpasugOng), #DavaoCity, #DavaoDelSur(SantaCruz), #DavaoDelNorte(CityOfSamal), #SurigaoDelSur(Lanuza, Cortes, CityOfTandag, Barobo, Tagbina, CityOfBislig, Lingig), #LanaoDelSur(Butig), #MaguindanaoDelNorte(Buldon), #DavaoOriental, #DavaoDeOro(Monkayo, Compostela, NewBataan, Maragusan, Pantukan) and #AgusanDelSur(Trento) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #SurigaoDelSur(Hinatuan) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
       <pubDate>Tue, 29 Dec 2026 18:03:42 +0000</pubDate>
       <guid isPermaLink="false">eae21a27c76f3482b6b7e97d0c985c6019ca64e0</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 18:03:42 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 18:03:42 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
@@ -21,7 +29,7 @@
       <pubDate>Tue, 29 Dec 2026 15:04:10 +0000</pubDate>
       <guid isPermaLink="false">653a059df59d12e4c69798049df91f8ac19973b2</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 15:04:10 +0000</ns1:seen>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 15:04:10 +0000</ns2:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 1 #MINPRSD</title>
@@ -38,7 +46,7 @@
       <pubDate>Tue, 29 Dec 2026 06:03:41 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12292026_1798521220.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 06:03:41 +0000</ns2:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 06:03:41 +0000</ns3:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
@@ -79,14 +87,6 @@
       <guid isPermaLink="false">e5034ad9ef5ec24355efc399ebde7868204cd8a3</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 21:03:59 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 4 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 4 #MINPRSD&lt;br /&gt; Issued at 01:00 AM 29 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #ZamboangaDelNorte(Sibuco, Baliguian, Gutalac, Kalawit, Tampilisan, Labason), #ZamboangaSibugay(Ipil, Titay, RosellerLim, Naga, Siay, Kabasalan, Imelda, Malangas), #Basilan(CityOfLamitan, HadjiMohammadAjul, Akbar, Tuburan, TipoTipo, UngkayaPukan, AlBarka), #ZamboangaDelSur(Dumalinao, SanPablo, Dinas, Dimataling, Tabina, Pitogo, Guipos, SanMiguel, Margosatubig, VincenzoA.Sagun), #SultanKudarat(Lebak, Kalamansig, Palimbang), #MaguindanaoDelSur(SouthUpi, Pagagawan, Pagalungan), #SurigaoDelNorte(TaganaAn, Placer, Sison, SanFrancisco), #NorthCotabato(Pikit, CityOfKidapawan), #DavaoOccidental(JoseAbadSantos, Malita and Sarangani) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are being experienced in #ZamboangaSibugay(Tungawan, Payao, Olutanga, Talusan, Alicia, Mabuhay), #ZamboangaCity, #ZamboangaDelNorte(Siocon, Sirawai), #SurigaoDelNorte(SurigaoCity), #SultanKudarat(Esperanza, Sen.NinoyAquino, Isulan, Bagumbayan), #MaguindanaoDelSur(Ampatuan, DatuAbdullahSangki) and #DavaoOccidental(DonMarcelino) which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Mon, 28 Dec 2026 18:03:43 +0000</pubDate>
-      <guid isPermaLink="false">aea4cb17c32b0af66351365e14214c2dd3798159</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 18:03:43 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
