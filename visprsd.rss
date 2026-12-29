@@ -5,8 +5,8 @@
     <link>https://www.pagasa.dost.gov.ph/regional-forecast/visprsd</link>
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
-    <pubDate>Tue, 29 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 21:03:41 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 05:00:00 +0800</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:07:25 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 1 #VISPRSD</title>
       <description>Thunderstorm Advisory No. 1 #VISPRSD&lt;br /&gt; Issued at 03:19 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Leyte(Burauen, LaPaz, Julita, Mahaplag, CityOfBaybay), #SouthernLeyte(Silago, SaintBernard, Libagon and Sogod) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Leyte(Javier, Macarthur, Mayorga, Abuyog, Dulag and Tolosa) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
@@ -71,14 +71,6 @@
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12292026_1798492047.pdf</guid>
       <category>Special Forecast</category>
       <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 21:16:11 +0000</ns3:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 1 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 1 #VISPRSD&lt;br /&gt; Issued at 03:24 AM 29 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Cebu(Argao, Sibonga) and #Bohol(Pilar) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Bohol(Alicia) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Mon, 28 Dec 2026 21:04:00 +0000</pubDate>
-      <guid isPermaLink="false">be223996e1df189fcd3da5c1c6b06e7358c016e1</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Mon, 28 Dec 2026 21:04:00 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
