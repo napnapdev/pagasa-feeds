@@ -6,22 +6,22 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 30 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 03:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:03:24 +0000</lastBuildDate>
     <item>
-      <title>Thunderstorm Advisory No. 7 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 7 FINAL #MINPRSD&lt;br /&gt; Issued at 10:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Bukidnon, #Camiguin, #LanaoDelNorte, #MisamisOccidental and #MisamisOriental within 12 hours.</description>
       <pubDate>Wed, 30 Dec 2026 03:03:59 +0000</pubDate>
-      <guid isPermaLink="false">facc42a525b95ab32b949440a61d3cf09df2d34c</guid>
+      <guid isPermaLink="false">a16575b4077a22ac978830461199d2d45399d247</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 03:03:59 +0000</ns0:seen>
     </item>
     <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Watch #MINPRSD&lt;br /&gt; Issued at 10:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Bukidnon, #Camiguin, #LanaoDelNorte, #MisamisOccidental and #MisamisOriental within 12 hours.</description>
+      <title>Thunderstorm Advisory No. 7 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 7 FINAL #MINPRSD&lt;br /&gt; Issued at 10:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
       <pubDate>Wed, 30 Dec 2026 03:03:58 +0000</pubDate>
-      <guid isPermaLink="false">a16575b4077a22ac978830461199d2d45399d247</guid>
+      <guid isPermaLink="false">facc42a525b95ab32b949440a61d3cf09df2d34c</guid>
       <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 03:03:59 +0000</ns1:seen>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 03:03:59 +0000</ns0:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
@@ -29,7 +29,7 @@
       <pubDate>Wed, 30 Dec 2026 01:40:35 +0000</pubDate>
       <guid isPermaLink="false">8afef4a86064c2abe38cf7c51563cf9b7dc28653</guid>
       <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 01:40:35 +0000</ns2:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 01:40:35 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory No. 6 #MINPRSD</title>
@@ -86,15 +86,6 @@
       <guid isPermaLink="false">d6bc92e1692b6247c600643506270a1db759d2dd</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 15:04:10 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 01:00 PM, 30 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12292026_1798521220.pdf</link>
-      <description>Issued at: 01:00 PM, 29 December, 2026&lt;br /&gt;Valid until: 01:00 PM, 30 December, 2026</description>
-      <pubDate>Tue, 29 Dec 2026 06:03:41 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/mindanao/special-forecasts/Special-Weather-Forecast-DAVAO CITY 12292026_1798521220.pdf</guid>
-      <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 06:03:41 +0000</ns3:seen>
     </item>
   </channel>
 </rss>
