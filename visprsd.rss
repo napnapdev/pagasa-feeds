@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 30 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 15:03:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:07:23 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #VISPRSD</title>
       <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 PM 30 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Leyte, #SouthernLeyte, #EasternSamar, #Samar and #Biliran within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
@@ -63,30 +63,6 @@
       <guid isPermaLink="false">2e9bf2dfe81e36ddd868d930b4e2a11dba3c5e6b</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 18:03:43 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Watch #VISPRSD&lt;br /&gt; Issued at 10:00 PM 29 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Leyte, #SouthernLeyte, #EasternSamar, #Samar and #Biliran within 12 hours.&lt;br /&gt; &lt;br /&gt; All are advised to continue monitoring for updates.</description>
-      <pubDate>Tue, 29 Dec 2026 15:04:10 +0000</pubDate>
-      <guid isPermaLink="false">e354c61515bc34fd8ccabf39c005e1c3385a305e</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 15:04:10 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #VISPRSD</title>
-      <description>Thunderstorm Information #VISPRSD&lt;br /&gt; Issued at 10:00 PM 29 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Palawan and #OccidentalMindoro within 12 hours.</description>
-      <pubDate>Tue, 29 Dec 2026 15:04:09 +0000</pubDate>
-      <guid isPermaLink="false">29c3e0c2bdad0e77082f690d02cd170ead0dc77c</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 15:04:10 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 2 #VISPRSD</title>
-      <description>Thunderstorm Advisory No. 2 #VISPRSD&lt;br /&gt; Issued at 08:53 PM 29 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Cebu(DanaoCity and Tuburan) within the next 30 minutes to an hour.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #Cebu(Catmon and Carmen) which may persist within 1 to 2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.</description>
-      <pubDate>Tue, 29 Dec 2026 15:04:08 +0000</pubDate>
-      <guid isPermaLink="false">759efc5c6a644eefad86dd49273639d50d5b2c70</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 15:04:10 +0000</ns2:seen>
     </item>
   </channel>
 </rss>
