@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NLPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 30 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 12:07:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:15:35 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #NLPRSD</title>
       <description>Thunderstorm Watch #NLPRSD&lt;br /&gt; Issued at 10:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Aurora and #Cagayan within 12 hours.</description>
@@ -14,14 +14,6 @@
       <guid isPermaLink="false">1388fc6b193989f9c7c72d4ed85e7dbc61cdd799</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 03:03:59 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Rainfall Advisory No. 12 #NLPRSD</title>
-      <description>Rainfall Advisory No. 12 FINAL #NLPRSD&lt;br /&gt; Weather System: Northeast Monsoon (Amihan) &lt;br /&gt; Issued at 08:00 PM 29 December 2026&lt;br /&gt; &lt;br /&gt; All Rainfall Advisories over forecast areas are now terminated.&lt;br /&gt; &lt;br /&gt; The public and the Disaster Risk Reduction and Management Offices concerned are still advised to MONITOR the weather condition.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards. Residents along mountain slope are advised for possible landslides, mudslides, rockslides and flash flood.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Tue, 29 Dec 2026 12:08:05 +0000</pubDate>
-      <guid isPermaLink="false">75d211e4827233fc6564f1f757fc101abcbe3856</guid>
-      <category>Rainfall Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 12:08:05 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
