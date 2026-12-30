@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Wed, 30 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 00:07:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:15:55 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory No. 6 #MINPRSD</title>
       <description>Thunderstorm Advisory No. 6 #MINPRSD&lt;br /&gt; Issued at 08:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #DavaoDelNorte(CityOfSamal), #DavaoOriental(Banaybanay, Lupon, SanIsidro, CityOfMati, GovernorGeneroso), #DavaoOccidental, #Sarangani(Alabel, Malungon, Malapatan and Glan) within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
@@ -87,14 +87,6 @@
       <guid isPermaLink="false">e22c620ed6a3c5ed76d14aa32f342e128f6edde9</guid>
       <category>Thunderstorm Advisory</category>
       <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 03:04:09 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 7 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 7 #MINPRSD&lt;br /&gt; Issued at 07:00 AM 29 December 2026&lt;br /&gt; &lt;br /&gt; Light to Moderate to Occasionally Heavy rainshowers with lightning and strong winds are expected over #ZamboangaDelNorte(Sibuco, Sirawai, Siocon, Baliguian), #ZamboangaSibugay(Tungawan, RosellerLim) and #Sulu within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; The above conditions are being experienced in #ZamboangaCity and #Basilan which may persist within 1-2 hours and may affect nearby areas.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Tue, 29 Dec 2026 00:07:56 +0000</pubDate>
-      <guid isPermaLink="false">ca13f8fc24d8092a2cb67a592b32f372466fa9c1</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Tue, 29 Dec 2026 00:07:56 +0000</ns0:seen>
     </item>
   </channel>
 </rss>
