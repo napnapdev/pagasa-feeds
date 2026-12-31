@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 31 Dec 2026 17:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 15:03:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:07:23 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 10:00 PM 31 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoDeOro, #DavaoOccidental and #DavaoOriental within 12 hours.</description>
@@ -54,22 +54,6 @@
       <guid isPermaLink="false">5e92ffb61cf353b828a09be964dd898080ea8038</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 22:25:50 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #MINPRSD</title>
-      <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 10:00 PM 30 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoDeOro, #DavaoOccidental and #DavaoOriental within 12 hours.</description>
-      <pubDate>Wed, 30 Dec 2026 15:03:58 +0000</pubDate>
-      <guid isPermaLink="false">2d5c539c38e849a90c36da979c62c1363a8059c7</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 15:03:58 +0000</ns1:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory No. 3 #MINPRSD</title>
-      <description>Thunderstorm Advisory No. 3 FINAL #MINPRSD&lt;br /&gt; Issued at 08:30 PM 30 December 2026&lt;br /&gt; &lt;br /&gt; All Thunderstorm Advisories over forecast areas are now terminated. However, all are still advised to continue monitoring for updates.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
-      <pubDate>Wed, 30 Dec 2026 15:03:57 +0000</pubDate>
-      <guid isPermaLink="false">6ba4f178e487e54ab65d6b32f087d519e7217129</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 15:03:58 +0000</ns1:seen>
     </item>
   </channel>
 </rss>
