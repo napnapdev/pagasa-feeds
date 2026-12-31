@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA NLPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 31 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 02:58:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:03:38 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #NLPRSD</title>
       <description>Thunderstorm Information #NLPRSD&lt;br /&gt; Issued at 10:00 AM 31 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #Cagayan and #Aurora within 12 hours.</description>
@@ -14,14 +14,6 @@
       <guid isPermaLink="false">8d6072c3becda32b741e7bdfb193d7159f0fd04a</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Thu, 31 Dec 2026 02:58:33 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Thunderstorm Advisory #NLPRSD</title>
-      <description>Thunderstorm Watch #NLPRSD&lt;br /&gt; Issued at 10:00 AM 30 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is MORE LIKELY to develop over #Aurora and #Cagayan within 12 hours.</description>
-      <pubDate>Wed, 30 Dec 2026 03:03:59 +0000</pubDate>
-      <guid isPermaLink="false">1388fc6b193989f9c7c72d4ed85e7dbc61cdd799</guid>
-      <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 03:03:59 +0000</ns0:seen>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Thu, 31 Dec 2026 05:00:00 +0800</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 02:58:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:03:23 +0000</lastBuildDate>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 1 January, 2027</title>
       <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_31Dec2026_1798681368.pdf</link>
@@ -50,24 +50,6 @@
       <guid isPermaLink="false">354d122284038139177618c4a5a86da4fd36de1b</guid>
       <category>Thunderstorm Advisory</category>
       <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 15:03:58 +0000</ns0:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 AM, 31 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_30Dec2026_1798595266.pdf</link>
-      <description>Issued at: 09:00 AM, 30 December, 2026&lt;br /&gt;Valid until: 09:00 AM, 31 December, 2026</description>
-      <pubDate>Wed, 30 Dec 2026 03:03:59 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Bulusan_09AM_30Dec2026_1798595266.pdf</guid>
-      <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 03:03:59 +0000</ns3:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 AM, 31 December, 2026</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_30Dec2026_1798595215.pdf</link>
-      <description>Issued at: 09:00 AM, 30 December, 2026&lt;br /&gt;Valid until: 09:00 AM, 31 December, 2026</description>
-      <pubDate>Wed, 30 Dec 2026 03:03:58 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/WF for Mayon_09AM_30Dec2026_1798595215.pdf</guid>
-      <category>Special Forecast</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Wed, 30 Dec 2026 03:03:59 +0000</ns4:seen>
     </item>
   </channel>
 </rss>
