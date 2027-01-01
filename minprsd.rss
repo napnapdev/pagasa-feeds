@@ -5,15 +5,23 @@
     <link>https://www.pagasa.dost.gov.ph/regional-forecast/minprsd</link>
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
-    <pubDate>Fri, 01 Jan 2027 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 06:30:43 +0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 17:00:00 +0800</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:03:21 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory No. 2 #MINPRSD</title>
+      <description>Thunderstorm Advisory No. 2 #MINPRSD&lt;br /&gt; Issued at 03:00 PM 01 January 2027&lt;br /&gt; &lt;br /&gt; Moderate to occasionally heavy rainshowers with lightning and strong winds are expected over #SurigaoDelNorte(SurigaoCity, SanFrancisco, TaganaAn, Sison, Placer, SiargaoIsland, Socorro) and #DinagatIslands within the next 1-2 hours.&lt;br /&gt; &lt;br /&gt; All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides.&lt;br /&gt; &lt;br /&gt; Keep monitoring for updates.</description>
+      <pubDate>Fri, 01 Jan 2027 09:03:58 +0000</pubDate>
+      <guid isPermaLink="false">b4c7fa8941c05b190954308a5e35852c49a5d85b</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 01 Jan 2027 09:03:58 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 10:00 AM 01 January 2027&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #MisamisOccidental, #MisamisOriental, #Bukidnon, #Camiguin and #LanaoDelNorte within 12 hours.</description>
       <pubDate>Fri, 01 Jan 2027 06:03:33 +0000</pubDate>
       <guid isPermaLink="false">d398efd245b5b0df52cea84929cfbcf4551cc442</guid>
       <category>Thunderstorm Advisory</category>
-      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 01 Jan 2027 06:03:33 +0000</ns0:seen>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Fri, 01 Jan 2027 06:03:33 +0000</ns1:seen>
     </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
