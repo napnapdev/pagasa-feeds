@@ -6,7 +6,15 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA MINPRSD</description>
     <language>en-ph</language>
     <pubDate>Fri, 01 Jan 2027 05:00:00 +0800</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 03:57:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:03:17 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #MINPRSD</title>
+      <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 10:00 AM 01 January 2027&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #MisamisOccidental, #MisamisOriental, #Bukidnon, #Camiguin and #LanaoDelNorte within 12 hours.</description>
+      <pubDate>Fri, 01 Jan 2027 06:03:33 +0000</pubDate>
+      <guid isPermaLink="false">d398efd245b5b0df52cea84929cfbcf4551cc442</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Fri, 01 Jan 2027 06:03:33 +0000</ns0:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #MINPRSD</title>
       <description>Thunderstorm Information #MINPRSD&lt;br /&gt; Issued at 10:00 PM 31 December 2026&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #DavaoCity, #DavaoDelNorte, #DavaoDelSur, #DavaoDeOro, #DavaoOccidental and #DavaoOriental within 12 hours.</description>
