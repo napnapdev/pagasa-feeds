@@ -6,7 +6,33 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Sat, 02 Jan 2027 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 02 Jan 2027 12:30:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:51:50 +0000</lastBuildDate>
+    <item>
+      <title>Thunderstorm Advisory #SLPRSD</title>
+      <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 10:00 PM 02 January 2027&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
+      <pubDate>Sat, 02 Jan 2027 14:51:59 +0000</pubDate>
+      <guid isPermaLink="false">60301b67ec340c944e57f2fe1519b76caf0144ed</guid>
+      <category>Thunderstorm Advisory</category>
+      <ns0:seen xmlns:ns0="https://pagasa-feeds.local/ns">Sat, 02 Jan 2027 14:51:59 +0000</ns0:seen>
+    </item>
+    <item>
+      <title>Special Forecast: Valid until: 09:00 PM, 3 January, 2027</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Mayon_09PM_02Jan27_1798893934.pdf</link>
+      <description>Issued at: 09:00 PM, 2 January, 2027&lt;br /&gt;Valid until: 09:00 PM, 3 January, 2027</description>
+      <pubDate>Sat, 02 Jan 2027 14:51:58 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Mayon_09PM_02Jan27_1798893934.pdf</guid>
+      <category>Special Forecast</category>
+      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 02 Jan 2027 14:51:59 +0000</ns1:seen>
+    </item>
+    <item>
+      <title>Special Forecast: Valid until: 09:00 PM, 3 January, 2027</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Bulusan_09PM_02Jan27_1798893869.pdf</link>
+      <description>Issued at: 09:00 PM, 2 January, 2027&lt;br /&gt;Valid until: 09:00 PM, 3 January, 2027</description>
+      <pubDate>Sat, 02 Jan 2027 14:51:57 +0000</pubDate>
+      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Bulusan_09PM_02Jan27_1798893869.pdf</guid>
+      <category>Special Forecast</category>
+      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 02 Jan 2027 14:51:59 +0000</ns2:seen>
+    </item>
     <item>
       <title>Thunderstorm Advisory #SLPRSD</title>
       <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 10:00 AM 02 January 2027&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
@@ -22,7 +48,7 @@
       <pubDate>Sat, 02 Jan 2027 01:19:10 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Bulusan_09AM_02Jan27_1798850815.pdf</guid>
       <category>Special Forecast</category>
-      <ns1:seen xmlns:ns1="https://pagasa-feeds.local/ns">Sat, 02 Jan 2027 01:19:10 +0000</ns1:seen>
+      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Sat, 02 Jan 2027 01:19:10 +0000</ns3:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 AM, 3 January, 2027</title>
@@ -31,7 +57,7 @@
       <pubDate>Sat, 02 Jan 2027 01:19:09 +0000</pubDate>
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Mayon_09AM_02Jan27_1798850779.pdf</guid>
       <category>Special Forecast</category>
-      <ns2:seen xmlns:ns2="https://pagasa-feeds.local/ns">Sat, 02 Jan 2027 01:19:10 +0000</ns2:seen>
+      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 02 Jan 2027 01:19:10 +0000</ns4:seen>
     </item>
     <item>
       <title>Special Forecast: Valid until: 09:00 PM, 2 January, 2027</title>
