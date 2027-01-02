@@ -6,7 +6,7 @@
     <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA SLPRSD</description>
     <language>en-ph</language>
     <pubDate>Sat, 02 Jan 2027 17:00:00 +0800</pubDate>
-    <lastBuildDate>Sat, 02 Jan 2027 15:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:07:18 +0000</lastBuildDate>
     <item>
       <title>Thunderstorm Advisory #SLPRSD</title>
       <description>Thunderstorm Information #SLPRSD&lt;br /&gt; Issued at 10:00 PM 02 January 2027&lt;br /&gt; &lt;br /&gt; Thunderstorm is LESS LIKELY to develop over #BicolRegion within 12 hours.</description>
@@ -58,24 +58,6 @@
       <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Mayon_09AM_02Jan27_1798850779.pdf</guid>
       <category>Special Forecast</category>
       <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Sat, 02 Jan 2027 01:19:10 +0000</ns4:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 PM, 2 January, 2027</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Mayon_09PM_01Jan27_1798810255.pdf</link>
-      <description>Issued at: 09:00 PM, 1 January, 2027&lt;br /&gt;Valid until: 09:00 PM, 2 January, 2027</description>
-      <pubDate>Fri, 01 Jan 2027 15:03:56 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Mayon_09PM_01Jan27_1798810255.pdf</guid>
-      <category>Special Forecast</category>
-      <ns3:seen xmlns:ns3="https://pagasa-feeds.local/ns">Fri, 01 Jan 2027 15:03:56 +0000</ns3:seen>
-    </item>
-    <item>
-      <title>Special Forecast: Valid until: 09:00 PM, 2 January, 2027</title>
-      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Bulusan_09PM_01Jan27_1798810210.pdf</link>
-      <description>Issued at: 09:00 PM, 1 January, 2027&lt;br /&gt;Valid until: 09:00 PM, 2 January, 2027</description>
-      <pubDate>Fri, 01 Jan 2027 15:03:55 +0000</pubDate>
-      <guid isPermaLink="true">https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/southern-luzon/special-forecasts/SWF for Bulusan_09PM_01Jan27_1798810210.pdf</guid>
-      <category>Special Forecast</category>
-      <ns4:seen xmlns:ns4="https://pagasa-feeds.local/ns">Fri, 01 Jan 2027 15:03:56 +0000</ns4:seen>
     </item>
   </channel>
 </rss>
